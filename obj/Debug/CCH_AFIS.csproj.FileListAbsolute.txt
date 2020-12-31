@@ -1,0 +1,6 @@
+C:\Users\AfisAdmin\Documents\DEV2013\CCH_AFIS\bin\Debug\CCH_AFIS.dll.config
+C:\Users\AfisAdmin\Documents\DEV2013\CCH_AFIS\bin\Debug\CCH_AFIS.dll
+C:\Users\AfisAdmin\Documents\DEV2013\CCH_AFIS\bin\Debug\CCH_AFIS.pdb
+C:\Users\AfisAdmin\Documents\DEV2013\CCH_AFIS\obj\Debug\CCH_AFIS.dll
+C:\Users\AfisAdmin\Documents\DEV2013\CCH_AFIS\obj\Debug\CCH_AFIS.pdb
+C:\Users\AfisAdmin\Documents\DEV2013\CCH_AFIS\obj\Debug\CCH_AFIS.csprojResolveAssemblyReference.cache

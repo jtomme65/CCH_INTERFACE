@@ -1,0 +1,448 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="CCH_SWITCHModel" Alias="Self" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns="http://schemas.microsoft.com/ado/2008/09/edm">
+  <EntityContainer Name="CCH_SWITCHEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="Agencies" EntityType="CCH_SWITCHModel.Agency" />
+    <EntitySet Name="CTASCFs" EntityType="CCH_SWITCHModel.CTASCF" />
+    <EntitySet Name="CTClassifyORIs" EntityType="CCH_SWITCHModel.CTClassifyORI" />
+    <EntitySet Name="CTClassifyTerminalMNEs" EntityType="CCH_SWITCHModel.CTClassifyTerminalMNE" />
+    <EntitySet Name="CTConfinementTypes" EntityType="CCH_SWITCHModel.CTConfinementType" />
+    <EntitySet Name="CTCountries" EntityType="CCH_SWITCHModel.CTCountry" />
+    <EntitySet Name="CTCounties" EntityType="CCH_SWITCHModel.CTCounty" />
+    <EntitySet Name="CTCourtDispositions" EntityType="CCH_SWITCHModel.CTCourtDisposition" />
+    <EntitySet Name="CTCrimeLevels" EntityType="CCH_SWITCHModel.CTCrimeLevel" />
+    <EntitySet Name="CTEyeColors" EntityType="CCH_SWITCHModel.CTEyeColor" />
+    <EntitySet Name="CTHairColors" EntityType="CCH_SWITCHModel.CTHairColor" />
+    <EntitySet Name="CTMNUTypes" EntityType="CCH_SWITCHModel.CTMNUType" />
+    <EntitySet Name="CTPurposeCodes" EntityType="CCH_SWITCHModel.CTPurposeCode" />
+    <EntitySet Name="CTQueryDissemTypes" EntityType="CCH_SWITCHModel.CTQueryDissemType" />
+    <EntitySet Name="CTRaces" EntityType="CCH_SWITCHModel.CTRace" />
+    <EntitySet Name="CTSexes" EntityType="CCH_SWITCHModel.CTSex" />
+    <EntitySet Name="CTSkinColors" EntityType="CCH_SWITCHModel.CTSkinColor" />
+    <EntitySet Name="CTSMTs" EntityType="CCH_SWITCHModel.CTSMT" />
+    <EntitySet Name="CTSMTDescriptions" EntityType="CCH_SWITCHModel.CTSMTDescription" />
+    <EntitySet Name="CTStates" EntityType="CCH_SWITCHModel.CTState" />
+    <EntitySet Name="CTViolationCodes" EntityType="CCH_SWITCHModel.CTViolationCode" />
+    <EntitySet Name="KaresTransactions" EntityType="CCH_SWITCHModel.KaresTransaction" />
+    <EntitySet Name="tbAfisRefusedArrests" EntityType="CCH_SWITCHModel.tbAfisRefusedArrest" />
+    <EntitySet Name="tbAOCRefusedDispositions" EntityType="CCH_SWITCHModel.tbAOCRefusedDisposition" />
+    <EntitySet Name="tbAuditTrails" EntityType="CCH_SWITCHModel.tbAuditTrail" />
+    <EntitySet Name="tbAuditTrailBackups" EntityType="CCH_SWITCHModel.tbAuditTrailBackup" />
+    <EntitySet Name="tbMessageCaches" EntityType="CCH_SWITCHModel.tbMessageCache" />
+    <EntitySet Name="tbORIEvals" EntityType="CCH_SWITCHModel.tbORIEval" />
+    <EntitySet Name="tbStatistics" EntityType="CCH_SWITCHModel.tbStatistic" />
+    <EntitySet Name="tbUserAudits" EntityType="CCH_SWITCHModel.tbUserAudit" />
+    <EntitySet Name="tbUsers" EntityType="CCH_SWITCHModel.tbUser" />
+    <EntitySet Name="tbViolationEvals" EntityType="CCH_SWITCHModel.tbViolationEval" />
+    <EntitySet Name="tbViolationNoFBIs" EntityType="CCH_SWITCHModel.tbViolationNoFBI" />
+    <EntitySet Name="AFIS_TRANSACTIONS" EntityType="CCH_SWITCHModel.AFIS_TRANSACTIONS" />
+    <EntitySet Name="AOC_TRIGGERS" EntityType="CCH_SWITCHModel.AOC_TRIGGERS" />
+    <EntitySet Name="KaresRapsheets" EntityType="CCH_SWITCHModel.KaresRapsheet" />
+    <EntitySet Name="SID_UPDATES" EntityType="CCH_SWITCHModel.SID_UPDATES" />
+    <EntitySet Name="TRANSACTION_MASTER" EntityType="CCH_SWITCHModel.TRANSACTION_MASTER" />
+  </EntityContainer>
+  <EntityType Name="Agency">
+    <Key>
+      <PropertyRef Name="ORI" />
+      <PropertyRef Name="MNE" />
+      <PropertyRef Name="AGYL" />
+      <PropertyRef Name="CITY" />
+      <PropertyRef Name="CTY" />
+      <PropertyRef Name="STA" />
+      <PropertyRef Name="ZIP" />
+      <PropertyRef Name="EnterDateTime" />
+      <PropertyRef Name="EnterTerminalMNE" />
+      <PropertyRef Name="RETFLAG" />
+    </Key>
+    <Property Type="String" Name="ORI" Nullable="false" MaxLength="9" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="MNE" Nullable="false" MaxLength="15" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="AGYL" Nullable="false" MaxLength="90" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="AGYS" MaxLength="47" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="SNU" MaxLength="7" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="SNA" MaxLength="25" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="PO" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="CITY" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Type="Int16" Name="CTY" Nullable="false" />
+    <Property Type="String" Name="STA" Nullable="false" MaxLength="2" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="ZIP" Nullable="false" MaxLength="9" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="TNO" MaxLength="12" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="HitConfTNO" MaxLength="12" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="FAX" MaxLength="12" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="TAC" MaxLength="40" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="AdminNAM" MaxLength="40" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="SecurityPOC" MaxLength="40" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Email" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="EnterDateTime" Nullable="false" Precision="3" />
+    <Property Type="String" Name="EnterTerminalMNE" Nullable="false" MaxLength="15" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="UpdateDateTime" Precision="3" />
+    <Property Type="String" Name="UpdateTerminalMNE" MaxLength="15" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="RETFLAG" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+  </EntityType>
+  <EntityType Name="CTASCF">
+    <Key>
+      <PropertyRef Name="ASCF" />
+    </Key>
+    <Property Type="Int32" Name="ASCF" Nullable="false" />
+    <Property Type="String" Name="Literal" MaxLength="30" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="CTClassifyORI">
+    <Key>
+      <PropertyRef Name="GroupCode" />
+      <PropertyRef Name="Value" />
+    </Key>
+    <Property Type="Int16" Name="GroupCode" Nullable="false" />
+    <Property Type="String" Name="Value" Nullable="false" MaxLength="9" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="Description" MaxLength="150" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="CTClassifyTerminalMNE">
+    <Key>
+      <PropertyRef Name="GroupCode" />
+      <PropertyRef Name="Value" />
+    </Key>
+    <Property Type="Int16" Name="GroupCode" Nullable="false" />
+    <Property Type="String" Name="Value" Nullable="false" MaxLength="5" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="Description" MaxLength="150" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="CTConfinementType">
+    <Key>
+      <PropertyRef Name="ConfinementType" />
+    </Key>
+    <Property Type="String" Name="ConfinementType" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="Literal" MaxLength="25" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="CTCountry">
+    <Key>
+      <PropertyRef Name="CountryCode" />
+    </Key>
+    <Property Type="String" Name="CountryCode" Nullable="false" MaxLength="2" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="Description" MaxLength="50" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="CTCounty">
+    <Key>
+      <PropertyRef Name="CTYCode" />
+      <PropertyRef Name="CTYName" />
+    </Key>
+    <Property Type="Int16" Name="CTYCode" Nullable="false" />
+    <Property Type="String" Name="CTYName" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="CTCourtDisposition">
+    <Key>
+      <PropertyRef Name="CourtDisposition" />
+      <PropertyRef Name="CourtDispoShort" />
+      <PropertyRef Name="ConvictionFlag" />
+      <PropertyRef Name="Literal" />
+      <PropertyRef Name="FinalDispo" />
+    </Key>
+    <Property Type="Int32" Name="CourtDisposition" Nullable="false" />
+    <Property Type="String" Name="CourtDispoShort" Nullable="false" MaxLength="5" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="ConvictionFlag" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="Literal" Nullable="false" MaxLength="35" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="FinalDispo" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+  </EntityType>
+  <EntityType Name="CTCrimeLevel">
+    <Key>
+      <PropertyRef Name="CrimeLevel" />
+      <PropertyRef Name="XML_RAP_LITERAL" />
+    </Key>
+    <Property Type="String" Name="CrimeLevel" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="Literal" MaxLength="25" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="XML_RAP_LITERAL" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="CTEyeColor">
+    <Key>
+      <PropertyRef Name="EYE" />
+      <PropertyRef Name="XML_RAP_LITERAL" />
+    </Key>
+    <Property Type="String" Name="EYE" Nullable="false" MaxLength="3" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="Literal" MaxLength="25" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="XML_RAP_LITERAL" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="CTHairColor">
+    <Key>
+      <PropertyRef Name="HAI" />
+      <PropertyRef Name="XML_RAP_LITERAL" />
+    </Key>
+    <Property Type="String" Name="HAI" Nullable="false" MaxLength="3" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="Literal" MaxLength="25" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="XML_RAP_LITERAL" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="CTMNUType">
+    <Key>
+      <PropertyRef Name="MNUType" />
+      <PropertyRef Name="XML_RAP_LITERAL" />
+    </Key>
+    <Property Type="String" Name="MNUType" Nullable="false" MaxLength="2" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="Literal" MaxLength="25" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="XML_RAP_LITERAL" Nullable="false" MaxLength="35" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="CTPurposeCode">
+    <Key>
+      <PropertyRef Name="PUR" />
+      <PropertyRef Name="ORIGroup" />
+    </Key>
+    <Property Type="String" Name="PUR" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+    <Property Type="Int32" Name="QueryDissemCode" />
+    <Property Type="Int16" Name="ORIGroup" Nullable="false" />
+    <Property Type="String" Name="Literal" MaxLength="50" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="CTQueryDissemType">
+    <Key>
+      <PropertyRef Name="QueryDissemCode" />
+      <PropertyRef Name="QueryDissemType" />
+      <PropertyRef Name="ElectronicResponseFlag" />
+      <PropertyRef Name="BackgroundCheckFlag" />
+      <PropertyRef Name="ManualFlag" />
+    </Key>
+    <Property Type="Int32" Name="QueryDissemCode" Nullable="false" />
+    <Property Type="String" Name="QueryDissemType" Nullable="false" MaxLength="75" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="QueryDissemTypeLiteral" MaxLength="100" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="ElectronicResponseFlag" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="BackgroundCheckFlag" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="ManualFlag" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+    <Property Type="Int32" Name="RapsheetDissemNumber" />
+  </EntityType>
+  <EntityType Name="CTRace">
+    <Key>
+      <PropertyRef Name="RAC" />
+      <PropertyRef Name="XML_RAP_LITERAL" />
+    </Key>
+    <Property Type="String" Name="RAC" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="Literal" MaxLength="25" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="XML_RAP_LITERAL" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="CTSex">
+    <Key>
+      <PropertyRef Name="SEX" />
+      <PropertyRef Name="XML_RAP_LITERAL" />
+    </Key>
+    <Property Type="String" Name="SEX" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="Literal" MaxLength="25" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="XML_RAP_LITERAL" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="CTSkinColor">
+    <Key>
+      <PropertyRef Name="SKN" />
+      <PropertyRef Name="XML_RAP_LITERAL" />
+    </Key>
+    <Property Type="String" Name="SKN" Nullable="false" MaxLength="3" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="Literal" MaxLength="25" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="XML_RAP_LITERAL" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="CTSMT">
+    <Key>
+      <PropertyRef Name="SMT" />
+    </Key>
+    <Property Type="String" Name="SMT" Nullable="false" MaxLength="10" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Description" MaxLength="50" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="CTSMTDescription">
+    <Key>
+      <PropertyRef Name="SMTDescCode" />
+      <PropertyRef Name="SMTDescr" />
+    </Key>
+    <Property Type="Int16" Name="SMTDescCode" Nullable="false" />
+    <Property Type="String" Name="SMTDescr" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="SMTDescrType" MaxLength="1" FixedLength="true" Unicode="false" />
+  </EntityType>
+  <EntityType Name="CTState">
+    <Key>
+      <PropertyRef Name="StateCode" />
+    </Key>
+    <Property Type="String" Name="StateCode" Nullable="false" MaxLength="2" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="Literal" MaxLength="25" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="CTViolationCode">
+    <Key>
+      <PropertyRef Name="ViolCode" />
+      <PropertyRef Name="ViolDescr" />
+      <PropertyRef Name="CrimeLevel" />
+      <PropertyRef Name="SexOffenseFlag" />
+      <PropertyRef Name="Status" />
+    </Key>
+    <Property Type="String" Name="ViolCode" Nullable="false" MaxLength="7" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="ViolDescr" Nullable="false" MaxLength="60" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="KRS" MaxLength="22" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DEG" MaxLength="1" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="Class" MaxLength="1" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="CrimeLevel" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="SexOffenseFlag" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+    <Property Type="String" Name="Status" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+    <Property Type="DateTime" Name="EffectiveDate" Precision="3" />
+    <Property Type="DateTime" Name="ExpirationDate" Precision="3" />
+  </EntityType>
+  <EntityType Name="KaresTransaction">
+    <Key>
+      <PropertyRef Name="KaresTransactionID" />
+    </Key>
+    <Property Type="Guid" Name="KaresTransactionID" Nullable="false" />
+    <Property Type="String" Name="TransactionType" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="TransactionText" Nullable="false" MaxLength="Max" FixedLength="false" Unicode="false" />
+    <Property Type="Boolean" Name="TransSuccess" Nullable="false" />
+    <Property Type="String" Name="TransMessage" Nullable="false" MaxLength="1000" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="TransDate" Nullable="false" Precision="3" />
+  </EntityType>
+  <EntityType Name="tbAfisRefusedArrest">
+    <Key>
+      <PropertyRef Name="fdRefusedNewArrestID" />
+    </Key>
+    <Property Type="Int64" Name="fdRefusedNewArrestID" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="DateTime" Name="fdRefusedNewArrestDate" Precision="3" />
+    <Property Type="String" Name="fdRefusedNewArrestXML" MaxLength="Max" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="fdRefusedNewArrestFieldReason" MaxLength="Max" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="fdFlaggedBy" MaxLength="50" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="tbAOCRefusedDisposition">
+    <Key>
+      <PropertyRef Name="fdRefusedDispositionID" />
+    </Key>
+    <Property Type="Int64" Name="fdRefusedDispositionID" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="DateTime" Name="fdRefusedDispositionDate" Precision="3" />
+    <Property Type="String" Name="fdRefusedDispositionXML" MaxLength="Max" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="fdRefusedDispositionFieldReason" MaxLength="Max" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="fdFlaggedBy" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="fdCitationNumber" MaxLength="20" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="tbAuditTrail">
+    <Key>
+      <PropertyRef Name="fdAuditTrailID" />
+    </Key>
+    <Property Type="Int64" Name="fdAuditTrailID" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="DateTime" Name="fdAuditTrailDate" Nullable="false" Precision="3" />
+    <Property Type="String" Name="fdAuditTrailUser" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="fdAuditTrailMessage" MaxLength="Max" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="tbAuditTrailBackup">
+    <Key>
+      <PropertyRef Name="fdAuditTrailID" />
+    </Key>
+    <Property Type="Int64" Name="fdAuditTrailID" Nullable="false" />
+    <Property Type="DateTime" Name="fdAuditTrailDate" Nullable="false" Precision="3" />
+    <Property Type="String" Name="fdAuditTrailUser" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="fdAuditTrailMessage" MaxLength="Max" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="tbMessageCache">
+    <Key>
+      <PropertyRef Name="TCN" />
+    </Key>
+    <Property Type="String" Name="TCN" Nullable="false" MaxLength="25" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="XMLData" Nullable="false" MaxLength="Max" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="CacheDateTime" Nullable="false" Precision="3" />
+  </EntityType>
+  <EntityType Name="tbORIEval">
+    <Key>
+      <PropertyRef Name="fdORICode" />
+    </Key>
+    <Property Type="String" Name="fdORICode" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="fdORIDescription" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="tbStatistic">
+    <Key>
+      <PropertyRef Name="fdStatID" />
+    </Key>
+    <Property Type="Decimal" Name="fdStatID" Nullable="false" Precision="18" Scale="0" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="String" Name="fdStatType" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="fdStatDate" Nullable="false" Precision="3" />
+    <Property Type="Boolean" Name="fdStatAccepted" Nullable="false" />
+    <Property Type="DateTime" Name="fdStatDOB" Precision="3" />
+    <Property Type="String" Name="fdStatGender" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="fdStatRace" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="fdStatCounty" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="fdStatDetail" Nullable="false" MaxLength="Max" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="fdStatORI" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="fdStatDateArrested" Precision="3" />
+  </EntityType>
+  <EntityType Name="tbUserAudit">
+    <Key>
+      <PropertyRef Name="fdUserAuditID" />
+    </Key>
+    <Property Type="Int32" Name="fdUserAuditID" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Type="String" Name="fdUserAuditType" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="fdUserName" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="fdUserAuditDateTime" Nullable="false" Precision="3" />
+    <Property Type="String" Name="fdMachineUserName" MaxLength="40" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="fdComments" MaxLength="Max" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="tbUser">
+    <Key>
+      <PropertyRef Name="fdUserID" />
+    </Key>
+    <Property Type="String" Name="fdUserID" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="fdUserLongName" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="fdPassword" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="fdIsAdmin" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+  </EntityType>
+  <EntityType Name="tbViolationEval">
+    <Key>
+      <PropertyRef Name="fdViolationCode" />
+    </Key>
+    <Property Type="String" Name="fdViolationCode" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="fdViolationDescription" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="tbViolationNoFBI">
+    <Key>
+      <PropertyRef Name="fdViolationCode" />
+    </Key>
+    <Property Type="String" Name="fdViolationCode" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="fdViolationDescription" MaxLength="150" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="AFIS_TRANSACTIONS">
+    <Key>
+      <PropertyRef Name="TRANS_ID" />
+    </Key>
+    <Property Type="Guid" Name="TRANS_ID" Nullable="false" />
+    <Property Type="DateTime" Name="TRANS_DATE" Nullable="false" Precision="3" />
+    <Property Type="String" Name="TRANS_TYPE" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="TRANS_SOURCE" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="TRANS_TEXT" Nullable="false" MaxLength="Max" FixedLength="false" Unicode="false" />
+    <Property Type="Boolean" Name="TRANS_COMPLETE" Nullable="false" />
+  </EntityType>
+  <EntityType Name="AOC_TRIGGERS">
+    <Key>
+      <PropertyRef Name="CourtTriggerAssigmentID" />
+    </Key>
+    <Property Type="Guid" Name="CourtTriggerAssigmentID" Nullable="false" />
+    <Property Type="String" Name="SID" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="CitationNumber" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="FullName" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="DOB" Precision="3" />
+    <Property Type="String" Name="ORI" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="ArrestDate" Precision="3" />
+    <Property Type="String" Name="ArrestData" MaxLength="Max" FixedLength="false" Unicode="false" />
+    <Property Type="Boolean" Name="ForceTrap" Nullable="false" />
+    <Property Type="DateTime" Name="DateTriggerSent" Precision="3" />
+    <Property Type="Boolean" Name="TriggerSent" />
+    <Property Type="Int32" Name="CaseKey" />
+  </EntityType>
+  <EntityType Name="KaresRapsheet">
+    <Key>
+      <PropertyRef Name="RapsheetID" />
+    </Key>
+    <Property Type="Guid" Name="RapsheetID" Nullable="false" />
+    <Property Type="String" Name="TCN" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="SID" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="KaresID" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="StateRapsheet" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Type="String" Name="FBIRapsheet" MaxLength="Max" FixedLength="false" Unicode="false" />
+    <Property Type="Boolean" Name="RapSheetExists" />
+    <Property Type="DateTime" Name="CreatedDate" Nullable="false" Precision="3" />
+    <Property Type="DateTime" Name="ArchiveDate" Nullable="false" Precision="3" />
+  </EntityType>
+  <EntityType Name="SID_UPDATES">
+    <Key>
+      <PropertyRef Name="SidUpdateID" />
+    </Key>
+    <Property Type="Guid" Name="SidUpdateID" Nullable="false" />
+    <Property Type="String" Name="OLD_SID" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="NEW_SID" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Type="Int64" Name="CHANGE_SENT" />
+    <Property Type="DateTime" Name="DATE_SENT" Precision="3" />
+  </EntityType>
+  <EntityType Name="TRANSACTION_MASTER">
+    <Key>
+      <PropertyRef Name="TRANSACTION_ID" />
+    </Key>
+    <Property Type="Guid" Name="TRANSACTION_ID" Nullable="false" />
+    <Property Type="DateTime" Name="validTime" Nullable="false" Precision="3" />
+    <Property Type="String" Name="xmlInput" Nullable="false" MaxLength="Max" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="xmlOutput" Nullable="false" MaxLength="Max" FixedLength="false" Unicode="false" />
+  </EntityType>
+</Schema>

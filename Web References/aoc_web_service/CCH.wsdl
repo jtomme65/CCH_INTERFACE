@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://S200WebService/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" targetNamespace="http://S200WebService/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://S200WebService/">
+      <s:import namespace="http://www.w3.org/2001/XMLSchema" />
+      <s:element name="InsertArrest">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ds">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="InsertArrestResponse">
+        <s:complexType />
+      </s:element>
+      <s:element name="UpdateSID">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ds">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UpdateSIDResponse">
+        <s:complexType />
+      </s:element>
+      <s:element name="SelectEventList">
+        <s:complexType />
+      </s:element>
+      <s:element name="SelectEventListResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SelectEventListResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UpdateEventCase">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="case_id" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UpdateEventCaseResponse">
+        <s:complexType />
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="InsertArrestSoapIn">
+    <wsdl:part name="parameters" element="tns:InsertArrest" />
+  </wsdl:message>
+  <wsdl:message name="InsertArrestSoapOut">
+    <wsdl:part name="parameters" element="tns:InsertArrestResponse" />
+  </wsdl:message>
+  <wsdl:message name="UpdateSIDSoapIn">
+    <wsdl:part name="parameters" element="tns:UpdateSID" />
+  </wsdl:message>
+  <wsdl:message name="UpdateSIDSoapOut">
+    <wsdl:part name="parameters" element="tns:UpdateSIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="SelectEventListSoapIn">
+    <wsdl:part name="parameters" element="tns:SelectEventList" />
+  </wsdl:message>
+  <wsdl:message name="SelectEventListSoapOut">
+    <wsdl:part name="parameters" element="tns:SelectEventListResponse" />
+  </wsdl:message>
+  <wsdl:message name="UpdateEventCaseSoapIn">
+    <wsdl:part name="parameters" element="tns:UpdateEventCase" />
+  </wsdl:message>
+  <wsdl:message name="UpdateEventCaseSoapOut">
+    <wsdl:part name="parameters" element="tns:UpdateEventCaseResponse" />
+  </wsdl:message>
+  <wsdl:portType name="CCHSoap">
+    <wsdl:operation name="InsertArrest">
+      <wsdl:input message="tns:InsertArrestSoapIn" />
+      <wsdl:output message="tns:InsertArrestSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateSID">
+      <wsdl:input message="tns:UpdateSIDSoapIn" />
+      <wsdl:output message="tns:UpdateSIDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SelectEventList">
+      <wsdl:input message="tns:SelectEventListSoapIn" />
+      <wsdl:output message="tns:SelectEventListSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateEventCase">
+      <wsdl:input message="tns:UpdateEventCaseSoapIn" />
+      <wsdl:output message="tns:UpdateEventCaseSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="CCHSoap" type="tns:CCHSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="InsertArrest">
+      <soap:operation soapAction="http://S200WebService/InsertArrest" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateSID">
+      <soap:operation soapAction="http://S200WebService/UpdateSID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SelectEventList">
+      <soap:operation soapAction="http://S200WebService/SelectEventList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateEventCase">
+      <soap:operation soapAction="http://S200WebService/UpdateEventCase" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="CCH">
+    <documentation xmlns="http://schemas.xmlsoap.org/wsdl/" />
+    <wsdl:port name="CCHSoap" binding="tns:CCHSoap">
+      <soap:address location="http://localhost/wsCCH/CCH.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

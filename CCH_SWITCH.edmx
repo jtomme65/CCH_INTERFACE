@@ -1,0 +1,1597 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="2.0" xmlns:edmx="http://schemas.microsoft.com/ado/2008/10/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+    <Schema Namespace="CCH_SWITCHModel.Store" Alias="Self" Provider="System.Data.SqlClient" ProviderManifestToken="2008" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns="http://schemas.microsoft.com/ado/2009/02/edm/ssdl">
+        <EntityContainer Name="CCH_SWITCHModelStoreContainer">
+          <EntitySet Name="AFIS_TRANSACTIONS" EntityType="CCH_SWITCHModel.Store.AFIS_TRANSACTIONS" store:Type="Tables" Schema="dbo" />
+          <EntitySet Name="Agency" EntityType="CCH_SWITCHModel.Store.Agency" store:Type="Tables" store:Schema="dbo" store:Name="Agency">
+            <DefiningQuery>SELECT 
+      [Agency].[ORI] AS [ORI], 
+      [Agency].[MNE] AS [MNE], 
+      [Agency].[AGYL] AS [AGYL], 
+      [Agency].[AGYS] AS [AGYS], 
+      [Agency].[SNU] AS [SNU], 
+      [Agency].[SNA] AS [SNA], 
+      [Agency].[PO] AS [PO], 
+      [Agency].[CITY] AS [CITY], 
+      [Agency].[CTY] AS [CTY], 
+      [Agency].[STA] AS [STA], 
+      [Agency].[ZIP] AS [ZIP], 
+      [Agency].[TNO] AS [TNO], 
+      [Agency].[HitConfTNO] AS [HitConfTNO], 
+      [Agency].[FAX] AS [FAX], 
+      [Agency].[TAC] AS [TAC], 
+      [Agency].[AdminNAM] AS [AdminNAM], 
+      [Agency].[SecurityPOC] AS [SecurityPOC], 
+      [Agency].[Email] AS [Email], 
+      [Agency].[EnterDateTime] AS [EnterDateTime], 
+      [Agency].[EnterTerminalMNE] AS [EnterTerminalMNE], 
+      [Agency].[UpdateDateTime] AS [UpdateDateTime], 
+      [Agency].[UpdateTerminalMNE] AS [UpdateTerminalMNE], 
+      [Agency].[RETFLAG] AS [RETFLAG]
+      FROM [dbo].[Agency] AS [Agency]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="AOC_TRIGGERS" EntityType="CCH_SWITCHModel.Store.AOC_TRIGGERS" store:Type="Tables" Schema="dbo" />
+          <EntitySet Name="CTASCF" EntityType="CCH_SWITCHModel.Store.CTASCF" store:Type="Tables" store:Schema="dbo" store:Name="CTASCF">
+            <DefiningQuery>SELECT 
+      [CTASCF].[ASCF] AS [ASCF], 
+      [CTASCF].[Literal] AS [Literal]
+      FROM [dbo].[CTASCF] AS [CTASCF]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="CTClassifyORI" EntityType="CCH_SWITCHModel.Store.CTClassifyORI" store:Type="Tables" store:Schema="dbo" store:Name="CTClassifyORI">
+            <DefiningQuery>SELECT 
+      [CTClassifyORI].[GroupCode] AS [GroupCode], 
+      [CTClassifyORI].[Value] AS [Value], 
+      [CTClassifyORI].[Description] AS [Description]
+      FROM [dbo].[CTClassifyORI] AS [CTClassifyORI]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="CTClassifyTerminalMNE" EntityType="CCH_SWITCHModel.Store.CTClassifyTerminalMNE" store:Type="Tables" store:Schema="dbo" store:Name="CTClassifyTerminalMNE">
+            <DefiningQuery>SELECT 
+      [CTClassifyTerminalMNE].[GroupCode] AS [GroupCode], 
+      [CTClassifyTerminalMNE].[Value] AS [Value], 
+      [CTClassifyTerminalMNE].[Description] AS [Description]
+      FROM [dbo].[CTClassifyTerminalMNE] AS [CTClassifyTerminalMNE]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="CTConfinementType" EntityType="CCH_SWITCHModel.Store.CTConfinementType" store:Type="Tables" store:Schema="dbo" store:Name="CTConfinementType">
+            <DefiningQuery>SELECT 
+      [CTConfinementType].[ConfinementType] AS [ConfinementType], 
+      [CTConfinementType].[Literal] AS [Literal]
+      FROM [dbo].[CTConfinementType] AS [CTConfinementType]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="CTCountry" EntityType="CCH_SWITCHModel.Store.CTCountry" store:Type="Tables" store:Schema="dbo" store:Name="CTCountry">
+            <DefiningQuery>SELECT 
+      [CTCountry].[CountryCode] AS [CountryCode], 
+      [CTCountry].[Description] AS [Description]
+      FROM [dbo].[CTCountry] AS [CTCountry]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="CTCounty" EntityType="CCH_SWITCHModel.Store.CTCounty" store:Type="Tables" store:Schema="dbo" store:Name="CTCounty">
+            <DefiningQuery>SELECT 
+      [CTCounty].[CTYCode] AS [CTYCode], 
+      [CTCounty].[CTYName] AS [CTYName]
+      FROM [dbo].[CTCounty] AS [CTCounty]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="CTCourtDisposition" EntityType="CCH_SWITCHModel.Store.CTCourtDisposition" store:Type="Tables" store:Schema="dbo" store:Name="CTCourtDisposition">
+            <DefiningQuery>SELECT 
+      [CTCourtDisposition].[CourtDisposition] AS [CourtDisposition], 
+      [CTCourtDisposition].[CourtDispoShort] AS [CourtDispoShort], 
+      [CTCourtDisposition].[ConvictionFlag] AS [ConvictionFlag], 
+      [CTCourtDisposition].[Literal] AS [Literal], 
+      [CTCourtDisposition].[FinalDispo] AS [FinalDispo]
+      FROM [dbo].[CTCourtDisposition] AS [CTCourtDisposition]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="CTCrimeLevel" EntityType="CCH_SWITCHModel.Store.CTCrimeLevel" store:Type="Tables" store:Schema="dbo" store:Name="CTCrimeLevel">
+            <DefiningQuery>SELECT 
+      [CTCrimeLevel].[CrimeLevel] AS [CrimeLevel], 
+      [CTCrimeLevel].[Literal] AS [Literal], 
+      [CTCrimeLevel].[XML_RAP_LITERAL] AS [XML_RAP_LITERAL]
+      FROM [dbo].[CTCrimeLevel] AS [CTCrimeLevel]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="CTEyeColor" EntityType="CCH_SWITCHModel.Store.CTEyeColor" store:Type="Tables" store:Schema="dbo" store:Name="CTEyeColor">
+            <DefiningQuery>SELECT 
+      [CTEyeColor].[EYE] AS [EYE], 
+      [CTEyeColor].[Literal] AS [Literal], 
+      [CTEyeColor].[XML_RAP_LITERAL] AS [XML_RAP_LITERAL]
+      FROM [dbo].[CTEyeColor] AS [CTEyeColor]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="CTHairColor" EntityType="CCH_SWITCHModel.Store.CTHairColor" store:Type="Tables" store:Schema="dbo" store:Name="CTHairColor">
+            <DefiningQuery>SELECT 
+      [CTHairColor].[HAI] AS [HAI], 
+      [CTHairColor].[Literal] AS [Literal], 
+      [CTHairColor].[XML_RAP_LITERAL] AS [XML_RAP_LITERAL]
+      FROM [dbo].[CTHairColor] AS [CTHairColor]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="CTMNUType" EntityType="CCH_SWITCHModel.Store.CTMNUType" store:Type="Tables" store:Schema="dbo" store:Name="CTMNUType">
+            <DefiningQuery>SELECT 
+      [CTMNUType].[MNUType] AS [MNUType], 
+      [CTMNUType].[Literal] AS [Literal], 
+      [CTMNUType].[XML_RAP_LITERAL] AS [XML_RAP_LITERAL]
+      FROM [dbo].[CTMNUType] AS [CTMNUType]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="CTPurposeCode" EntityType="CCH_SWITCHModel.Store.CTPurposeCode" store:Type="Tables" store:Schema="dbo" store:Name="CTPurposeCode">
+            <DefiningQuery>SELECT 
+      [CTPurposeCode].[PUR] AS [PUR], 
+      [CTPurposeCode].[QueryDissemCode] AS [QueryDissemCode], 
+      [CTPurposeCode].[ORIGroup] AS [ORIGroup], 
+      [CTPurposeCode].[Literal] AS [Literal]
+      FROM [dbo].[CTPurposeCode] AS [CTPurposeCode]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="CTQueryDissemType" EntityType="CCH_SWITCHModel.Store.CTQueryDissemType" store:Type="Tables" store:Schema="dbo" store:Name="CTQueryDissemType">
+            <DefiningQuery>SELECT 
+      [CTQueryDissemType].[QueryDissemCode] AS [QueryDissemCode], 
+      [CTQueryDissemType].[QueryDissemType] AS [QueryDissemType], 
+      [CTQueryDissemType].[QueryDissemTypeLiteral] AS [QueryDissemTypeLiteral], 
+      [CTQueryDissemType].[ElectronicResponseFlag] AS [ElectronicResponseFlag], 
+      [CTQueryDissemType].[BackgroundCheckFlag] AS [BackgroundCheckFlag], 
+      [CTQueryDissemType].[ManualFlag] AS [ManualFlag], 
+      [CTQueryDissemType].[RapsheetDissemNumber] AS [RapsheetDissemNumber]
+      FROM [dbo].[CTQueryDissemType] AS [CTQueryDissemType]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="CTRace" EntityType="CCH_SWITCHModel.Store.CTRace" store:Type="Tables" store:Schema="dbo" store:Name="CTRace">
+            <DefiningQuery>SELECT 
+      [CTRace].[RAC] AS [RAC], 
+      [CTRace].[Literal] AS [Literal], 
+      [CTRace].[XML_RAP_LITERAL] AS [XML_RAP_LITERAL]
+      FROM [dbo].[CTRace] AS [CTRace]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="CTSex" EntityType="CCH_SWITCHModel.Store.CTSex" store:Type="Tables" store:Schema="dbo" store:Name="CTSex">
+            <DefiningQuery>SELECT 
+      [CTSex].[SEX] AS [SEX], 
+      [CTSex].[Literal] AS [Literal], 
+      [CTSex].[XML_RAP_LITERAL] AS [XML_RAP_LITERAL]
+      FROM [dbo].[CTSex] AS [CTSex]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="CTSkinColor" EntityType="CCH_SWITCHModel.Store.CTSkinColor" store:Type="Tables" store:Schema="dbo" store:Name="CTSkinColor">
+            <DefiningQuery>SELECT 
+      [CTSkinColor].[SKN] AS [SKN], 
+      [CTSkinColor].[Literal] AS [Literal], 
+      [CTSkinColor].[XML_RAP_LITERAL] AS [XML_RAP_LITERAL]
+      FROM [dbo].[CTSkinColor] AS [CTSkinColor]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="CTSMT" EntityType="CCH_SWITCHModel.Store.CTSMT" store:Type="Tables" store:Schema="dbo" store:Name="CTSMT">
+            <DefiningQuery>SELECT 
+      [CTSMT].[SMT] AS [SMT], 
+      [CTSMT].[Description] AS [Description]
+      FROM [dbo].[CTSMT] AS [CTSMT]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="CTSMTDescription" EntityType="CCH_SWITCHModel.Store.CTSMTDescription" store:Type="Tables" store:Schema="dbo" store:Name="CTSMTDescription">
+            <DefiningQuery>SELECT 
+      [CTSMTDescription].[SMTDescCode] AS [SMTDescCode], 
+      [CTSMTDescription].[SMTDescr] AS [SMTDescr], 
+      [CTSMTDescription].[SMTDescrType] AS [SMTDescrType]
+      FROM [dbo].[CTSMTDescription] AS [CTSMTDescription]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="CTState" EntityType="CCH_SWITCHModel.Store.CTState" store:Type="Tables" store:Schema="dbo" store:Name="CTState">
+            <DefiningQuery>SELECT 
+      [CTState].[StateCode] AS [StateCode], 
+      [CTState].[Literal] AS [Literal]
+      FROM [dbo].[CTState] AS [CTState]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="CTViolationCode" EntityType="CCH_SWITCHModel.Store.CTViolationCode" store:Type="Tables" store:Schema="dbo" store:Name="CTViolationCode">
+            <DefiningQuery>SELECT 
+      [CTViolationCode].[ViolCode] AS [ViolCode], 
+      [CTViolationCode].[ViolDescr] AS [ViolDescr], 
+      [CTViolationCode].[KRS] AS [KRS], 
+      [CTViolationCode].[DEG] AS [DEG], 
+      [CTViolationCode].[Class] AS [Class], 
+      [CTViolationCode].[CrimeLevel] AS [CrimeLevel], 
+      [CTViolationCode].[SexOffenseFlag] AS [SexOffenseFlag], 
+      [CTViolationCode].[Status] AS [Status], 
+      [CTViolationCode].[EffectiveDate] AS [EffectiveDate], 
+      [CTViolationCode].[ExpirationDate] AS [ExpirationDate]
+      FROM [dbo].[CTViolationCode] AS [CTViolationCode]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="KaresRapsheets" EntityType="CCH_SWITCHModel.Store.KaresRapsheets" store:Type="Tables" Schema="dbo" />
+          <EntitySet Name="KaresTransaction" EntityType="CCH_SWITCHModel.Store.KaresTransaction" store:Type="Tables" Schema="dbo" />
+          <EntitySet Name="SID_UPDATES" EntityType="CCH_SWITCHModel.Store.SID_UPDATES" store:Type="Tables" Schema="dbo" />
+          <EntitySet Name="tbAfisRefusedArrests" EntityType="CCH_SWITCHModel.Store.tbAfisRefusedArrests" store:Type="Tables" Schema="dbo" />
+          <EntitySet Name="tbAOCRefusedDispositions" EntityType="CCH_SWITCHModel.Store.tbAOCRefusedDispositions" store:Type="Tables" Schema="dbo" />
+          <EntitySet Name="tbAuditTrail" EntityType="CCH_SWITCHModel.Store.tbAuditTrail" store:Type="Tables" Schema="dbo" />
+          <EntitySet Name="tbAuditTrailBackup" EntityType="CCH_SWITCHModel.Store.tbAuditTrailBackup" store:Type="Tables" Schema="dbo" />
+          <EntitySet Name="tbMessageCache" EntityType="CCH_SWITCHModel.Store.tbMessageCache" store:Type="Tables" Schema="dbo" />
+          <EntitySet Name="tbORIEvals" EntityType="CCH_SWITCHModel.Store.tbORIEvals" store:Type="Tables" Schema="dbo" />
+          <EntitySet Name="tbStatistics" EntityType="CCH_SWITCHModel.Store.tbStatistics" store:Type="Tables" Schema="dbo" />
+          <EntitySet Name="tbUserAudits" EntityType="CCH_SWITCHModel.Store.tbUserAudits" store:Type="Tables" Schema="dbo" />
+          <EntitySet Name="tbUsers" EntityType="CCH_SWITCHModel.Store.tbUsers" store:Type="Tables" Schema="dbo" />
+          <EntitySet Name="tbViolationEvals" EntityType="CCH_SWITCHModel.Store.tbViolationEvals" store:Type="Tables" Schema="dbo" />
+          <EntitySet Name="tbViolationNoFBI" EntityType="CCH_SWITCHModel.Store.tbViolationNoFBI" store:Type="Tables" Schema="dbo" />
+          <EntitySet Name="TRANSACTION_MASTER" EntityType="CCH_SWITCHModel.Store.TRANSACTION_MASTER" store:Type="Tables" Schema="dbo" />
+        </EntityContainer>
+        <EntityType Name="AFIS_TRANSACTIONS">
+          <Key>
+            <PropertyRef Name="TRANS_ID" />
+          </Key>
+          <Property Name="TRANS_ID" Type="uniqueidentifier" Nullable="false" />
+          <Property Name="TRANS_DATE" Type="datetime" Nullable="false" />
+          <Property Name="TRANS_TYPE" Type="varchar" Nullable="false" MaxLength="20" />
+          <Property Name="TRANS_SOURCE" Type="varchar" Nullable="false" MaxLength="20" />
+          <Property Name="TRANS_TEXT" Type="varchar(max)" Nullable="false" />
+          <Property Name="TRANS_COMPLETE" Type="bit" Nullable="false" />
+        </EntityType>
+        <!--Errors Found During Generation:
+      warning 6002: The table/view 'CCH_SWITCH.dbo.Agency' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.
+      -->
+        <EntityType Name="Agency">
+          <Key>
+            <PropertyRef Name="ORI" />
+            <PropertyRef Name="MNE" />
+            <PropertyRef Name="AGYL" />
+            <PropertyRef Name="CITY" />
+            <PropertyRef Name="CTY" />
+            <PropertyRef Name="STA" />
+            <PropertyRef Name="ZIP" />
+            <PropertyRef Name="EnterDateTime" />
+            <PropertyRef Name="EnterTerminalMNE" />
+            <PropertyRef Name="RETFLAG" />
+          </Key>
+          <Property Name="ORI" Type="char" Nullable="false" MaxLength="9" />
+          <Property Name="MNE" Type="varchar" Nullable="false" MaxLength="15" />
+          <Property Name="AGYL" Type="varchar" Nullable="false" MaxLength="90" />
+          <Property Name="AGYS" Type="varchar" MaxLength="47" />
+          <Property Name="SNU" Type="varchar" MaxLength="7" />
+          <Property Name="SNA" Type="varchar" MaxLength="25" />
+          <Property Name="PO" Type="varchar" MaxLength="20" />
+          <Property Name="CITY" Type="varchar" Nullable="false" MaxLength="20" />
+          <Property Name="CTY" Type="smallint" Nullable="false" />
+          <Property Name="STA" Type="char" Nullable="false" MaxLength="2" />
+          <Property Name="ZIP" Type="varchar" Nullable="false" MaxLength="9" />
+          <Property Name="TNO" Type="varchar" MaxLength="12" />
+          <Property Name="HitConfTNO" Type="varchar" MaxLength="12" />
+          <Property Name="FAX" Type="varchar" MaxLength="12" />
+          <Property Name="TAC" Type="varchar" MaxLength="40" />
+          <Property Name="AdminNAM" Type="varchar" MaxLength="40" />
+          <Property Name="SecurityPOC" Type="varchar" MaxLength="40" />
+          <Property Name="Email" Type="varchar" MaxLength="100" />
+          <Property Name="EnterDateTime" Type="datetime" Nullable="false" />
+          <Property Name="EnterTerminalMNE" Type="varchar" Nullable="false" MaxLength="15" />
+          <Property Name="UpdateDateTime" Type="datetime" />
+          <Property Name="UpdateTerminalMNE" Type="varchar" MaxLength="15" />
+          <Property Name="RETFLAG" Type="char" Nullable="false" MaxLength="1" />
+        </EntityType>
+        <EntityType Name="AOC_TRIGGERS">
+          <Key>
+            <PropertyRef Name="CourtTriggerAssigmentID" />
+          </Key>
+          <Property Name="CourtTriggerAssigmentID" Type="uniqueidentifier" Nullable="false" />
+          <Property Name="SID" Type="varchar" Nullable="false" MaxLength="20" />
+          <Property Name="CitationNumber" Type="varchar" Nullable="false" MaxLength="20" />
+          <Property Name="FullName" Type="varchar" MaxLength="100" />
+          <Property Name="DOB" Type="datetime" />
+          <Property Name="ORI" Type="varchar" MaxLength="20" />
+          <Property Name="ArrestDate" Type="datetime" />
+          <Property Name="ArrestData" Type="varchar(max)" />
+          <Property Name="ForceTrap" Type="bit" Nullable="false" />
+          <Property Name="DateTriggerSent" Type="datetime" />
+          <Property Name="TriggerSent" Type="bit" />
+          <Property Name="CaseKey" Type="int" />
+        </EntityType>
+        <!--Errors Found During Generation:
+      warning 6002: The table/view 'CCH_SWITCH.dbo.CTASCF' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.
+      -->
+        <EntityType Name="CTASCF">
+          <Key>
+            <PropertyRef Name="ASCF" />
+          </Key>
+          <Property Name="ASCF" Type="int" Nullable="false" />
+          <Property Name="Literal" Type="varchar" MaxLength="30" />
+        </EntityType>
+        <!--Errors Found During Generation:
+      warning 6002: The table/view 'CCH_SWITCH.dbo.CTClassifyORI' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.
+      -->
+        <EntityType Name="CTClassifyORI">
+          <Key>
+            <PropertyRef Name="GroupCode" />
+            <PropertyRef Name="Value" />
+          </Key>
+          <Property Name="GroupCode" Type="smallint" Nullable="false" />
+          <Property Name="Value" Type="char" Nullable="false" MaxLength="9" />
+          <Property Name="Description" Type="varchar" MaxLength="150" />
+        </EntityType>
+        <!--Errors Found During Generation:
+      warning 6002: The table/view 'CCH_SWITCH.dbo.CTClassifyTerminalMNE' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.
+      -->
+        <EntityType Name="CTClassifyTerminalMNE">
+          <Key>
+            <PropertyRef Name="GroupCode" />
+            <PropertyRef Name="Value" />
+          </Key>
+          <Property Name="GroupCode" Type="smallint" Nullable="false" />
+          <Property Name="Value" Type="char" Nullable="false" MaxLength="5" />
+          <Property Name="Description" Type="varchar" MaxLength="150" />
+        </EntityType>
+        <!--Errors Found During Generation:
+      warning 6002: The table/view 'CCH_SWITCH.dbo.CTConfinementType' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.
+      -->
+        <EntityType Name="CTConfinementType">
+          <Key>
+            <PropertyRef Name="ConfinementType" />
+          </Key>
+          <Property Name="ConfinementType" Type="char" Nullable="false" MaxLength="1" />
+          <Property Name="Literal" Type="varchar" MaxLength="25" />
+        </EntityType>
+        <!--Errors Found During Generation:
+      warning 6002: The table/view 'CCH_SWITCH.dbo.CTCountry' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.
+      -->
+        <EntityType Name="CTCountry">
+          <Key>
+            <PropertyRef Name="CountryCode" />
+          </Key>
+          <Property Name="CountryCode" Type="char" Nullable="false" MaxLength="2" />
+          <Property Name="Description" Type="varchar" MaxLength="50" />
+        </EntityType>
+        <!--Errors Found During Generation:
+      warning 6002: The table/view 'CCH_SWITCH.dbo.CTCounty' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.
+      -->
+        <EntityType Name="CTCounty">
+          <Key>
+            <PropertyRef Name="CTYCode" />
+            <PropertyRef Name="CTYName" />
+          </Key>
+          <Property Name="CTYCode" Type="smallint" Nullable="false" />
+          <Property Name="CTYName" Type="varchar" Nullable="false" MaxLength="20" />
+        </EntityType>
+        <!--Errors Found During Generation:
+      warning 6002: The table/view 'CCH_SWITCH.dbo.CTCourtDisposition' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.
+      -->
+        <EntityType Name="CTCourtDisposition">
+          <Key>
+            <PropertyRef Name="CourtDisposition" />
+            <PropertyRef Name="CourtDispoShort" />
+            <PropertyRef Name="ConvictionFlag" />
+            <PropertyRef Name="Literal" />
+            <PropertyRef Name="FinalDispo" />
+          </Key>
+          <Property Name="CourtDisposition" Type="int" Nullable="false" />
+          <Property Name="CourtDispoShort" Type="varchar" Nullable="false" MaxLength="5" />
+          <Property Name="ConvictionFlag" Type="char" Nullable="false" MaxLength="1" />
+          <Property Name="Literal" Type="varchar" Nullable="false" MaxLength="35" />
+          <Property Name="FinalDispo" Type="char" Nullable="false" MaxLength="1" />
+        </EntityType>
+        <!--Errors Found During Generation:
+      warning 6002: The table/view 'CCH_SWITCH.dbo.CTCrimeLevel' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.
+      -->
+        <EntityType Name="CTCrimeLevel">
+          <Key>
+            <PropertyRef Name="CrimeLevel" />
+            <PropertyRef Name="XML_RAP_LITERAL" />
+          </Key>
+          <Property Name="CrimeLevel" Type="char" Nullable="false" MaxLength="1" />
+          <Property Name="Literal" Type="varchar" MaxLength="25" />
+          <Property Name="XML_RAP_LITERAL" Type="varchar" Nullable="false" MaxLength="20" />
+        </EntityType>
+        <!--Errors Found During Generation:
+      warning 6002: The table/view 'CCH_SWITCH.dbo.CTEyeColor' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.
+      -->
+        <EntityType Name="CTEyeColor">
+          <Key>
+            <PropertyRef Name="EYE" />
+            <PropertyRef Name="XML_RAP_LITERAL" />
+          </Key>
+          <Property Name="EYE" Type="char" Nullable="false" MaxLength="3" />
+          <Property Name="Literal" Type="varchar" MaxLength="25" />
+          <Property Name="XML_RAP_LITERAL" Type="varchar" Nullable="false" MaxLength="20" />
+        </EntityType>
+        <!--Errors Found During Generation:
+      warning 6002: The table/view 'CCH_SWITCH.dbo.CTHairColor' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.
+      -->
+        <EntityType Name="CTHairColor">
+          <Key>
+            <PropertyRef Name="HAI" />
+            <PropertyRef Name="XML_RAP_LITERAL" />
+          </Key>
+          <Property Name="HAI" Type="char" Nullable="false" MaxLength="3" />
+          <Property Name="Literal" Type="varchar" MaxLength="25" />
+          <Property Name="XML_RAP_LITERAL" Type="varchar" Nullable="false" MaxLength="20" />
+        </EntityType>
+        <!--Errors Found During Generation:
+      warning 6002: The table/view 'CCH_SWITCH.dbo.CTMNUType' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.
+      -->
+        <EntityType Name="CTMNUType">
+          <Key>
+            <PropertyRef Name="MNUType" />
+            <PropertyRef Name="XML_RAP_LITERAL" />
+          </Key>
+          <Property Name="MNUType" Type="char" Nullable="false" MaxLength="2" />
+          <Property Name="Literal" Type="varchar" MaxLength="25" />
+          <Property Name="XML_RAP_LITERAL" Type="varchar" Nullable="false" MaxLength="35" />
+        </EntityType>
+        <!--Errors Found During Generation:
+      warning 6002: The table/view 'CCH_SWITCH.dbo.CTPurposeCode' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.
+      -->
+        <EntityType Name="CTPurposeCode">
+          <Key>
+            <PropertyRef Name="PUR" />
+            <PropertyRef Name="ORIGroup" />
+          </Key>
+          <Property Name="PUR" Type="char" Nullable="false" MaxLength="1" />
+          <Property Name="QueryDissemCode" Type="int" />
+          <Property Name="ORIGroup" Type="smallint" Nullable="false" />
+          <Property Name="Literal" Type="varchar" MaxLength="50" />
+        </EntityType>
+        <!--Errors Found During Generation:
+      warning 6002: The table/view 'CCH_SWITCH.dbo.CTQueryDissemType' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.
+      -->
+        <EntityType Name="CTQueryDissemType">
+          <Key>
+            <PropertyRef Name="QueryDissemCode" />
+            <PropertyRef Name="QueryDissemType" />
+            <PropertyRef Name="ElectronicResponseFlag" />
+            <PropertyRef Name="BackgroundCheckFlag" />
+            <PropertyRef Name="ManualFlag" />
+          </Key>
+          <Property Name="QueryDissemCode" Type="int" Nullable="false" />
+          <Property Name="QueryDissemType" Type="char" Nullable="false" MaxLength="75" />
+          <Property Name="QueryDissemTypeLiteral" Type="char" MaxLength="100" />
+          <Property Name="ElectronicResponseFlag" Type="char" Nullable="false" MaxLength="1" />
+          <Property Name="BackgroundCheckFlag" Type="char" Nullable="false" MaxLength="1" />
+          <Property Name="ManualFlag" Type="char" Nullable="false" MaxLength="1" />
+          <Property Name="RapsheetDissemNumber" Type="int" />
+        </EntityType>
+        <!--Errors Found During Generation:
+      warning 6002: The table/view 'CCH_SWITCH.dbo.CTRace' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.
+      -->
+        <EntityType Name="CTRace">
+          <Key>
+            <PropertyRef Name="RAC" />
+            <PropertyRef Name="XML_RAP_LITERAL" />
+          </Key>
+          <Property Name="RAC" Type="char" Nullable="false" MaxLength="1" />
+          <Property Name="Literal" Type="varchar" MaxLength="25" />
+          <Property Name="XML_RAP_LITERAL" Type="varchar" Nullable="false" MaxLength="20" />
+        </EntityType>
+        <!--Errors Found During Generation:
+      warning 6002: The table/view 'CCH_SWITCH.dbo.CTSex' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.
+      -->
+        <EntityType Name="CTSex">
+          <Key>
+            <PropertyRef Name="SEX" />
+            <PropertyRef Name="XML_RAP_LITERAL" />
+          </Key>
+          <Property Name="SEX" Type="char" Nullable="false" MaxLength="1" />
+          <Property Name="Literal" Type="varchar" MaxLength="25" />
+          <Property Name="XML_RAP_LITERAL" Type="varchar" Nullable="false" MaxLength="20" />
+        </EntityType>
+        <!--Errors Found During Generation:
+      warning 6002: The table/view 'CCH_SWITCH.dbo.CTSkinColor' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.
+      -->
+        <EntityType Name="CTSkinColor">
+          <Key>
+            <PropertyRef Name="SKN" />
+            <PropertyRef Name="XML_RAP_LITERAL" />
+          </Key>
+          <Property Name="SKN" Type="char" Nullable="false" MaxLength="3" />
+          <Property Name="Literal" Type="varchar" MaxLength="25" />
+          <Property Name="XML_RAP_LITERAL" Type="varchar" Nullable="false" MaxLength="20" />
+        </EntityType>
+        <!--Errors Found During Generation:
+      warning 6002: The table/view 'CCH_SWITCH.dbo.CTSMT' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.
+      -->
+        <EntityType Name="CTSMT">
+          <Key>
+            <PropertyRef Name="SMT" />
+          </Key>
+          <Property Name="SMT" Type="varchar" Nullable="false" MaxLength="10" />
+          <Property Name="Description" Type="varchar" MaxLength="50" />
+        </EntityType>
+        <!--Errors Found During Generation:
+      warning 6002: The table/view 'CCH_SWITCH.dbo.CTSMTDescription' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.
+      -->
+        <EntityType Name="CTSMTDescription">
+          <Key>
+            <PropertyRef Name="SMTDescCode" />
+            <PropertyRef Name="SMTDescr" />
+          </Key>
+          <Property Name="SMTDescCode" Type="smallint" Nullable="false" />
+          <Property Name="SMTDescr" Type="varchar" Nullable="false" MaxLength="50" />
+          <Property Name="SMTDescrType" Type="char" MaxLength="1" />
+        </EntityType>
+        <!--Errors Found During Generation:
+      warning 6002: The table/view 'CCH_SWITCH.dbo.CTState' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.
+      -->
+        <EntityType Name="CTState">
+          <Key>
+            <PropertyRef Name="StateCode" />
+          </Key>
+          <Property Name="StateCode" Type="char" Nullable="false" MaxLength="2" />
+          <Property Name="Literal" Type="varchar" MaxLength="25" />
+        </EntityType>
+        <!--Errors Found During Generation:
+      warning 6002: The table/view 'CCH_SWITCH.dbo.CTViolationCode' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.
+      -->
+        <EntityType Name="CTViolationCode">
+          <Key>
+            <PropertyRef Name="ViolCode" />
+            <PropertyRef Name="ViolDescr" />
+            <PropertyRef Name="CrimeLevel" />
+            <PropertyRef Name="SexOffenseFlag" />
+            <PropertyRef Name="Status" />
+          </Key>
+          <Property Name="ViolCode" Type="varchar" Nullable="false" MaxLength="7" />
+          <Property Name="ViolDescr" Type="varchar" Nullable="false" MaxLength="60" />
+          <Property Name="KRS" Type="varchar" MaxLength="22" />
+          <Property Name="DEG" Type="char" MaxLength="1" />
+          <Property Name="Class" Type="char" MaxLength="1" />
+          <Property Name="CrimeLevel" Type="char" Nullable="false" MaxLength="1" />
+          <Property Name="SexOffenseFlag" Type="char" Nullable="false" MaxLength="1" />
+          <Property Name="Status" Type="char" Nullable="false" MaxLength="1" />
+          <Property Name="EffectiveDate" Type="datetime" />
+          <Property Name="ExpirationDate" Type="datetime" />
+        </EntityType>
+        <EntityType Name="KaresRapsheets">
+          <Key>
+            <PropertyRef Name="RapsheetID" />
+          </Key>
+          <Property Name="RapsheetID" Type="uniqueidentifier" Nullable="false" />
+          <Property Name="TCN" Type="varchar" Nullable="false" MaxLength="50" />
+          <Property Name="SID" Type="varchar" MaxLength="50" />
+          <Property Name="KaresID" Type="varchar" MaxLength="50" />
+          <Property Name="StateRapsheet" Type="xml" />
+          <Property Name="FBIRapsheet" Type="varchar(max)" />
+          <Property Name="RapSheetExists" Type="bit" />
+          <Property Name="CreatedDate" Type="datetime" Nullable="false" />
+          <Property Name="ArchiveDate" Type="datetime" Nullable="false" />
+        </EntityType>
+        <EntityType Name="KaresTransaction">
+          <Key>
+            <PropertyRef Name="KaresTransactionID" />
+          </Key>
+          <Property Name="KaresTransactionID" Type="uniqueidentifier" Nullable="false" />
+          <Property Name="TransactionType" Type="varchar" Nullable="false" MaxLength="50" />
+          <Property Name="TransactionText" Type="varchar(max)" Nullable="false" />
+          <Property Name="TransSuccess" Type="bit" Nullable="false" />
+          <Property Name="TransMessage" Type="varchar" Nullable="false" MaxLength="1000" />
+          <Property Name="TransDate" Type="datetime" Nullable="false" />
+        </EntityType>
+        <EntityType Name="SID_UPDATES">
+          <Key>
+            <PropertyRef Name="SidUpdateID" />
+          </Key>
+          <Property Name="SidUpdateID" Type="uniqueidentifier" Nullable="false" />
+          <Property Name="OLD_SID" Type="varchar" Nullable="false" MaxLength="20" />
+          <Property Name="NEW_SID" Type="varchar" Nullable="false" MaxLength="20" />
+          <Property Name="CHANGE_SENT" Type="bigint" />
+          <Property Name="DATE_SENT" Type="datetime" />
+        </EntityType>
+        <EntityType Name="tbAfisRefusedArrests">
+          <Key>
+            <PropertyRef Name="fdRefusedNewArrestID" />
+          </Key>
+          <Property Name="fdRefusedNewArrestID" Type="bigint" Nullable="false" StoreGeneratedPattern="Identity" />
+          <Property Name="fdRefusedNewArrestDate" Type="datetime" />
+          <Property Name="fdRefusedNewArrestXML" Type="text" />
+          <Property Name="fdRefusedNewArrestFieldReason" Type="text" />
+          <Property Name="fdFlaggedBy" Type="varchar" MaxLength="50" />
+        </EntityType>
+        <EntityType Name="tbAOCRefusedDispositions">
+          <Key>
+            <PropertyRef Name="fdRefusedDispositionID" />
+          </Key>
+          <Property Name="fdRefusedDispositionID" Type="bigint" Nullable="false" StoreGeneratedPattern="Identity" />
+          <Property Name="fdRefusedDispositionDate" Type="datetime" />
+          <Property Name="fdCitationNumber" Type="varchar" MaxLength="20" />
+          <Property Name="fdRefusedDispositionXML" Type="text" />
+          <Property Name="fdRefusedDispositionFieldReason" Type="text" />
+          <Property Name="fdFlaggedBy" Type="varchar" MaxLength="50" />
+        </EntityType>
+        <EntityType Name="tbAuditTrail">
+          <Key>
+            <PropertyRef Name="fdAuditTrailID" />
+          </Key>
+          <Property Name="fdAuditTrailID" Type="bigint" Nullable="false" StoreGeneratedPattern="Identity" />
+          <Property Name="fdAuditTrailDate" Type="datetime" Nullable="false" />
+          <Property Name="fdAuditTrailUser" Type="varchar" Nullable="false" MaxLength="50" />
+          <Property Name="fdAuditTrailMessage" Type="text" />
+        </EntityType>
+        <EntityType Name="tbAuditTrailBackup">
+          <Key>
+            <PropertyRef Name="fdAuditTrailID" />
+          </Key>
+          <Property Name="fdAuditTrailID" Type="bigint" Nullable="false" />
+          <Property Name="fdAuditTrailDate" Type="datetime" Nullable="false" />
+          <Property Name="fdAuditTrailUser" Type="varchar" Nullable="false" MaxLength="50" />
+          <Property Name="fdAuditTrailMessage" Type="text" />
+        </EntityType>
+        <EntityType Name="tbMessageCache">
+          <Key>
+            <PropertyRef Name="TCN" />
+          </Key>
+          <Property Name="TCN" Type="varchar" Nullable="false" MaxLength="25" />
+          <Property Name="XMLData" Type="varchar(max)" Nullable="false" />
+          <Property Name="CacheDateTime" Type="datetime" Nullable="false" />
+        </EntityType>
+        <EntityType Name="tbORIEvals">
+          <Key>
+            <PropertyRef Name="fdORICode" />
+          </Key>
+          <Property Name="fdORICode" Type="varchar" Nullable="false" MaxLength="20" />
+          <Property Name="fdORIDescription" Type="varchar" Nullable="false" MaxLength="100" />
+        </EntityType>
+        <EntityType Name="tbStatistics">
+          <Key>
+            <PropertyRef Name="fdStatID" />
+          </Key>
+          <Property Name="fdStatID" Type="numeric" Nullable="false" StoreGeneratedPattern="Identity" />
+          <Property Name="fdStatType" Type="varchar" Nullable="false" MaxLength="50" />
+          <Property Name="fdStatDate" Type="datetime" Nullable="false" />
+          <Property Name="fdStatAccepted" Type="bit" Nullable="false" />
+          <Property Name="fdStatDOB" Type="datetime" />
+          <Property Name="fdStatGender" Type="varchar" MaxLength="50" />
+          <Property Name="fdStatRace" Type="varchar" MaxLength="50" />
+          <Property Name="fdStatCounty" Type="varchar" MaxLength="50" />
+          <Property Name="fdStatDetail" Type="text" Nullable="false" />
+          <Property Name="fdStatORI" Type="varchar" MaxLength="20" />
+          <Property Name="fdStatDateArrested" Type="datetime" />
+        </EntityType>
+        <EntityType Name="tbUserAudits">
+          <Key>
+            <PropertyRef Name="fdUserAuditID" />
+          </Key>
+          <Property Name="fdUserAuditID" Type="int" Nullable="false" StoreGeneratedPattern="Identity" />
+          <Property Name="fdUserAuditType" Type="varchar" Nullable="false" MaxLength="20" />
+          <Property Name="fdUserName" Type="varchar" Nullable="false" MaxLength="20" />
+          <Property Name="fdUserAuditDateTime" Type="datetime" Nullable="false" />
+          <Property Name="fdMachineUserName" Type="varchar" MaxLength="40" />
+          <Property Name="fdComments" Type="text" />
+        </EntityType>
+        <EntityType Name="tbUsers">
+          <Key>
+            <PropertyRef Name="fdUserID" />
+          </Key>
+          <Property Name="fdUserID" Type="varchar" Nullable="false" MaxLength="50" />
+          <Property Name="fdUserLongName" Type="varchar" Nullable="false" MaxLength="100" />
+          <Property Name="fdPassword" Type="varchar" MaxLength="100" />
+          <Property Name="fdIsAdmin" Type="char" Nullable="false" MaxLength="1" />
+        </EntityType>
+        <EntityType Name="tbViolationEvals">
+          <Key>
+            <PropertyRef Name="fdViolationCode" />
+          </Key>
+          <Property Name="fdViolationCode" Type="varchar" Nullable="false" MaxLength="20" />
+          <Property Name="fdViolationDescription" Type="varchar" Nullable="false" MaxLength="100" />
+        </EntityType>
+        <EntityType Name="tbViolationNoFBI">
+          <Key>
+            <PropertyRef Name="fdViolationCode" />
+          </Key>
+          <Property Name="fdViolationCode" Type="varchar" Nullable="false" MaxLength="20" />
+          <Property Name="fdViolationDescription" Type="varchar" MaxLength="150" />
+        </EntityType>
+        <EntityType Name="TRANSACTION_MASTER">
+          <Key>
+            <PropertyRef Name="TRANSACTION_ID" />
+          </Key>
+          <Property Name="TRANSACTION_ID" Type="uniqueidentifier" Nullable="false" />
+          <Property Name="validTime" Type="datetime" Nullable="false" />
+          <Property Name="xmlInput" Type="varchar(max)" Nullable="false" />
+          <Property Name="xmlOutput" Type="varchar(max)" Nullable="false" />
+        </EntityType>
+      </Schema></edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="CCH_SWITCHModel" Alias="Self" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns="http://schemas.microsoft.com/ado/2008/09/edm">
+        <EntityContainer Name="CCH_SWITCHEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="Agencies" EntityType="CCH_SWITCHModel.Agency" />
+          <EntitySet Name="CTASCFs" EntityType="CCH_SWITCHModel.CTASCF" />
+          <EntitySet Name="CTClassifyORIs" EntityType="CCH_SWITCHModel.CTClassifyORI" />
+          <EntitySet Name="CTClassifyTerminalMNEs" EntityType="CCH_SWITCHModel.CTClassifyTerminalMNE" />
+          <EntitySet Name="CTConfinementTypes" EntityType="CCH_SWITCHModel.CTConfinementType" />
+          <EntitySet Name="CTCountries" EntityType="CCH_SWITCHModel.CTCountry" />
+          <EntitySet Name="CTCounties" EntityType="CCH_SWITCHModel.CTCounty" />
+          <EntitySet Name="CTCourtDispositions" EntityType="CCH_SWITCHModel.CTCourtDisposition" />
+          <EntitySet Name="CTCrimeLevels" EntityType="CCH_SWITCHModel.CTCrimeLevel" />
+          <EntitySet Name="CTEyeColors" EntityType="CCH_SWITCHModel.CTEyeColor" />
+          <EntitySet Name="CTHairColors" EntityType="CCH_SWITCHModel.CTHairColor" />
+          <EntitySet Name="CTMNUTypes" EntityType="CCH_SWITCHModel.CTMNUType" />
+          <EntitySet Name="CTPurposeCodes" EntityType="CCH_SWITCHModel.CTPurposeCode" />
+          <EntitySet Name="CTQueryDissemTypes" EntityType="CCH_SWITCHModel.CTQueryDissemType" />
+          <EntitySet Name="CTRaces" EntityType="CCH_SWITCHModel.CTRace" />
+          <EntitySet Name="CTSexes" EntityType="CCH_SWITCHModel.CTSex" />
+          <EntitySet Name="CTSkinColors" EntityType="CCH_SWITCHModel.CTSkinColor" />
+          <EntitySet Name="CTSMTs" EntityType="CCH_SWITCHModel.CTSMT" />
+          <EntitySet Name="CTSMTDescriptions" EntityType="CCH_SWITCHModel.CTSMTDescription" />
+          <EntitySet Name="CTStates" EntityType="CCH_SWITCHModel.CTState" />
+          <EntitySet Name="CTViolationCodes" EntityType="CCH_SWITCHModel.CTViolationCode" />
+          <EntitySet Name="KaresTransactions" EntityType="CCH_SWITCHModel.KaresTransaction" />
+          <EntitySet Name="tbAfisRefusedArrests" EntityType="CCH_SWITCHModel.tbAfisRefusedArrest" />
+          <EntitySet Name="tbAOCRefusedDispositions" EntityType="CCH_SWITCHModel.tbAOCRefusedDisposition" />
+          <EntitySet Name="tbAuditTrails" EntityType="CCH_SWITCHModel.tbAuditTrail" />
+          <EntitySet Name="tbAuditTrailBackups" EntityType="CCH_SWITCHModel.tbAuditTrailBackup" />
+          <EntitySet Name="tbMessageCaches" EntityType="CCH_SWITCHModel.tbMessageCache" />
+          <EntitySet Name="tbORIEvals" EntityType="CCH_SWITCHModel.tbORIEval" />
+          <EntitySet Name="tbStatistics" EntityType="CCH_SWITCHModel.tbStatistic" />
+          <EntitySet Name="tbUserAudits" EntityType="CCH_SWITCHModel.tbUserAudit" />
+          <EntitySet Name="tbUsers" EntityType="CCH_SWITCHModel.tbUser" />
+          <EntitySet Name="tbViolationEvals" EntityType="CCH_SWITCHModel.tbViolationEval" />
+          <EntitySet Name="tbViolationNoFBIs" EntityType="CCH_SWITCHModel.tbViolationNoFBI" />
+          <EntitySet Name="AFIS_TRANSACTIONS" EntityType="CCH_SWITCHModel.AFIS_TRANSACTIONS" />
+          <EntitySet Name="AOC_TRIGGERS" EntityType="CCH_SWITCHModel.AOC_TRIGGERS" />
+          <EntitySet Name="KaresRapsheets" EntityType="CCH_SWITCHModel.KaresRapsheet" />
+          <EntitySet Name="SID_UPDATES" EntityType="CCH_SWITCHModel.SID_UPDATES" />
+          <EntitySet Name="TRANSACTION_MASTER" EntityType="CCH_SWITCHModel.TRANSACTION_MASTER" />
+        </EntityContainer>
+        <EntityType Name="Agency">
+          <Key>
+            <PropertyRef Name="ORI" />
+            <PropertyRef Name="MNE" />
+            <PropertyRef Name="AGYL" />
+            <PropertyRef Name="CITY" />
+            <PropertyRef Name="CTY" />
+            <PropertyRef Name="STA" />
+            <PropertyRef Name="ZIP" />
+            <PropertyRef Name="EnterDateTime" />
+            <PropertyRef Name="EnterTerminalMNE" />
+            <PropertyRef Name="RETFLAG" />
+          </Key>
+          <Property Type="String" Name="ORI" Nullable="false" MaxLength="9" FixedLength="true" Unicode="false" />
+          <Property Type="String" Name="MNE" Nullable="false" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="AGYL" Nullable="false" MaxLength="90" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="AGYS" MaxLength="47" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="SNU" MaxLength="7" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="SNA" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="PO" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="CITY" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Type="Int16" Name="CTY" Nullable="false" />
+          <Property Type="String" Name="STA" Nullable="false" MaxLength="2" FixedLength="true" Unicode="false" />
+          <Property Type="String" Name="ZIP" Nullable="false" MaxLength="9" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="TNO" MaxLength="12" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="HitConfTNO" MaxLength="12" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="FAX" MaxLength="12" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="TAC" MaxLength="40" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="AdminNAM" MaxLength="40" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="SecurityPOC" MaxLength="40" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="Email" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Type="DateTime" Name="EnterDateTime" Nullable="false" Precision="3" />
+          <Property Type="String" Name="EnterTerminalMNE" Nullable="false" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Type="DateTime" Name="UpdateDateTime" Precision="3" />
+          <Property Type="String" Name="UpdateTerminalMNE" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="RETFLAG" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+        </EntityType>
+        <EntityType Name="CTASCF">
+          <Key>
+            <PropertyRef Name="ASCF" />
+          </Key>
+          <Property Type="Int32" Name="ASCF" Nullable="false" />
+          <Property Type="String" Name="Literal" MaxLength="30" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="CTClassifyORI">
+          <Key>
+            <PropertyRef Name="GroupCode" />
+            <PropertyRef Name="Value" />
+          </Key>
+          <Property Type="Int16" Name="GroupCode" Nullable="false" />
+          <Property Type="String" Name="Value" Nullable="false" MaxLength="9" FixedLength="true" Unicode="false" />
+          <Property Type="String" Name="Description" MaxLength="150" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="CTClassifyTerminalMNE">
+          <Key>
+            <PropertyRef Name="GroupCode" />
+            <PropertyRef Name="Value" />
+          </Key>
+          <Property Type="Int16" Name="GroupCode" Nullable="false" />
+          <Property Type="String" Name="Value" Nullable="false" MaxLength="5" FixedLength="true" Unicode="false" />
+          <Property Type="String" Name="Description" MaxLength="150" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="CTConfinementType">
+          <Key>
+            <PropertyRef Name="ConfinementType" />
+          </Key>
+          <Property Type="String" Name="ConfinementType" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+          <Property Type="String" Name="Literal" MaxLength="25" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="CTCountry">
+          <Key>
+            <PropertyRef Name="CountryCode" />
+          </Key>
+          <Property Type="String" Name="CountryCode" Nullable="false" MaxLength="2" FixedLength="true" Unicode="false" />
+          <Property Type="String" Name="Description" MaxLength="50" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="CTCounty">
+          <Key>
+            <PropertyRef Name="CTYCode" />
+            <PropertyRef Name="CTYName" />
+          </Key>
+          <Property Type="Int16" Name="CTYCode" Nullable="false" />
+          <Property Type="String" Name="CTYName" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="CTCourtDisposition">
+          <Key>
+            <PropertyRef Name="CourtDisposition" />
+            <PropertyRef Name="CourtDispoShort" />
+            <PropertyRef Name="ConvictionFlag" />
+            <PropertyRef Name="Literal" />
+            <PropertyRef Name="FinalDispo" />
+          </Key>
+          <Property Type="Int32" Name="CourtDisposition" Nullable="false" />
+          <Property Type="String" Name="CourtDispoShort" Nullable="false" MaxLength="5" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="ConvictionFlag" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+          <Property Type="String" Name="Literal" Nullable="false" MaxLength="35" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="FinalDispo" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+        </EntityType>
+        <EntityType Name="CTCrimeLevel">
+          <Key>
+            <PropertyRef Name="CrimeLevel" />
+            <PropertyRef Name="XML_RAP_LITERAL" />
+          </Key>
+          <Property Type="String" Name="CrimeLevel" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+          <Property Type="String" Name="Literal" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="XML_RAP_LITERAL" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="CTEyeColor">
+          <Key>
+            <PropertyRef Name="EYE" />
+            <PropertyRef Name="XML_RAP_LITERAL" />
+          </Key>
+          <Property Type="String" Name="EYE" Nullable="false" MaxLength="3" FixedLength="true" Unicode="false" />
+          <Property Type="String" Name="Literal" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="XML_RAP_LITERAL" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="CTHairColor">
+          <Key>
+            <PropertyRef Name="HAI" />
+            <PropertyRef Name="XML_RAP_LITERAL" />
+          </Key>
+          <Property Type="String" Name="HAI" Nullable="false" MaxLength="3" FixedLength="true" Unicode="false" />
+          <Property Type="String" Name="Literal" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="XML_RAP_LITERAL" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="CTMNUType">
+          <Key>
+            <PropertyRef Name="MNUType" />
+            <PropertyRef Name="XML_RAP_LITERAL" />
+          </Key>
+          <Property Type="String" Name="MNUType" Nullable="false" MaxLength="2" FixedLength="true" Unicode="false" />
+          <Property Type="String" Name="Literal" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="XML_RAP_LITERAL" Nullable="false" MaxLength="35" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="CTPurposeCode">
+          <Key>
+            <PropertyRef Name="PUR" />
+            <PropertyRef Name="ORIGroup" />
+          </Key>
+          <Property Type="String" Name="PUR" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+          <Property Type="Int32" Name="QueryDissemCode" />
+          <Property Type="Int16" Name="ORIGroup" Nullable="false" />
+          <Property Type="String" Name="Literal" MaxLength="50" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="CTQueryDissemType">
+          <Key>
+            <PropertyRef Name="QueryDissemCode" />
+            <PropertyRef Name="QueryDissemType" />
+            <PropertyRef Name="ElectronicResponseFlag" />
+            <PropertyRef Name="BackgroundCheckFlag" />
+            <PropertyRef Name="ManualFlag" />
+          </Key>
+          <Property Type="Int32" Name="QueryDissemCode" Nullable="false" />
+          <Property Type="String" Name="QueryDissemType" Nullable="false" MaxLength="75" FixedLength="true" Unicode="false" />
+          <Property Type="String" Name="QueryDissemTypeLiteral" MaxLength="100" FixedLength="true" Unicode="false" />
+          <Property Type="String" Name="ElectronicResponseFlag" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+          <Property Type="String" Name="BackgroundCheckFlag" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+          <Property Type="String" Name="ManualFlag" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+          <Property Type="Int32" Name="RapsheetDissemNumber" />
+        </EntityType>
+        <EntityType Name="CTRace">
+          <Key>
+            <PropertyRef Name="RAC" />
+            <PropertyRef Name="XML_RAP_LITERAL" />
+          </Key>
+          <Property Type="String" Name="RAC" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+          <Property Type="String" Name="Literal" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="XML_RAP_LITERAL" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="CTSex">
+          <Key>
+            <PropertyRef Name="SEX" />
+            <PropertyRef Name="XML_RAP_LITERAL" />
+          </Key>
+          <Property Type="String" Name="SEX" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+          <Property Type="String" Name="Literal" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="XML_RAP_LITERAL" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="CTSkinColor">
+          <Key>
+            <PropertyRef Name="SKN" />
+            <PropertyRef Name="XML_RAP_LITERAL" />
+          </Key>
+          <Property Type="String" Name="SKN" Nullable="false" MaxLength="3" FixedLength="true" Unicode="false" />
+          <Property Type="String" Name="Literal" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="XML_RAP_LITERAL" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="CTSMT">
+          <Key>
+            <PropertyRef Name="SMT" />
+          </Key>
+          <Property Type="String" Name="SMT" Nullable="false" MaxLength="10" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="Description" MaxLength="50" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="CTSMTDescription">
+          <Key>
+            <PropertyRef Name="SMTDescCode" />
+            <PropertyRef Name="SMTDescr" />
+          </Key>
+          <Property Type="Int16" Name="SMTDescCode" Nullable="false" />
+          <Property Type="String" Name="SMTDescr" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="SMTDescrType" MaxLength="1" FixedLength="true" Unicode="false" />
+        </EntityType>
+        <EntityType Name="CTState">
+          <Key>
+            <PropertyRef Name="StateCode" />
+          </Key>
+          <Property Type="String" Name="StateCode" Nullable="false" MaxLength="2" FixedLength="true" Unicode="false" />
+          <Property Type="String" Name="Literal" MaxLength="25" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="CTViolationCode">
+          <Key>
+            <PropertyRef Name="ViolCode" />
+            <PropertyRef Name="ViolDescr" />
+            <PropertyRef Name="CrimeLevel" />
+            <PropertyRef Name="SexOffenseFlag" />
+            <PropertyRef Name="Status" />
+          </Key>
+          <Property Type="String" Name="ViolCode" Nullable="false" MaxLength="7" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="ViolDescr" Nullable="false" MaxLength="60" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="KRS" MaxLength="22" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="DEG" MaxLength="1" FixedLength="true" Unicode="false" />
+          <Property Type="String" Name="Class" MaxLength="1" FixedLength="true" Unicode="false" />
+          <Property Type="String" Name="CrimeLevel" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+          <Property Type="String" Name="SexOffenseFlag" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+          <Property Type="String" Name="Status" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+          <Property Type="DateTime" Name="EffectiveDate" Precision="3" />
+          <Property Type="DateTime" Name="ExpirationDate" Precision="3" />
+        </EntityType>
+        <EntityType Name="KaresTransaction">
+          <Key>
+            <PropertyRef Name="KaresTransactionID" />
+          </Key>
+          <Property Type="Guid" Name="KaresTransactionID" Nullable="false" />
+          <Property Type="String" Name="TransactionType" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="TransactionText" Nullable="false" MaxLength="Max" FixedLength="false" Unicode="false" />
+          <Property Type="Boolean" Name="TransSuccess" Nullable="false" />
+          <Property Type="String" Name="TransMessage" Nullable="false" MaxLength="1000" FixedLength="false" Unicode="false" />
+          <Property Type="DateTime" Name="TransDate" Nullable="false" Precision="3" />
+        </EntityType>
+        <EntityType Name="tbAfisRefusedArrest">
+          <Key>
+            <PropertyRef Name="fdRefusedNewArrestID" />
+          </Key>
+          <Property Type="Int64" Name="fdRefusedNewArrestID" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Type="DateTime" Name="fdRefusedNewArrestDate" Precision="3" />
+          <Property Type="String" Name="fdRefusedNewArrestXML" MaxLength="Max" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="fdRefusedNewArrestFieldReason" MaxLength="Max" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="fdFlaggedBy" MaxLength="50" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="tbAOCRefusedDisposition">
+          <Key>
+            <PropertyRef Name="fdRefusedDispositionID" />
+          </Key>
+          <Property Type="Int64" Name="fdRefusedDispositionID" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Type="DateTime" Name="fdRefusedDispositionDate" Precision="3" />
+          <Property Type="String" Name="fdRefusedDispositionXML" MaxLength="Max" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="fdRefusedDispositionFieldReason" MaxLength="Max" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="fdFlaggedBy" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="fdCitationNumber" MaxLength="20" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="tbAuditTrail">
+          <Key>
+            <PropertyRef Name="fdAuditTrailID" />
+          </Key>
+          <Property Type="Int64" Name="fdAuditTrailID" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Type="DateTime" Name="fdAuditTrailDate" Nullable="false" Precision="3" />
+          <Property Type="String" Name="fdAuditTrailUser" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="fdAuditTrailMessage" MaxLength="Max" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="tbAuditTrailBackup">
+          <Key>
+            <PropertyRef Name="fdAuditTrailID" />
+          </Key>
+          <Property Type="Int64" Name="fdAuditTrailID" Nullable="false" />
+          <Property Type="DateTime" Name="fdAuditTrailDate" Nullable="false" Precision="3" />
+          <Property Type="String" Name="fdAuditTrailUser" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="fdAuditTrailMessage" MaxLength="Max" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="tbMessageCache">
+          <Key>
+            <PropertyRef Name="TCN" />
+          </Key>
+          <Property Type="String" Name="TCN" Nullable="false" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="XMLData" Nullable="false" MaxLength="Max" FixedLength="false" Unicode="false" />
+          <Property Type="DateTime" Name="CacheDateTime" Nullable="false" Precision="3" />
+        </EntityType>
+        <EntityType Name="tbORIEval">
+          <Key>
+            <PropertyRef Name="fdORICode" />
+          </Key>
+          <Property Type="String" Name="fdORICode" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="fdORIDescription" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="tbStatistic">
+          <Key>
+            <PropertyRef Name="fdStatID" />
+          </Key>
+          <Property Type="Decimal" Name="fdStatID" Nullable="false" Precision="18" Scale="0" annotation:StoreGeneratedPattern="Identity" />
+          <Property Type="String" Name="fdStatType" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Type="DateTime" Name="fdStatDate" Nullable="false" Precision="3" />
+          <Property Type="Boolean" Name="fdStatAccepted" Nullable="false" />
+          <Property Type="DateTime" Name="fdStatDOB" Precision="3" />
+          <Property Type="String" Name="fdStatGender" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="fdStatRace" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="fdStatCounty" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="fdStatDetail" Nullable="false" MaxLength="Max" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="fdStatORI" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Type="DateTime" Name="fdStatDateArrested" Precision="3" />
+        </EntityType>
+        <EntityType Name="tbUserAudit">
+          <Key>
+            <PropertyRef Name="fdUserAuditID" />
+          </Key>
+          <Property Type="Int32" Name="fdUserAuditID" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Type="String" Name="fdUserAuditType" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="fdUserName" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Type="DateTime" Name="fdUserAuditDateTime" Nullable="false" Precision="3" />
+          <Property Type="String" Name="fdMachineUserName" MaxLength="40" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="fdComments" MaxLength="Max" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="tbUser">
+          <Key>
+            <PropertyRef Name="fdUserID" />
+          </Key>
+          <Property Type="String" Name="fdUserID" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="fdUserLongName" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="fdPassword" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="fdIsAdmin" Nullable="false" MaxLength="1" FixedLength="true" Unicode="false" />
+        </EntityType>
+        <EntityType Name="tbViolationEval">
+          <Key>
+            <PropertyRef Name="fdViolationCode" />
+          </Key>
+          <Property Type="String" Name="fdViolationCode" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="fdViolationDescription" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="tbViolationNoFBI">
+          <Key>
+            <PropertyRef Name="fdViolationCode" />
+          </Key>
+          <Property Type="String" Name="fdViolationCode" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="fdViolationDescription" MaxLength="150" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="AFIS_TRANSACTIONS">
+          <Key>
+            <PropertyRef Name="TRANS_ID" />
+          </Key>
+          <Property Type="Guid" Name="TRANS_ID" Nullable="false" />
+          <Property Type="DateTime" Name="TRANS_DATE" Nullable="false" Precision="3" />
+          <Property Type="String" Name="TRANS_TYPE" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="TRANS_SOURCE" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="TRANS_TEXT" Nullable="false" MaxLength="Max" FixedLength="false" Unicode="false" />
+          <Property Type="Boolean" Name="TRANS_COMPLETE" Nullable="false" />
+        </EntityType>
+        <EntityType Name="AOC_TRIGGERS">
+          <Key>
+            <PropertyRef Name="CourtTriggerAssigmentID" />
+          </Key>
+          <Property Type="Guid" Name="CourtTriggerAssigmentID" Nullable="false" />
+          <Property Type="String" Name="SID" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="CitationNumber" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="FullName" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Type="DateTime" Name="DOB" Precision="3" />
+          <Property Type="String" Name="ORI" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Type="DateTime" Name="ArrestDate" Precision="3" />
+          <Property Type="String" Name="ArrestData" MaxLength="Max" FixedLength="false" Unicode="false" />
+          <Property Type="Boolean" Name="ForceTrap" Nullable="false" />
+          <Property Type="DateTime" Name="DateTriggerSent" Precision="3" />
+          <Property Type="Boolean" Name="TriggerSent" />
+          <Property Type="Int32" Name="CaseKey" />
+        </EntityType>
+        <EntityType Name="KaresRapsheet">
+          <Key>
+            <PropertyRef Name="RapsheetID" />
+          </Key>
+          <Property Type="Guid" Name="RapsheetID" Nullable="false" />
+          <Property Type="String" Name="TCN" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="SID" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="KaresID" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="StateRapsheet" MaxLength="Max" FixedLength="false" Unicode="true" />
+          <Property Type="String" Name="FBIRapsheet" MaxLength="Max" FixedLength="false" Unicode="false" />
+          <Property Type="Boolean" Name="RapSheetExists" />
+          <Property Type="DateTime" Name="CreatedDate" Nullable="false" Precision="3" />
+          <Property Type="DateTime" Name="ArchiveDate" Nullable="false" Precision="3" />
+        </EntityType>
+        <EntityType Name="SID_UPDATES">
+          <Key>
+            <PropertyRef Name="SidUpdateID" />
+          </Key>
+          <Property Type="Guid" Name="SidUpdateID" Nullable="false" />
+          <Property Type="String" Name="OLD_SID" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="NEW_SID" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Type="Int64" Name="CHANGE_SENT" />
+          <Property Type="DateTime" Name="DATE_SENT" Precision="3" />
+        </EntityType>
+        <EntityType Name="TRANSACTION_MASTER">
+          <Key>
+            <PropertyRef Name="TRANSACTION_ID" />
+          </Key>
+          <Property Type="Guid" Name="TRANSACTION_ID" Nullable="false" />
+          <Property Type="DateTime" Name="validTime" Nullable="false" Precision="3" />
+          <Property Type="String" Name="xmlInput" Nullable="false" MaxLength="Max" FixedLength="false" Unicode="false" />
+          <Property Type="String" Name="xmlOutput" Nullable="false" MaxLength="Max" FixedLength="false" Unicode="false" />
+        </EntityType>
+        </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2008/09/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="CCH_SWITCHModelStoreContainer" CdmEntityContainer="CCH_SWITCHEntities">
+          <EntitySetMapping Name="Agencies">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.Agency">
+              <MappingFragment StoreEntitySet="Agency">
+                <ScalarProperty Name="RETFLAG" ColumnName="RETFLAG" />
+                <ScalarProperty Name="UpdateTerminalMNE" ColumnName="UpdateTerminalMNE" />
+                <ScalarProperty Name="UpdateDateTime" ColumnName="UpdateDateTime" />
+                <ScalarProperty Name="EnterTerminalMNE" ColumnName="EnterTerminalMNE" />
+                <ScalarProperty Name="EnterDateTime" ColumnName="EnterDateTime" />
+                <ScalarProperty Name="Email" ColumnName="Email" />
+                <ScalarProperty Name="SecurityPOC" ColumnName="SecurityPOC" />
+                <ScalarProperty Name="AdminNAM" ColumnName="AdminNAM" />
+                <ScalarProperty Name="TAC" ColumnName="TAC" />
+                <ScalarProperty Name="FAX" ColumnName="FAX" />
+                <ScalarProperty Name="HitConfTNO" ColumnName="HitConfTNO" />
+                <ScalarProperty Name="TNO" ColumnName="TNO" />
+                <ScalarProperty Name="ZIP" ColumnName="ZIP" />
+                <ScalarProperty Name="STA" ColumnName="STA" />
+                <ScalarProperty Name="CTY" ColumnName="CTY" />
+                <ScalarProperty Name="CITY" ColumnName="CITY" />
+                <ScalarProperty Name="PO" ColumnName="PO" />
+                <ScalarProperty Name="SNA" ColumnName="SNA" />
+                <ScalarProperty Name="SNU" ColumnName="SNU" />
+                <ScalarProperty Name="AGYS" ColumnName="AGYS" />
+                <ScalarProperty Name="AGYL" ColumnName="AGYL" />
+                <ScalarProperty Name="MNE" ColumnName="MNE" />
+                <ScalarProperty Name="ORI" ColumnName="ORI" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="CTASCFs">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.CTASCF">
+              <MappingFragment StoreEntitySet="CTASCF">
+                <ScalarProperty Name="Literal" ColumnName="Literal" />
+                <ScalarProperty Name="ASCF" ColumnName="ASCF" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="CTClassifyORIs">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.CTClassifyORI">
+              <MappingFragment StoreEntitySet="CTClassifyORI">
+                <ScalarProperty Name="Description" ColumnName="Description" />
+                <ScalarProperty Name="Value" ColumnName="Value" />
+                <ScalarProperty Name="GroupCode" ColumnName="GroupCode" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="CTClassifyTerminalMNEs">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.CTClassifyTerminalMNE">
+              <MappingFragment StoreEntitySet="CTClassifyTerminalMNE">
+                <ScalarProperty Name="Description" ColumnName="Description" />
+                <ScalarProperty Name="Value" ColumnName="Value" />
+                <ScalarProperty Name="GroupCode" ColumnName="GroupCode" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="CTConfinementTypes">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.CTConfinementType">
+              <MappingFragment StoreEntitySet="CTConfinementType">
+                <ScalarProperty Name="Literal" ColumnName="Literal" />
+                <ScalarProperty Name="ConfinementType" ColumnName="ConfinementType" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="CTCountries">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.CTCountry">
+              <MappingFragment StoreEntitySet="CTCountry">
+                <ScalarProperty Name="Description" ColumnName="Description" />
+                <ScalarProperty Name="CountryCode" ColumnName="CountryCode" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="CTCounties">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.CTCounty">
+              <MappingFragment StoreEntitySet="CTCounty">
+                <ScalarProperty Name="CTYName" ColumnName="CTYName" />
+                <ScalarProperty Name="CTYCode" ColumnName="CTYCode" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="CTCourtDispositions">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.CTCourtDisposition">
+              <MappingFragment StoreEntitySet="CTCourtDisposition">
+                <ScalarProperty Name="FinalDispo" ColumnName="FinalDispo" />
+                <ScalarProperty Name="Literal" ColumnName="Literal" />
+                <ScalarProperty Name="ConvictionFlag" ColumnName="ConvictionFlag" />
+                <ScalarProperty Name="CourtDispoShort" ColumnName="CourtDispoShort" />
+                <ScalarProperty Name="CourtDisposition" ColumnName="CourtDisposition" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="CTCrimeLevels">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.CTCrimeLevel">
+              <MappingFragment StoreEntitySet="CTCrimeLevel">
+                <ScalarProperty Name="XML_RAP_LITERAL" ColumnName="XML_RAP_LITERAL" />
+                <ScalarProperty Name="Literal" ColumnName="Literal" />
+                <ScalarProperty Name="CrimeLevel" ColumnName="CrimeLevel" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="CTEyeColors">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.CTEyeColor">
+              <MappingFragment StoreEntitySet="CTEyeColor">
+                <ScalarProperty Name="XML_RAP_LITERAL" ColumnName="XML_RAP_LITERAL" />
+                <ScalarProperty Name="Literal" ColumnName="Literal" />
+                <ScalarProperty Name="EYE" ColumnName="EYE" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="CTHairColors">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.CTHairColor">
+              <MappingFragment StoreEntitySet="CTHairColor">
+                <ScalarProperty Name="XML_RAP_LITERAL" ColumnName="XML_RAP_LITERAL" />
+                <ScalarProperty Name="Literal" ColumnName="Literal" />
+                <ScalarProperty Name="HAI" ColumnName="HAI" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="CTMNUTypes">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.CTMNUType">
+              <MappingFragment StoreEntitySet="CTMNUType">
+                <ScalarProperty Name="XML_RAP_LITERAL" ColumnName="XML_RAP_LITERAL" />
+                <ScalarProperty Name="Literal" ColumnName="Literal" />
+                <ScalarProperty Name="MNUType" ColumnName="MNUType" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="CTPurposeCodes">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.CTPurposeCode">
+              <MappingFragment StoreEntitySet="CTPurposeCode">
+                <ScalarProperty Name="Literal" ColumnName="Literal" />
+                <ScalarProperty Name="ORIGroup" ColumnName="ORIGroup" />
+                <ScalarProperty Name="QueryDissemCode" ColumnName="QueryDissemCode" />
+                <ScalarProperty Name="PUR" ColumnName="PUR" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="CTQueryDissemTypes">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.CTQueryDissemType">
+              <MappingFragment StoreEntitySet="CTQueryDissemType">
+                <ScalarProperty Name="RapsheetDissemNumber" ColumnName="RapsheetDissemNumber" />
+                <ScalarProperty Name="ManualFlag" ColumnName="ManualFlag" />
+                <ScalarProperty Name="BackgroundCheckFlag" ColumnName="BackgroundCheckFlag" />
+                <ScalarProperty Name="ElectronicResponseFlag" ColumnName="ElectronicResponseFlag" />
+                <ScalarProperty Name="QueryDissemTypeLiteral" ColumnName="QueryDissemTypeLiteral" />
+                <ScalarProperty Name="QueryDissemType" ColumnName="QueryDissemType" />
+                <ScalarProperty Name="QueryDissemCode" ColumnName="QueryDissemCode" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="CTRaces">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.CTRace">
+              <MappingFragment StoreEntitySet="CTRace">
+                <ScalarProperty Name="XML_RAP_LITERAL" ColumnName="XML_RAP_LITERAL" />
+                <ScalarProperty Name="Literal" ColumnName="Literal" />
+                <ScalarProperty Name="RAC" ColumnName="RAC" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="CTSexes">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.CTSex">
+              <MappingFragment StoreEntitySet="CTSex">
+                <ScalarProperty Name="XML_RAP_LITERAL" ColumnName="XML_RAP_LITERAL" />
+                <ScalarProperty Name="Literal" ColumnName="Literal" />
+                <ScalarProperty Name="SEX" ColumnName="SEX" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="CTSkinColors">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.CTSkinColor">
+              <MappingFragment StoreEntitySet="CTSkinColor">
+                <ScalarProperty Name="XML_RAP_LITERAL" ColumnName="XML_RAP_LITERAL" />
+                <ScalarProperty Name="Literal" ColumnName="Literal" />
+                <ScalarProperty Name="SKN" ColumnName="SKN" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="CTSMTs">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.CTSMT">
+              <MappingFragment StoreEntitySet="CTSMT">
+                <ScalarProperty Name="Description" ColumnName="Description" />
+                <ScalarProperty Name="SMT" ColumnName="SMT" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="CTSMTDescriptions">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.CTSMTDescription">
+              <MappingFragment StoreEntitySet="CTSMTDescription">
+                <ScalarProperty Name="SMTDescrType" ColumnName="SMTDescrType" />
+                <ScalarProperty Name="SMTDescr" ColumnName="SMTDescr" />
+                <ScalarProperty Name="SMTDescCode" ColumnName="SMTDescCode" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="CTStates">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.CTState">
+              <MappingFragment StoreEntitySet="CTState">
+                <ScalarProperty Name="Literal" ColumnName="Literal" />
+                <ScalarProperty Name="StateCode" ColumnName="StateCode" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="CTViolationCodes">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.CTViolationCode">
+              <MappingFragment StoreEntitySet="CTViolationCode">
+                <ScalarProperty Name="ExpirationDate" ColumnName="ExpirationDate" />
+                <ScalarProperty Name="EffectiveDate" ColumnName="EffectiveDate" />
+                <ScalarProperty Name="Status" ColumnName="Status" />
+                <ScalarProperty Name="SexOffenseFlag" ColumnName="SexOffenseFlag" />
+                <ScalarProperty Name="CrimeLevel" ColumnName="CrimeLevel" />
+                <ScalarProperty Name="Class" ColumnName="Class" />
+                <ScalarProperty Name="DEG" ColumnName="DEG" />
+                <ScalarProperty Name="KRS" ColumnName="KRS" />
+                <ScalarProperty Name="ViolDescr" ColumnName="ViolDescr" />
+                <ScalarProperty Name="ViolCode" ColumnName="ViolCode" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="KaresTransactions">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.KaresTransaction">
+              <MappingFragment StoreEntitySet="KaresTransaction">
+                <ScalarProperty Name="TransDate" ColumnName="TransDate" />
+                <ScalarProperty Name="TransMessage" ColumnName="TransMessage" />
+                <ScalarProperty Name="TransSuccess" ColumnName="TransSuccess" />
+                <ScalarProperty Name="TransactionText" ColumnName="TransactionText" />
+                <ScalarProperty Name="TransactionType" ColumnName="TransactionType" />
+                <ScalarProperty Name="KaresTransactionID" ColumnName="KaresTransactionID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="tbAfisRefusedArrests">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.tbAfisRefusedArrest">
+              <MappingFragment StoreEntitySet="tbAfisRefusedArrests">
+                <ScalarProperty Name="fdFlaggedBy" ColumnName="fdFlaggedBy" />
+                <ScalarProperty Name="fdRefusedNewArrestFieldReason" ColumnName="fdRefusedNewArrestFieldReason" />
+                <ScalarProperty Name="fdRefusedNewArrestXML" ColumnName="fdRefusedNewArrestXML" />
+                <ScalarProperty Name="fdRefusedNewArrestDate" ColumnName="fdRefusedNewArrestDate" />
+                <ScalarProperty Name="fdRefusedNewArrestID" ColumnName="fdRefusedNewArrestID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="tbAOCRefusedDispositions">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.tbAOCRefusedDisposition">
+              <MappingFragment StoreEntitySet="tbAOCRefusedDispositions">
+                <ScalarProperty Name="fdCitationNumber" ColumnName="fdCitationNumber" />
+                <ScalarProperty Name="fdFlaggedBy" ColumnName="fdFlaggedBy" />
+                <ScalarProperty Name="fdRefusedDispositionFieldReason" ColumnName="fdRefusedDispositionFieldReason" />
+                <ScalarProperty Name="fdRefusedDispositionXML" ColumnName="fdRefusedDispositionXML" />
+                <ScalarProperty Name="fdRefusedDispositionDate" ColumnName="fdRefusedDispositionDate" />
+                <ScalarProperty Name="fdRefusedDispositionID" ColumnName="fdRefusedDispositionID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="tbAuditTrails">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.tbAuditTrail">
+              <MappingFragment StoreEntitySet="tbAuditTrail">
+                <ScalarProperty Name="fdAuditTrailMessage" ColumnName="fdAuditTrailMessage" />
+                <ScalarProperty Name="fdAuditTrailUser" ColumnName="fdAuditTrailUser" />
+                <ScalarProperty Name="fdAuditTrailDate" ColumnName="fdAuditTrailDate" />
+                <ScalarProperty Name="fdAuditTrailID" ColumnName="fdAuditTrailID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="tbAuditTrailBackups">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.tbAuditTrailBackup">
+              <MappingFragment StoreEntitySet="tbAuditTrailBackup">
+                <ScalarProperty Name="fdAuditTrailMessage" ColumnName="fdAuditTrailMessage" />
+                <ScalarProperty Name="fdAuditTrailUser" ColumnName="fdAuditTrailUser" />
+                <ScalarProperty Name="fdAuditTrailDate" ColumnName="fdAuditTrailDate" />
+                <ScalarProperty Name="fdAuditTrailID" ColumnName="fdAuditTrailID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="tbMessageCaches">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.tbMessageCache">
+              <MappingFragment StoreEntitySet="tbMessageCache">
+                <ScalarProperty Name="CacheDateTime" ColumnName="CacheDateTime" />
+                <ScalarProperty Name="XMLData" ColumnName="XMLData" />
+                <ScalarProperty Name="TCN" ColumnName="TCN" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="tbORIEvals">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.tbORIEval">
+              <MappingFragment StoreEntitySet="tbORIEvals">
+                <ScalarProperty Name="fdORIDescription" ColumnName="fdORIDescription" />
+                <ScalarProperty Name="fdORICode" ColumnName="fdORICode" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="tbStatistics">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.tbStatistic">
+              <MappingFragment StoreEntitySet="tbStatistics">
+                <ScalarProperty Name="fdStatDateArrested" ColumnName="fdStatDateArrested" />
+                <ScalarProperty Name="fdStatORI" ColumnName="fdStatORI" />
+                <ScalarProperty Name="fdStatDetail" ColumnName="fdStatDetail" />
+                <ScalarProperty Name="fdStatCounty" ColumnName="fdStatCounty" />
+                <ScalarProperty Name="fdStatRace" ColumnName="fdStatRace" />
+                <ScalarProperty Name="fdStatGender" ColumnName="fdStatGender" />
+                <ScalarProperty Name="fdStatDOB" ColumnName="fdStatDOB" />
+                <ScalarProperty Name="fdStatAccepted" ColumnName="fdStatAccepted" />
+                <ScalarProperty Name="fdStatDate" ColumnName="fdStatDate" />
+                <ScalarProperty Name="fdStatType" ColumnName="fdStatType" />
+                <ScalarProperty Name="fdStatID" ColumnName="fdStatID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="tbUserAudits">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.tbUserAudit">
+              <MappingFragment StoreEntitySet="tbUserAudits">
+                <ScalarProperty Name="fdComments" ColumnName="fdComments" />
+                <ScalarProperty Name="fdMachineUserName" ColumnName="fdMachineUserName" />
+                <ScalarProperty Name="fdUserAuditDateTime" ColumnName="fdUserAuditDateTime" />
+                <ScalarProperty Name="fdUserName" ColumnName="fdUserName" />
+                <ScalarProperty Name="fdUserAuditType" ColumnName="fdUserAuditType" />
+                <ScalarProperty Name="fdUserAuditID" ColumnName="fdUserAuditID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="tbUsers">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.tbUser">
+              <MappingFragment StoreEntitySet="tbUsers">
+                <ScalarProperty Name="fdIsAdmin" ColumnName="fdIsAdmin" />
+                <ScalarProperty Name="fdPassword" ColumnName="fdPassword" />
+                <ScalarProperty Name="fdUserLongName" ColumnName="fdUserLongName" />
+                <ScalarProperty Name="fdUserID" ColumnName="fdUserID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="tbViolationEvals">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.tbViolationEval">
+              <MappingFragment StoreEntitySet="tbViolationEvals">
+                <ScalarProperty Name="fdViolationDescription" ColumnName="fdViolationDescription" />
+                <ScalarProperty Name="fdViolationCode" ColumnName="fdViolationCode" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="tbViolationNoFBIs">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.tbViolationNoFBI">
+              <MappingFragment StoreEntitySet="tbViolationNoFBI">
+                <ScalarProperty Name="fdViolationDescription" ColumnName="fdViolationDescription" />
+                <ScalarProperty Name="fdViolationCode" ColumnName="fdViolationCode" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="AFIS_TRANSACTIONS">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.AFIS_TRANSACTIONS">
+              <MappingFragment StoreEntitySet="AFIS_TRANSACTIONS">
+                <ScalarProperty Name="TRANS_COMPLETE" ColumnName="TRANS_COMPLETE" />
+                <ScalarProperty Name="TRANS_TEXT" ColumnName="TRANS_TEXT" />
+                <ScalarProperty Name="TRANS_SOURCE" ColumnName="TRANS_SOURCE" />
+                <ScalarProperty Name="TRANS_TYPE" ColumnName="TRANS_TYPE" />
+                <ScalarProperty Name="TRANS_DATE" ColumnName="TRANS_DATE" />
+                <ScalarProperty Name="TRANS_ID" ColumnName="TRANS_ID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="AOC_TRIGGERS">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.AOC_TRIGGERS">
+              <MappingFragment StoreEntitySet="AOC_TRIGGERS">
+                <ScalarProperty Name="CaseKey" ColumnName="CaseKey" />
+                <ScalarProperty Name="TriggerSent" ColumnName="TriggerSent" />
+                <ScalarProperty Name="DateTriggerSent" ColumnName="DateTriggerSent" />
+                <ScalarProperty Name="ForceTrap" ColumnName="ForceTrap" />
+                <ScalarProperty Name="ArrestData" ColumnName="ArrestData" />
+                <ScalarProperty Name="ArrestDate" ColumnName="ArrestDate" />
+                <ScalarProperty Name="ORI" ColumnName="ORI" />
+                <ScalarProperty Name="DOB" ColumnName="DOB" />
+                <ScalarProperty Name="FullName" ColumnName="FullName" />
+                <ScalarProperty Name="CitationNumber" ColumnName="CitationNumber" />
+                <ScalarProperty Name="SID" ColumnName="SID" />
+                <ScalarProperty Name="CourtTriggerAssigmentID" ColumnName="CourtTriggerAssigmentID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="KaresRapsheets">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.KaresRapsheet">
+              <MappingFragment StoreEntitySet="KaresRapsheets">
+                <ScalarProperty Name="ArchiveDate" ColumnName="ArchiveDate" />
+                <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+                <ScalarProperty Name="RapSheetExists" ColumnName="RapSheetExists" />
+                <ScalarProperty Name="FBIRapsheet" ColumnName="FBIRapsheet" />
+                <ScalarProperty Name="StateRapsheet" ColumnName="StateRapsheet" />
+                <ScalarProperty Name="KaresID" ColumnName="KaresID" />
+                <ScalarProperty Name="SID" ColumnName="SID" />
+                <ScalarProperty Name="TCN" ColumnName="TCN" />
+                <ScalarProperty Name="RapsheetID" ColumnName="RapsheetID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="SID_UPDATES">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.SID_UPDATES">
+              <MappingFragment StoreEntitySet="SID_UPDATES">
+                <ScalarProperty Name="DATE_SENT" ColumnName="DATE_SENT" />
+                <ScalarProperty Name="CHANGE_SENT" ColumnName="CHANGE_SENT" />
+                <ScalarProperty Name="NEW_SID" ColumnName="NEW_SID" />
+                <ScalarProperty Name="OLD_SID" ColumnName="OLD_SID" />
+                <ScalarProperty Name="SidUpdateID" ColumnName="SidUpdateID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="TRANSACTION_MASTER">
+            <EntityTypeMapping TypeName="CCH_SWITCHModel.TRANSACTION_MASTER">
+              <MappingFragment StoreEntitySet="TRANSACTION_MASTER">
+                <ScalarProperty Name="xmlOutput" ColumnName="xmlOutput" />
+                <ScalarProperty Name="xmlInput" ColumnName="xmlInput" />
+                <ScalarProperty Name="validTime" ColumnName="validTime" />
+                <ScalarProperty Name="TRANSACTION_ID" ColumnName="TRANSACTION_ID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2008/10/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="True" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="True" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams>
+      <Diagram Name="CCH_SWITCH" ZoomLevel="92">
+        <EntityTypeShape EntityType="CCH_SWITCHModel.Agency" Width="1.5" PointX="0.75" PointY="0.75" Height="4.7149055989583246" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.CTASCF" Width="1.5" PointX="2.75" PointY="0.75" Height="1.2636116536458246" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.CTClassifyORI" Width="1.5" PointX="2.75" PointY="3.75" Height="1.4279589843750102" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.CTClassifyTerminalMNE" Width="1.5" PointX="4.75" PointY="0.75" Height="1.4279589843750102" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.CTConfinementType" Width="1.5" PointX="4.75" PointY="3.75" Height="1.2636116536458246" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.CTCountry" Width="1.5" PointX="6.75" PointY="0.75" Height="1.2636116536458246" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.CTCounty" Width="1.5" PointX="0.75" PointY="6.75" Height="1.2636116536458246" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.CTCourtDisposition" Width="1.5" PointX="2.75" PointY="6.75" Height="1.7566536458333246" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.CTCrimeLevel" Width="1.5" PointX="6.75" PointY="3.75" Height="1.427958984374996" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.CTEyeColor" Width="1.5" PointX="4.75" PointY="6.75" Height="1.4279589843750102" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.CTHairColor" Width="1.5" PointX="6.75" PointY="6.75" Height="1.4279589843749818" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.CTMNUType" Width="1.5" PointX="8.75" PointY="0.75" Height="1.4279589843749818" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.CTPurposeCode" Width="1.5" PointX="8.75" PointY="3.75" Height="1.5923063151041674" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.CTQueryDissemType" Width="1.5" PointX="8.75" PointY="6.75" Height="2.0853483072916674" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.CTRace" Width="1.5" PointX="0.75" PointY="9.75" Height="1.4279589843749818" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.CTSex" Width="1.5" PointX="2.75" PointY="9.75" Height="1.4279589843749818" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.CTSkinColor" Width="1.5" PointX="4.75" PointY="9.75" Height="1.4279589843749818" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.CTSMT" Width="1.5" PointX="6.75" PointY="9.75" Height="1.2636116536458246" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.CTSMTDescription" Width="1.5" PointX="8.75" PointY="9.75" Height="1.4279589843749818" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.CTState" Width="1.5" PointX="10.75" PointY="0.75" Height="1.2636116536458246" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.CTViolationCode" Width="1.5" PointX="10.75" PointY="3.75" Height="2.5783902994791674" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.KaresTransaction" Width="1.5" PointX="10.75" PointY="10.75" Height="1.9210009765624818" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.tbAfisRefusedArrest" Width="1.5" PointX="12.75" PointY="0.75" Height="1.7566536458333246" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.tbAOCRefusedDisposition" Width="1.5" PointX="0.75" PointY="12.75" Height="1.7566536458333246" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.tbAuditTrail" Width="1.5" PointX="2.75" PointY="12.75" Height="1.5923063151041674" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.tbAuditTrailBackup" Width="1.5" PointX="12.75" PointY="3.75" Height="1.5923063151041674" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.tbMessageCache" Width="1.5" PointX="4.75" PointY="12.75" Height="1.4279589843749818" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.tbORIEval" Width="1.5" PointX="12.75" PointY="6.75" Height="1.2636116536458246" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.tbStatistic" Width="1.5" PointX="6.75" PointY="12.75" Height="2.7427376302083246" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.tbUserAudit" Width="1.5" PointX="12.75" PointY="9.75" Height="1.9210009765624818" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.tbUser" Width="1.5" PointX="12.75" PointY="12.75" Height="1.5923063151041674" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.tbViolationEval" Width="1.5" PointX="8.75" PointY="13.75" Height="1.2636116536458246" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.tbViolationNoFBI" Width="1.5" PointX="14.75" PointY="0.75" Height="1.2636116536458246" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.AFIS_TRANSACTIONS" Width="1.5" PointX="8.0933894850748551" PointY="30.381020887932284" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.AOC_TRIGGERS" Width="1.5" PointX="5.6060024805394946" PointY="20.609704191149074" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.KaresRapsheet" Width="1.5" PointX="3.9316976070085996" PointY="19.588078329147809" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.SID_UPDATES" Width="1.5" PointX="8.8922883406711222" PointY="12.434110766478867" />
+        <EntityTypeShape EntityType="CCH_SWITCHModel.TRANSACTION_MASTER" Width="1.5" PointX="0.98165581607336927" PointY="0.5708398672616295" />
+      </Diagram>
+    </Diagrams>
+  </Designer>
+</edmx:Edmx>
