@@ -1,0 +1,3090 @@
+2018:10:09:11:36:41
+		unable to log to event viewer The parameter is incorrect
+2018:10:09:11:36:41
+		APPDS Response Sent:<case-information version="1.0">
+  <header success="true">
+    <type-of-trans>APPDS</type-of-trans>
+    <date>20181001</date>
+    <dest-agency>KYKSP0000</dest-agency>
+    <orig-agency>KYKSP0000</orig-agency>
+    <tcn>22234521-99999</tcn>
+    <tcr>22234521</tcr>
+    <case-id>111111111111</case-id>
+    <priority>4</priority>
+    <user>CCH</user>
+    <host>KSPCCHP4PROD</host>
+    <application>KARES</application>
+  </header>
+  <descriptor-data>
+    <sidNo>00537772</sidNo>
+    <hitResult>HIT</hitResult>
+    <rapSheet>
+
+QRT.KYSCHS000..*1000373626..SCHS.
+IDX/1000373626
+               * * KENTUCKY CRIMINAL HISTORY * *
+ 
+QR.KYKSP0000.SID/KY00537772.PUR/I.
+
+ATN/KY,AFIS
+KENTUCKY STATE CRIMINAL HISTORY RECORD FOR SID/00537772
+
+THIS RAP SHEET WAS PRODUCED IN RESPONSE TO THE FOLLOWING REQUEST:
+
+    SUBJECT NAME:       BURNETT, DARNELL
+    SID NUMBER:         KY00537772
+
+    REQUESTING AGENCY:  KYKSP0000
+
+    ATTENTION:          KY,AFIS
+
+    RESTRICTION, WARNING, OR NOTICE
+
+      THIS RAP SHEET HAS BEEN PRODUCED IN RESPONSE TO:
+        QR INQUIRY WITH PUR/I
+
+      THIS RAP SHEET CONTAINS THE FOLLOWING TYPES OF INFORMATION:
+        ALL CENTRAL REPOSITORY CONVICTION AND NON-CONVICTION DATA.
+        NON-CONVICTION DATA INCLUDES ARRESTS WAITING DISPOSITION AS WELL AS
+        ARRESTS FOR WHICH THE OFFENDER WAS NOT GUILTY OF THE CHARGE.
+
+      NOTE 1: WHERE DISPOSITION DATA IS NOT SHOWN OR FURTHER EXPLANATION OF
+        CHARGE OR DISPOSITION IS DESIRED, CONTACT THE CONTRIBUTING
+        AGENCY.
+
+      NOTE 2: THIS RECORD DOES NOT NECESSARILY CONTAIN ALL ARREST DATA, BUT
+        ONLY THAT WHICH HAS BEEN REPORTED TO THE KENTUCKY STATE POLICE
+        AND WHICH IS AVAILABLE FOR DISSEMINATION UNDER STATE AND
+        FEDERAL LAW.
+
+==============================================================================
+                                IDENTIFICATION
+
+   SID NUMBER:        FBI NUMBER:             III STATUS:             
+   KY00537772         94195VA1                SINGLE STATE OFFENDER   
+
+   NAME(S) USED:      
+                      BURNETT, DARNELL
+                      BURNETT, DAVID DARNELL
+                      BURNETT, DAVID D
+                      BURNETT, DAVID DARRELL
+                      BURNETT, DAVID
+                      WOODS, RONALD NMN 
+   DATE OF BIRTH(S):  
+                      10/25/1972
+   SSN#(S):           
+                      406961745
+   OPERATOR LICENSE:  
+                      406961745 KY
+                      B95280287  
+
+   SEX: M   RACE: B   HEIGHT: 600   WEIGHT: 220   EYE: BRO   HAIR: BLK
+------------------------------------------------------------------------------
+                            SCARS, MARKS, TATTOOS
+
+   SMT CODE:         KSPLEGACY
+   SMT TRANSLATION:   
+   DESCRIPTION:       
+   COMMENT:          SC R SHLD/ CHEST
+   SMT CODE:         TAT LF ARM
+   SMT TRANSLATION:  FOREARM, LEFT
+   DESCRIPTION:       
+   COMMENT:          2 TATTOOS
+   SMT CODE:         TAT R ARM
+   SMT TRANSLATION:  ARM, RIGHT
+   DESCRIPTION:       
+   COMMENT:          
+   SMT CODE:         TAT R CALF
+   SMT TRANSLATION:  CALF, RIGHT
+   DESCRIPTION:       
+   COMMENT:          2 TATTOOS
+   SMT CODE:         TAT RF ARM
+   SMT TRANSLATION:  FOREARM, RIGHT
+   DESCRIPTION:       
+   COMMENT:          
+   SMT CODE:         TAT UL ARM
+   SMT TRANSLATION:  ARM, LEFT UPPER
+   DESCRIPTION:       
+   COMMENT:          3 TATTOOS
+------------------------------------------------------------------------------
+   PLACE OF BIRTH:   US
+   CITIZENSHIP:      UNITED STATES OF AMERICA (USA)
+   RESIDENCES:       514 COLORADO AVE
+                     HOPKINSVILLE, KY 40208 (01/14/2012)
+                     ----
+                     4146 W KENTUCKY
+                     UNKNOWN, KY US (11/01/1993)
+                     ----
+                     514 COLORADO
+                     UNKNOWN, KY US (11/01/1993)
+                     ----
+------------------------------------------------------------------------------
+   ON PROBATION:    COMMENT:          FELONY: YES                        
+------------------------------------------------------------------------------
+   FINGERPRINTS AVAILABLE: YES        PHOTO AVAILABLE: YES          
+   PALM PRINTS AVAILABLE: NO          DNA COLLECTED: NO             
+==============================================================================
+                               CRIMINAL HISTORY
+
+   *ARREST *16
+
+   ARREST DATE:        01/01/2016
+   ARREST ORI/NAME:    KY0568000
+                       LOUISVILLE METRO POLICE DEPARTMENT
+   FINGERPRINTING ORI: KY056023C
+   ARREST NAME:        BURNETT, DAVID
+
+   CHARGE:             1
+   OFFENSE:            00798 / ASSAULT, 4TH DEGREE (DOMESTIC VIOLENCE) MINOR 
+                       INJURY
+   OFFENSE DATE:       01/01/2016
+   SEVERITY:           MISDEMEANOR
+   COUNTS:             1
+   KRS:                508.030             
+   ASCF:               NONE
+   CITATION NUMBER:    6BT464942
+   POLICE CASE:        8016000870
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   11/30/2017
+   COURT LOCATION:     JEFFERSON
+   COURT NAME:         DISTRICT COURT
+   COURT CASE NUMBER:  16-M-000023
+
+   CHARGE:             1
+   DISPOSITION:        DISMISSED
+   FINAL OFFENSE:      00798 / ASSAULT, 4TH DEGREE (DOMESTIC VIOLENCE) MINOR 
+                       INJURY
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    6BT464942
+------------------------------------------------------------------------------
+   *ARREST *15
+
+   ARREST DATE:        12/27/2015
+   ARREST ORI/NAME:    KYKSP0000
+                       KSP HDQ FRANKFORT
+   FINGERPRINTING ORI: KY056023C
+   ARREST NAME:        BURNETT, DAVID
+
+   CHARGE:             1
+   OFFENSE:            00113 / DISREGARDING TRAFFIC CONT DEV-TRAFFIC LIGHT 
+   OFFENSE DATE:       12/27/2015
+   SEVERITY:           VIOLATION
+   COUNTS:             1
+   KRS:                189.231(2)
+   ASCF:               NONE
+   CITATION NUMBER:    5CC045962
+   POLICE CASE:        
+
+   CHARGE:             2
+   OFFENSE:            00136 / CARELESS DRIVING 
+   SEVERITY:           VIOLATION
+   COUNTS:             1
+   KRS:                189.290
+   ASCF:               NONE
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             3
+   OFFENSE:            00240 / NO BRAKE LIGHTS (PASSENGER VEHICLES) 
+   SEVERITY:           VIOLATION
+   COUNTS:             1
+   KRS:                189.055
+   ASCF:               NONE
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             4
+   OFFENSE:            02111 / OPER MTR VEH U/INFLU ALC/DRUGS/ETC. .08 (AGG 
+                       CIRCUM), 2ND (O
+   SEVERITY:           MISDEMEANOR
+   COUNTS:             1
+   KRS:                189A.010(5B)
+   ASCF:               NONE
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             5
+   OFFENSE:            00470 / POSS OF OPEN ALC BEVERAGE CONT IN MOTOR VEH 
+                       PROHIBITED
+   SEVERITY:           VIOLATION
+   COUNTS:             1
+   KRS:                189.530(2)
+   ASCF:               NONE
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             6
+   OFFENSE:            00480 / FAILURE OF OWNER TO MAINTAIN REQUIRED INS/SEC, 
+                       1ST OFF
+   SEVERITY:           MISDEMEANOR
+   COUNTS:             1
+   KRS:                304.39-080
+   ASCF:               NONE
+   CITATION NUMBER:    5CC045962
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   10/23/2017
+   COURT LOCATION:     JEFFERSON
+   COURT NAME:         DISTRICT COURT
+   COURT CASE NUMBER:  15-T-061394
+
+   CHARGE:             1
+   DISPOSITION:        DISMISSED
+   FINAL OFFENSE:      00113 / DISREGARDING TRAFFIC CONT DEV-TRAFFIC LIGHT 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           VIOLATION
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             2
+   DISPOSITION:        DISMISSED
+   FINAL OFFENSE:      00136 / CARELESS DRIVING 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           VIOLATION
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             3
+   DISPOSITION:        DISMISSED
+   FINAL OFFENSE:      00240 / NO BRAKE LIGHTS (PASSENGER VEHICLES) 
+   COUNTS:             1
+   SEVERITY:           VIOLATION
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             4
+   DISPOSITION:        AMENDED DOWN
+   FINAL OFFENSE:      02111 / OPER MTR VEH U/INFLU ALC/DRUGS/ETC. .08 (AGG 
+                       CIRCUM), 2ND (O
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             4
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      02108 / OPER MTR VEHICLE U/INFLUENCE ALC/DRUGS/ETC. .08 -
+                        1ST OFF
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    5CC045962
+   FINE:               200.00
+
+   CHARGE:             5
+   DISPOSITION:        DISMISSED
+   FINAL OFFENSE:      00470 / POSS OF OPEN ALC BEVERAGE CONT IN MOTOR VEH 
+                       PROHIBITED
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           VIOLATION
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             6
+   DISPOSITION:        DISMISSED
+   FINAL OFFENSE:      00480 / FAILURE OF OWNER TO MAINTAIN REQUIRED INS/SEC, 
+                       1ST OFF
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    5CC045962
+------------------------------------------------------------------------------
+   *ARREST *14
+
+   ARREST DATE:        05/29/2014
+   ARREST ORI/NAME:    KY056023C
+                       METRO CORRECTIONAL SERVICES DEPT LOUISVILLE
+   FINGERPRINTING ORI: KY056023C
+   ARREST NAME:        BURNETT, DAVID
+
+   CHARGE:             1
+   OFFENSE:            02109 / OPER MTR VEHICLE U/INFLU ALC/DRUGS/ETC. .08 (AGG 
+                       CIRCUM) 1ST
+   OFFENSE DATE:       05/29/2014
+   SEVERITY:           MISDEMEANOR
+   COUNTS:             1
+   KRS:                189A.010(5A)
+   ASCF:               NONE
+   CITATION NUMBER:    4M8534022
+   POLICE CASE:        
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   05/29/2014
+   COURT LOCATION:     UNKNOWN
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      02109 / OPER MTR VEHICLE U/INFLU ALC/DRUGS/ETC. .08 (AGG 
+                       CIRCUM) 1ST
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    4M8534022
+   COMMENTS:           CASE NOT FOUND  02/22/18
+------------------------------------------------------------------------------
+   *ARREST *13
+
+   ARREST DATE:        01/14/2012
+   ARREST ORI/NAME:    KY0568000
+                       LOUISVILLE METRO POLICE DEPARTMENT
+   FINGERPRINTING ORI: KY056023C
+   ARREST NAME:        BURNETT, DAVID DARNELL
+
+   CHARGE:             1
+   OFFENSE:            02109 / OPER MTR VEHICLE U/INFLU ALC/DRUGS/ETC. .08 (AGG 
+                       CIRCUM) 1ST
+   OFFENSE DATE:       01/14/2012
+   SEVERITY:           MISDEMEANOR
+   COUNTS:             1
+   KRS:                189A.010(5A)
+   ASCF:               NONE
+   CITATION NUMBER:    2M2075382
+   POLICE CASE:        
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   05/29/2014
+   COURT LOCATION:     JEFFERSON
+   COURT NAME:         DISTRICT COURT
+   COURT CASE NUMBER:  12-T-003615
+
+   CHARGE:             1
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      02109 / OPER MTR VEHICLE U/INFLU ALC/DRUGS/ETC. .08 (AGG 
+                       CIRCUM) 1ST
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    2M2075382
+   SENTENCE:           21 DAYS JAIL
+   FINE:               500.00
+------------------------------------------------------------------------------
+   *ARREST *12
+
+   ARREST DATE:        07/18/2003
+   ARREST ORI/NAME:    KY0240100
+                       HOPKINSVILLE PD
+   FINGERPRINTING ORI: KY0240100
+   ARREST NAME:        BURNETT,DAVID DARRELL
+
+   CHARGE:             1
+   OFFENSE:            42321 / TRAF IN MARIJUANA ( &amp;gt; 5 LBS.) 1ST OFF 
+   OFFENSE DATE:       07/18/2003
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                218A.1421(4)
+   ASCF:               NONE
+   CITATION NUMBER:    3C4530522
+   POLICE CASE:        0307463
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   06/03/2005
+   COURT LOCATION:     CHRISTIAN
+   COURT NAME:         CIRCUIT COURT
+   COURT CASE NUMBER:  03-CR-00470
+
+   CHARGE:             1
+   DISPOSITION:        AMENDED DOWN BY CIRCUIT COURT
+   FINAL OFFENSE:      42321 / TRAF IN MARIJUANA ( &amp;gt; 5 LBS.) 1ST OFF 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    3C4530522
+
+   CHARGE:             1
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      42311 / TRAF IN MARIJUANA ( 8 OZ TO &amp;lt; 5 LBS.) 1ST OFF 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    3C4530522
+   SENTENCE:           5 YEARS PRISON
+
+   CHARGE:             2
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      25212 / FORGERY 2ND DEGREE-OTHER (OBS) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    3C4530522
+   SENTENCE:           5 YEARS PRISON   CONCURRENT
+
+   CHARGE:             3
+   DISPOSITION:        DENIED
+   FINAL OFFENSE:      02609 / SHOCK PROBATION IN FELONY CONVICTIONS 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   CITATION NUMBER:    3C4530522
+------------------------------------------------------------------------------
+   *ARREST *11
+
+   ARREST DATE:        05/29/2002
+   ARREST ORI/NAME:    KY0560000
+                       JEFFERSON CO SO LOUISVILLE
+   ARREST NAME:        BURNETT,DAVID DARNELL
+
+   CHARGE:             1
+   OFFENSE:            42015 / TRAF IN CONT SUB 1ST OFFENSE 
+   OFFENSE DATE:       05/29/2002
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                218A.1404(1)
+   ASCF:               NONE
+   CITATION NUMBER:    2D2343072
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   05/29/2002
+   COURT LOCATION:     UNKNOWN
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      42015 / TRAF IN CONT SUB 1ST OFFENSE 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    2D2343072
+   COMMENTS:           CASE NOT FOUND  02/22/18
+------------------------------------------------------------------------------
+   *ARREST *10
+
+   ARREST DATE:        02/19/2002
+   ARREST ORI/NAME:    KY0560200
+                       LOUISVILLE PD
+   ARREST NAME:        BURNETT,DAVID DARNELL
+
+   CHARGE:             1
+   OFFENSE:            02108 / OPER MTR VEHICLE U/INFLUENCE ALC/DRUGS/ETC. .08 -
+                        1ST OFF
+   OFFENSE DATE:       02/19/2002
+   SEVERITY:           MISDEMEANOR
+   COUNTS:             1
+   KRS:                189A.010(5A)
+   ASCF:               NONE
+   CITATION NUMBER:    2D7024961
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   07/21/2004
+   COURT LOCATION:     JEFFERSON
+   COURT NAME:         DISTRICT COURT
+   COURT CASE NUMBER:  02-T-011398
+
+   CHARGE:             1
+   DISPOSITION:        AMEND
+   FINAL OFFENSE:      02108 / OPER MTR VEHICLE U/INFLUENCE ALC/DRUGS/ETC. .08 -
+                        1ST OFF
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    2D7024961
+
+   CHARGE:             1
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      02110 / OPER MTR VEHICLE U/INFLUENCE ALC/DRUGS/ETC. .08 -
+                        2ND OFF (O
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    2D7024961
+
+   CHARGE:             2
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      02680 / PROBATION VIOLATION (FOR MISDEMEANOR OFFENSE) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   CITATION NUMBER:    2D7024961
+   COMMENTS:           WITHDRAWN
+------------------------------------------------------------------------------
+   *ARREST *9
+
+   ARREST DATE:        07/19/2001
+   ARREST ORI/NAME:    KY0560200
+                       LOUISVILLE PD
+   ARREST NAME:        BURNETT,DAVID D
+
+   CHARGE:             1
+   OFFENSE:            42103 / TRAF CONT SUB 1ST DEG 1ST OFF (COCAINE) (OBS) 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                218A.1412
+   ASCF:               NONE
+   CITATION NUMBER:    1C4830772
+
+   CHARGE:             2
+   OFFENSE:            13221 / WANTON ENDANGERMENT-1ST DEGREE-POLICE OFFICER 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                508.060             
+   ASCF:               NONE
+   CITATION NUMBER:    1C4830772
+
+   CHARGE:             3
+   OFFENSE:            02702 / LOITER FOR PURPOSE OF UNLAWFUL CONTROLLED 
+                       SUBSTANC (OBS)
+   SEVERITY:           VIOLATION
+   COUNTS:             1
+   KRS:                525.090(1B)
+   ASCF:               NONE
+   CITATION NUMBER:    1C4830772
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   11/05/2001
+   COURT LOCATION:     JEFFERSON
+   COURT NAME:         DISTRICT COURT
+   COURT CASE NUMBER:  01-F-232177
+
+   CHARGE:             1
+   DISPOSITION:        DISMISSED
+   FINAL OFFENSE:      42103 / TRAF CONT SUB 1ST DEG 1ST OFF (COCAINE) (OBS) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    1C4830772
+
+   CHARGE:             2
+   DISPOSITION:        AMEND
+   FINAL OFFENSE:      13221 / WANTON ENDANGERMENT-1ST DEGREE-POLICE OFFICER 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    1C4830772
+
+   CHARGE:             2
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      00115 / RECKLESS DRIVING 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           VIOLATION
+   CITATION NUMBER:    1C4830772
+   FINE:               100.00
+
+   CHARGE:             3
+   DISPOSITION:        DISMISSED
+   FINAL OFFENSE:      02702 / LOITER FOR PURPOSE OF UNLAWFUL CONTROLLED 
+                       SUBSTANC (OBS)
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           VIOLATION
+   CITATION NUMBER:    1C4830772
+------------------------------------------------------------------------------
+   *ARREST *8
+
+   ARREST DATE:        04/04/2000
+   ARREST ORI/NAME:    KY0560000
+                       JEFFERSON CO SO LOUISVILLE
+   ARREST NAME:        BURNETT,DAVID D
+
+   CHARGE:             1
+   OFFENSE:            42015 / TRAF IN CONT SUB 1ST OFFENSE 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                218A.1404(1)
+   ASCF:               NONE
+   CITATION NUMBER:    0A9721722
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   04/04/2000
+   COURT LOCATION:     JEFFERSON
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      42015 / TRAF IN CONT SUB 1ST OFFENSE 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    0A9721722
+   COMMENTS:           WARRANT SERVED FOR   JEFFERSON CIRCUIT COURT / CASE 
+                       NUMBER: 99-CR-002811
+------------------------------------------------------------------------------
+   *ARREST *7
+
+   ARREST DATE:        08/19/1999
+   ARREST ORI/NAME:    KY056023C
+                       METRO CORRECTIONAL SERVICES DEPT LOUISVILLE
+   ARREST NAME:        BURNETT,DAVID DARRELL
+
+   CHARGE:             1
+   OFFENSE:            42103 / TRAF CONT SUB 1ST DEG 1ST OFF (COCAINE) (OBS) 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                218A.1412
+   ASCF:               NONE
+   CITATION NUMBER:    965067852
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   04/27/2005
+   COURT LOCATION:     JEFFERSON
+   COURT NAME:         CIRCUIT COURT
+   COURT CASE NUMBER:  99-CR-002811
+
+   CHARGE:             1
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      42103 / TRAF CONT SUB 1ST DEG 1ST OFF (COCAINE) (OBS) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    965067852
+   SENTENCE:           5 YEARS PRISON   5 YEARS SUSPENSION
+   PROBATION:          5 YEARS SUPERVISED STATE
+
+   CHARGE:             2
+   DISPOSITION:        DENIED
+   FINAL OFFENSE:      02668 / PROBATION VIOLATION (FOR FELONY OFFENSE) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   CITATION NUMBER:    965067852
+
+   CHARGE:             3
+   DISPOSITION:        GRANTED
+   FINAL OFFENSE:      02668 / PROBATION VIOLATION (FOR FELONY OFFENSE) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   CITATION NUMBER:    965067852
+   SENTENCE:           5 YEARS PRISON
+
+   CHARGE:             4
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      02609 / SHOCK PROBATION IN FELONY CONVICTIONS 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   CITATION NUMBER:    965067852
+
+   CHARGE:             5
+   DISPOSITION:        GRANTED
+   FINAL OFFENSE:      02668 / PROBATION VIOLATION (FOR FELONY OFFENSE) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   CITATION NUMBER:    965067852
+   SENTENCE:           5 YEARS PRISON
+------------------------------------------------------------------------------
+   *ARREST *6
+
+   ARREST DATE:        04/07/1999
+   ARREST ORI/NAME:    KY056023C
+                       METRO CORRECTIONAL SERVICES DEPT LOUISVILLE
+   ARREST NAME:        BURNETT,DAVID D
+
+   CHARGE:             1
+   OFFENSE:            01502 / DEFACING A FIREARM 
+   SEVERITY:           MISDEMEANOR
+   COUNTS:             1
+   KRS:                527.030             
+   ASCF:               NONE
+   CITATION NUMBER:    965491422
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   04/07/1999
+   COURT LOCATION:     UNKNOWN
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      01502 / DEFACING A FIREARM 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    965491422
+   COMMENTS:           CASE NOT FOUND  02/22/18
+------------------------------------------------------------------------------
+   *ARREST *5
+
+   ARREST DATE:        12/08/1997
+   ARREST ORI/NAME:    KY0560200
+                       LOUISVILLE PD
+   ARREST NAME:        BURNETT,DAVID DARNELL
+
+   CHARGE:             1
+   OFFENSE:            13201 / WANTON ENDANGERMENT-1ST DEGREE 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                508.060             
+   ASCF:               NONE
+   CITATION NUMBER:    775824312
+
+   CHARGE:             2
+   OFFENSE:            13201 / WANTON ENDANGERMENT-1ST DEGREE 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                508.060             
+   ASCF:               NONE
+   CITATION NUMBER:    775824312
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   12/08/1997
+   COURT LOCATION:     UNKNOWN
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      13201 / WANTON ENDANGERMENT-1ST DEGREE 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    775824312
+   COMMENTS:           NO DISPOSITION FOUND 02/26/2018
+
+   CHARGE:             2
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      13201 / WANTON ENDANGERMENT-1ST DEGREE 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    775824312
+   COMMENTS:           NO DISPOSITION FOUND 02/26/2018
+------------------------------------------------------------------------------
+   *ARREST *4
+
+   ARREST DATE:        02/24/1994
+   ARREST ORI/NAME:    KY0560200
+                       LOUISVILLE PD
+   ARREST NAME:        BURNETT,DAVID DARNELL
+
+   CHARGE:             1
+   OFFENSE:            29201 / CRIMINAL MISCHIEF 1ST DEGREE-OTHER (OBS) 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                512.020             
+   ASCF:               NONE
+   CITATION NUMBER:    439959732
+
+   CHARGE:             2
+   OFFENSE:            29201 / CRIMINAL MISCHIEF 1ST DEGREE-OTHER (OBS) 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                512.020             
+   ASCF:               NONE
+   CITATION NUMBER:    439959732
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   02/24/1994
+   COURT LOCATION:     UNKNOWN
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      29201 / CRIMINAL MISCHIEF 1ST DEGREE-OTHER (OBS) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    439959732
+   COMMENTS:           CASE NOT FOUND  02/22/18
+
+   CHARGE:             2
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      29201 / CRIMINAL MISCHIEF 1ST DEGREE-OTHER (OBS) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    439959732
+   COMMENTS:           CASE NOT FOUND  02/22/18
+------------------------------------------------------------------------------
+   *ARREST *3
+
+   ARREST DATE:        02/12/1994
+   ARREST ORI/NAME:    KY0560200
+                       LOUISVILLE PD
+   ARREST NAME:        BURNETT,DAVID DARNELL
+
+   CHARGE:             1
+   OFFENSE:            42103 / TRAF CONT SUB 1ST DEG 1ST OFF (COCAINE) (OBS) 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                218A.1412
+   ASCF:               NONE
+   CITATION NUMBER:    444695232
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   02/12/1994
+   COURT LOCATION:     UNKNOWN
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      42103 / TRAF CONT SUB 1ST DEG 1ST OFF (COCAINE) (OBS) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    444695232
+   COMMENTS:           NO DISPOSITION FOUND 02/26/2018
+------------------------------------------------------------------------------
+   *ARREST *2
+
+   ARREST DATE:        11/01/1993
+   ARREST ORI/NAME:    KY0560200
+                       LOUISVILLE PD
+   ARREST NAME:        BURNETT,DAVID DARNELL
+
+   CHARGE:             1
+   OFFENSE:            23290 / TBUT OR DISP - ALL OTHERS (OBS) 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                514.030             
+   ASCF:               NONE
+   CITATION NUMBER:    344696272
+
+   CHARGE:             2
+   OFFENSE:            23290 / TBUT OR DISP - ALL OTHERS (OBS) 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                514.030             
+   ASCF:               NONE
+   CITATION NUMBER:    344696272
+
+   CHARGE:             3
+   OFFENSE:            29021 / CRIMINAL MISCHIEF 1ST DEGREE-PRIVATE PROPERTY (
+                       OBS)
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                512.020             
+   ASCF:               NONE
+   CITATION NUMBER:    344696272
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   11/01/1993
+   COURT LOCATION:     UNKNOWN
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      23290 / TBUT OR DISP - ALL OTHERS (OBS) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    344696272
+   COMMENTS:           NO DISPOSITION FOUND 02/26/2018
+
+   CHARGE:             2
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      23290 / TBUT OR DISP - ALL OTHERS (OBS) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    344696272
+   COMMENTS:           NO DISPOSITION FOUND 02/26/2018
+
+   CHARGE:             3
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      29021 / CRIMINAL MISCHIEF 1ST DEGREE-PRIVATE PROPERTY (
+                       OBS)
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    344696272
+   COMMENTS:           NO DISPOSITION FOUND 02/26/2018
+------------------------------------------------------------------------------
+   *ARREST *1
+
+   ARREST DATE:        11/01/1993
+   ARREST ORI/NAME:    KY0560200
+                       LOUISVILLE PD
+   ARREST NAME:        BURNETT,DAVID DARNELL
+
+   CHARGE:             1
+   OFFENSE:            28200 / THEFT OF MOTOR VEHICLE REGISTRATION PLATE 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                186.990(6)
+   ASCF:               NONE
+   CITATION NUMBER:    344696292
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   11/01/1991
+   COURT LOCATION:     UNKNOWN
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      28200 / THEFT OF MOTOR VEHICLE REGISTRATION PLATE 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    344696292
+   COMMENTS:           NO DISPOSITION FOUND 02/26/2018
+------------------------------------------------------------------------------
+
+   *DISPOSITION*
+   *UNASSOCIATED*
+
+   *COMMITMENT/SENTENCING INFORMATION*
+
+   COMMITMENT ORI/NAME:KY093035C ROEDERER FARM CENTER LA GRANGE
+   INMATE NUMBER       0004324
+   DATE RECEIVED:      06/04/2002
+   CONFINEMENT TYPE:   PRISON/JAIL
+   CONFINEMENT TERM:   C1 PRI/JAIL 060
+
+   CHARGE:             1
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      00000 / SEE COMMENT FIELD 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   CITATION NUMBER:    A53777201
+   COMMENTS:           Orig Viol Code: AAAAA Orig Offense Description: 
+                       TRAFFICKING IN CONTROLLED SUBSTANCE 1
+------------------------------------------------------------------------------
+
+   *DISPOSITION*
+   *UNASSOCIATED*
+
+   *COMMITMENT/SENTENCING INFORMATION*
+
+   COMMITMENT ORI/NAME:KY093035C ROEDERER FARM CENTER LA GRANGE
+   INMATE NUMBER       0004324
+   DATE RECEIVED:      05/19/2005
+   CONFINEMENT TYPE:   PRISON/JAIL
+   CONFINEMENT TERM:   5 YEARS
+
+   CHARGE:             1
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      00000 / SEE COMMENT FIELD 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   COMMENTS:           TRAFFICKING IN MARIJUANA &amp;gt; 8OZ AND &amp;lt; 5LBS
+
+   CHARGE:             2
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      00000 / SEE COMMENT FIELD 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   COMMENTS:           FORGERY 2ND DEGREE
+
+   CHARGE:             3
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      00000 / SEE COMMENT FIELD 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   COMMENTS:           PERSISTANT FELONY OFFENDER 2ND DEGREE
+------------------------------------------------------------------------------
+
+==============================================================================
+                     INDEX OF AGENCIES
+
+   AGENCY ORI/NAME:    KY0240100
+                       HOPKINSVILLE PD
+   PHONE NUMBER:       270-890-1300
+   STREET ADDRESS:     112 WEST FIRST STREET
+   CITY, STATE, ZIP:   HOPKINSVILLE KY 42240
+   COUNTY:             CHRISTIAN
+   -----
+   AGENCY ORI/NAME:    KY0560000
+                       JEFFERSON CO SO LOUISVILLE
+   PHONE NUMBER:       502-574-5400
+   STREET ADDRESS:     531 COURT PLACE SUITE 604
+   CITY, STATE, ZIP:   LOUISVILLE KY 40202
+   COUNTY:             JEFFERSON
+   -----
+   AGENCY ORI/NAME:    KY0560200
+                       LOUISVILLE PD
+   PHONE NUMBER:       502-574-2436
+   STREET ADDRESS:     633 WEST JEFFERSON STREET
+   CITY, STATE, ZIP:   LOUISVILLE KY 40202
+   COUNTY:             JEFFERSON
+   -----
+   AGENCY ORI/NAME:    KY056023C
+                       METRO CORRECTIONAL SERVICES DEPT LOUISVILLE
+   PHONE NUMBER:       502-574-2095
+   STREET ADDRESS:     400 SOUTH 6TH STREET
+   CITY, STATE, ZIP:   LOUISVILLE KY 40202
+   COUNTY:             JEFFERSON
+   -----
+   AGENCY ORI/NAME:    KY0568000
+                       LOUISVILLE METRO POLICE DEPARTMENT
+   PHONE NUMBER:       502-574-7660
+   STREET ADDRESS:     633 WEST JEFFERSON STREET
+   CITY, STATE, ZIP:   LOUISVILLE KY 40202
+   COUNTY:             JEFFERSON
+   -----
+   AGENCY ORI/NAME:    KY093035C
+                       ROEDERER FARM CENTER LA GRANGE
+   PHONE NUMBER:       502-222-0173
+   CITY, STATE, ZIP:   LA GRANGE KY 40031
+   COUNTY:             OLDHAM
+   -----
+   AGENCY ORI/NAME:    KYKSP0000
+                       KSP HDQ FRANKFORT
+   PHONE NUMBER:       502-695-6380
+   STREET ADDRESS:     919 VERSAILLES ROAD
+   CITY, STATE, ZIP:   FRANKFORT KY 40601
+   COUNTY:             FRANKLIN
+   -----
+
+END OF RECORD
+     </rapSheet>
+  </descriptor-data>
+</case-information>
+2018:10:09:11:39:31
+		unable to log to event viewer The parameter is incorrect
+2018:10:09:11:39:31
+		APPDS Response Sent:<case-information version="1.0">
+  <header success="true">
+    <type-of-trans>APPDS</type-of-trans>
+    <date>20181001</date>
+    <dest-agency>KYKSP0000</dest-agency>
+    <orig-agency>KYKSP0000</orig-agency>
+    <tcn>22234521-99999</tcn>
+    <tcr>22234521</tcr>
+    <case-id>111111111111</case-id>
+    <priority>4</priority>
+    <user>CCH</user>
+    <host>KSPCCHP4PROD</host>
+    <application>KARES</application>
+  </header>
+  <descriptor-data>
+    <sidNo>00537772</sidNo>
+    <hitResult>HIT</hitResult>
+    <rapSheet>
+
+QRT.KYSCHS000..*1000373626..SCHS.
+IDX/1000373626
+               * * KENTUCKY CRIMINAL HISTORY * *
+ 
+QR.KYKSP0000.SID/KY00537772.PUR/I.
+
+ATN/KY,AFIS
+KENTUCKY STATE CRIMINAL HISTORY RECORD FOR SID/00537772
+
+THIS RAP SHEET WAS PRODUCED IN RESPONSE TO THE FOLLOWING REQUEST:
+
+    SUBJECT NAME:       BURNETT, DARNELL
+    SID NUMBER:         KY00537772
+
+    REQUESTING AGENCY:  KYKSP0000
+
+    ATTENTION:          KY,AFIS
+
+    RESTRICTION, WARNING, OR NOTICE
+
+      THIS RAP SHEET HAS BEEN PRODUCED IN RESPONSE TO:
+        QR INQUIRY WITH PUR/I
+
+      THIS RAP SHEET CONTAINS THE FOLLOWING TYPES OF INFORMATION:
+        ALL CENTRAL REPOSITORY CONVICTION AND NON-CONVICTION DATA.
+        NON-CONVICTION DATA INCLUDES ARRESTS WAITING DISPOSITION AS WELL AS
+        ARRESTS FOR WHICH THE OFFENDER WAS NOT GUILTY OF THE CHARGE.
+
+      NOTE 1: WHERE DISPOSITION DATA IS NOT SHOWN OR FURTHER EXPLANATION OF
+        CHARGE OR DISPOSITION IS DESIRED, CONTACT THE CONTRIBUTING
+        AGENCY.
+
+      NOTE 2: THIS RECORD DOES NOT NECESSARILY CONTAIN ALL ARREST DATA, BUT
+        ONLY THAT WHICH HAS BEEN REPORTED TO THE KENTUCKY STATE POLICE
+        AND WHICH IS AVAILABLE FOR DISSEMINATION UNDER STATE AND
+        FEDERAL LAW.
+
+==============================================================================
+                                IDENTIFICATION
+
+   SID NUMBER:        FBI NUMBER:             III STATUS:             
+   KY00537772         94195VA1                SINGLE STATE OFFENDER   
+
+   NAME(S) USED:      
+                      BURNETT, DARNELL
+                      BURNETT, DAVID DARNELL
+                      BURNETT, DAVID D
+                      BURNETT, DAVID DARRELL
+                      BURNETT, DAVID
+                      WOODS, RONALD NMN 
+   DATE OF BIRTH(S):  
+                      10/25/1972
+   SSN#(S):           
+                      406961745
+   OPERATOR LICENSE:  
+                      406961745 KY
+                      B95280287  
+
+   SEX: M   RACE: B   HEIGHT: 600   WEIGHT: 220   EYE: BRO   HAIR: BLK
+------------------------------------------------------------------------------
+                            SCARS, MARKS, TATTOOS
+
+   SMT CODE:         KSPLEGACY
+   SMT TRANSLATION:   
+   DESCRIPTION:       
+   COMMENT:          SC R SHLD/ CHEST
+   SMT CODE:         TAT LF ARM
+   SMT TRANSLATION:  FOREARM, LEFT
+   DESCRIPTION:       
+   COMMENT:          2 TATTOOS
+   SMT CODE:         TAT R ARM
+   SMT TRANSLATION:  ARM, RIGHT
+   DESCRIPTION:       
+   COMMENT:          
+   SMT CODE:         TAT R CALF
+   SMT TRANSLATION:  CALF, RIGHT
+   DESCRIPTION:       
+   COMMENT:          2 TATTOOS
+   SMT CODE:         TAT RF ARM
+   SMT TRANSLATION:  FOREARM, RIGHT
+   DESCRIPTION:       
+   COMMENT:          
+   SMT CODE:         TAT UL ARM
+   SMT TRANSLATION:  ARM, LEFT UPPER
+   DESCRIPTION:       
+   COMMENT:          3 TATTOOS
+------------------------------------------------------------------------------
+   PLACE OF BIRTH:   US
+   CITIZENSHIP:      UNITED STATES OF AMERICA (USA)
+   RESIDENCES:       514 COLORADO AVE
+                     HOPKINSVILLE, KY 40208 (01/14/2012)
+                     ----
+                     4146 W KENTUCKY
+                     UNKNOWN, KY US (11/01/1993)
+                     ----
+                     514 COLORADO
+                     UNKNOWN, KY US (11/01/1993)
+                     ----
+------------------------------------------------------------------------------
+   ON PROBATION:    COMMENT:          FELONY: YES                        
+------------------------------------------------------------------------------
+   FINGERPRINTS AVAILABLE: YES        PHOTO AVAILABLE: YES          
+   PALM PRINTS AVAILABLE: NO          DNA COLLECTED: NO             
+==============================================================================
+                               CRIMINAL HISTORY
+
+   *ARREST *16
+
+   ARREST DATE:        01/01/2016
+   ARREST ORI/NAME:    KY0568000
+                       LOUISVILLE METRO POLICE DEPARTMENT
+   FINGERPRINTING ORI: KY056023C
+   ARREST NAME:        BURNETT, DAVID
+
+   CHARGE:             1
+   OFFENSE:            00798 / ASSAULT, 4TH DEGREE (DOMESTIC VIOLENCE) MINOR 
+                       INJURY
+   OFFENSE DATE:       01/01/2016
+   SEVERITY:           MISDEMEANOR
+   COUNTS:             1
+   KRS:                508.030             
+   ASCF:               NONE
+   CITATION NUMBER:    6BT464942
+   POLICE CASE:        8016000870
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   11/30/2017
+   COURT LOCATION:     JEFFERSON
+   COURT NAME:         DISTRICT COURT
+   COURT CASE NUMBER:  16-M-000023
+
+   CHARGE:             1
+   DISPOSITION:        DISMISSED
+   FINAL OFFENSE:      00798 / ASSAULT, 4TH DEGREE (DOMESTIC VIOLENCE) MINOR 
+                       INJURY
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    6BT464942
+------------------------------------------------------------------------------
+   *ARREST *15
+
+   ARREST DATE:        12/27/2015
+   ARREST ORI/NAME:    KYKSP0000
+                       KSP HDQ FRANKFORT
+   FINGERPRINTING ORI: KY056023C
+   ARREST NAME:        BURNETT, DAVID
+
+   CHARGE:             1
+   OFFENSE:            00113 / DISREGARDING TRAFFIC CONT DEV-TRAFFIC LIGHT 
+   OFFENSE DATE:       12/27/2015
+   SEVERITY:           VIOLATION
+   COUNTS:             1
+   KRS:                189.231(2)
+   ASCF:               NONE
+   CITATION NUMBER:    5CC045962
+   POLICE CASE:        
+
+   CHARGE:             2
+   OFFENSE:            00136 / CARELESS DRIVING 
+   SEVERITY:           VIOLATION
+   COUNTS:             1
+   KRS:                189.290
+   ASCF:               NONE
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             3
+   OFFENSE:            00240 / NO BRAKE LIGHTS (PASSENGER VEHICLES) 
+   SEVERITY:           VIOLATION
+   COUNTS:             1
+   KRS:                189.055
+   ASCF:               NONE
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             4
+   OFFENSE:            02111 / OPER MTR VEH U/INFLU ALC/DRUGS/ETC. .08 (AGG 
+                       CIRCUM), 2ND (O
+   SEVERITY:           MISDEMEANOR
+   COUNTS:             1
+   KRS:                189A.010(5B)
+   ASCF:               NONE
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             5
+   OFFENSE:            00470 / POSS OF OPEN ALC BEVERAGE CONT IN MOTOR VEH 
+                       PROHIBITED
+   SEVERITY:           VIOLATION
+   COUNTS:             1
+   KRS:                189.530(2)
+   ASCF:               NONE
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             6
+   OFFENSE:            00480 / FAILURE OF OWNER TO MAINTAIN REQUIRED INS/SEC, 
+                       1ST OFF
+   SEVERITY:           MISDEMEANOR
+   COUNTS:             1
+   KRS:                304.39-080
+   ASCF:               NONE
+   CITATION NUMBER:    5CC045962
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   10/23/2017
+   COURT LOCATION:     JEFFERSON
+   COURT NAME:         DISTRICT COURT
+   COURT CASE NUMBER:  15-T-061394
+
+   CHARGE:             1
+   DISPOSITION:        DISMISSED
+   FINAL OFFENSE:      00113 / DISREGARDING TRAFFIC CONT DEV-TRAFFIC LIGHT 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           VIOLATION
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             2
+   DISPOSITION:        DISMISSED
+   FINAL OFFENSE:      00136 / CARELESS DRIVING 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           VIOLATION
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             3
+   DISPOSITION:        DISMISSED
+   FINAL OFFENSE:      00240 / NO BRAKE LIGHTS (PASSENGER VEHICLES) 
+   COUNTS:             1
+   SEVERITY:           VIOLATION
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             4
+   DISPOSITION:        AMENDED DOWN
+   FINAL OFFENSE:      02111 / OPER MTR VEH U/INFLU ALC/DRUGS/ETC. .08 (AGG 
+                       CIRCUM), 2ND (O
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             4
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      02108 / OPER MTR VEHICLE U/INFLUENCE ALC/DRUGS/ETC. .08 -
+                        1ST OFF
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    5CC045962
+   FINE:               200.00
+
+   CHARGE:             5
+   DISPOSITION:        DISMISSED
+   FINAL OFFENSE:      00470 / POSS OF OPEN ALC BEVERAGE CONT IN MOTOR VEH 
+                       PROHIBITED
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           VIOLATION
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             6
+   DISPOSITION:        DISMISSED
+   FINAL OFFENSE:      00480 / FAILURE OF OWNER TO MAINTAIN REQUIRED INS/SEC, 
+                       1ST OFF
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    5CC045962
+------------------------------------------------------------------------------
+   *ARREST *14
+
+   ARREST DATE:        05/29/2014
+   ARREST ORI/NAME:    KY056023C
+                       METRO CORRECTIONAL SERVICES DEPT LOUISVILLE
+   FINGERPRINTING ORI: KY056023C
+   ARREST NAME:        BURNETT, DAVID
+
+   CHARGE:             1
+   OFFENSE:            02109 / OPER MTR VEHICLE U/INFLU ALC/DRUGS/ETC. .08 (AGG 
+                       CIRCUM) 1ST
+   OFFENSE DATE:       05/29/2014
+   SEVERITY:           MISDEMEANOR
+   COUNTS:             1
+   KRS:                189A.010(5A)
+   ASCF:               NONE
+   CITATION NUMBER:    4M8534022
+   POLICE CASE:        
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   05/29/2014
+   COURT LOCATION:     UNKNOWN
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      02109 / OPER MTR VEHICLE U/INFLU ALC/DRUGS/ETC. .08 (AGG 
+                       CIRCUM) 1ST
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    4M8534022
+   COMMENTS:           CASE NOT FOUND  02/22/18
+------------------------------------------------------------------------------
+   *ARREST *13
+
+   ARREST DATE:        01/14/2012
+   ARREST ORI/NAME:    KY0568000
+                       LOUISVILLE METRO POLICE DEPARTMENT
+   FINGERPRINTING ORI: KY056023C
+   ARREST NAME:        BURNETT, DAVID DARNELL
+
+   CHARGE:             1
+   OFFENSE:            02109 / OPER MTR VEHICLE U/INFLU ALC/DRUGS/ETC. .08 (AGG 
+                       CIRCUM) 1ST
+   OFFENSE DATE:       01/14/2012
+   SEVERITY:           MISDEMEANOR
+   COUNTS:             1
+   KRS:                189A.010(5A)
+   ASCF:               NONE
+   CITATION NUMBER:    2M2075382
+   POLICE CASE:        
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   05/29/2014
+   COURT LOCATION:     JEFFERSON
+   COURT NAME:         DISTRICT COURT
+   COURT CASE NUMBER:  12-T-003615
+
+   CHARGE:             1
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      02109 / OPER MTR VEHICLE U/INFLU ALC/DRUGS/ETC. .08 (AGG 
+                       CIRCUM) 1ST
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    2M2075382
+   SENTENCE:           21 DAYS JAIL
+   FINE:               500.00
+------------------------------------------------------------------------------
+   *ARREST *12
+
+   ARREST DATE:        07/18/2003
+   ARREST ORI/NAME:    KY0240100
+                       HOPKINSVILLE PD
+   FINGERPRINTING ORI: KY0240100
+   ARREST NAME:        BURNETT,DAVID DARRELL
+
+   CHARGE:             1
+   OFFENSE:            42321 / TRAF IN MARIJUANA ( &amp;gt; 5 LBS.) 1ST OFF 
+   OFFENSE DATE:       07/18/2003
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                218A.1421(4)
+   ASCF:               NONE
+   CITATION NUMBER:    3C4530522
+   POLICE CASE:        0307463
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   06/03/2005
+   COURT LOCATION:     CHRISTIAN
+   COURT NAME:         CIRCUIT COURT
+   COURT CASE NUMBER:  03-CR-00470
+
+   CHARGE:             1
+   DISPOSITION:        AMENDED DOWN BY CIRCUIT COURT
+   FINAL OFFENSE:      42321 / TRAF IN MARIJUANA ( &amp;gt; 5 LBS.) 1ST OFF 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    3C4530522
+
+   CHARGE:             1
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      42311 / TRAF IN MARIJUANA ( 8 OZ TO &amp;lt; 5 LBS.) 1ST OFF 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    3C4530522
+   SENTENCE:           5 YEARS PRISON
+
+   CHARGE:             2
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      25212 / FORGERY 2ND DEGREE-OTHER (OBS) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    3C4530522
+   SENTENCE:           5 YEARS PRISON   CONCURRENT
+
+   CHARGE:             3
+   DISPOSITION:        DENIED
+   FINAL OFFENSE:      02609 / SHOCK PROBATION IN FELONY CONVICTIONS 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   CITATION NUMBER:    3C4530522
+------------------------------------------------------------------------------
+   *ARREST *11
+
+   ARREST DATE:        05/29/2002
+   ARREST ORI/NAME:    KY0560000
+                       JEFFERSON CO SO LOUISVILLE
+   ARREST NAME:        BURNETT,DAVID DARNELL
+
+   CHARGE:             1
+   OFFENSE:            42015 / TRAF IN CONT SUB 1ST OFFENSE 
+   OFFENSE DATE:       05/29/2002
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                218A.1404(1)
+   ASCF:               NONE
+   CITATION NUMBER:    2D2343072
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   05/29/2002
+   COURT LOCATION:     UNKNOWN
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      42015 / TRAF IN CONT SUB 1ST OFFENSE 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    2D2343072
+   COMMENTS:           CASE NOT FOUND  02/22/18
+------------------------------------------------------------------------------
+   *ARREST *10
+
+   ARREST DATE:        02/19/2002
+   ARREST ORI/NAME:    KY0560200
+                       LOUISVILLE PD
+   ARREST NAME:        BURNETT,DAVID DARNELL
+
+   CHARGE:             1
+   OFFENSE:            02108 / OPER MTR VEHICLE U/INFLUENCE ALC/DRUGS/ETC. .08 -
+                        1ST OFF
+   OFFENSE DATE:       02/19/2002
+   SEVERITY:           MISDEMEANOR
+   COUNTS:             1
+   KRS:                189A.010(5A)
+   ASCF:               NONE
+   CITATION NUMBER:    2D7024961
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   07/21/2004
+   COURT LOCATION:     JEFFERSON
+   COURT NAME:         DISTRICT COURT
+   COURT CASE NUMBER:  02-T-011398
+
+   CHARGE:             1
+   DISPOSITION:        AMEND
+   FINAL OFFENSE:      02108 / OPER MTR VEHICLE U/INFLUENCE ALC/DRUGS/ETC. .08 -
+                        1ST OFF
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    2D7024961
+
+   CHARGE:             1
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      02110 / OPER MTR VEHICLE U/INFLUENCE ALC/DRUGS/ETC. .08 -
+                        2ND OFF (O
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    2D7024961
+
+   CHARGE:             2
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      02680 / PROBATION VIOLATION (FOR MISDEMEANOR OFFENSE) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   CITATION NUMBER:    2D7024961
+   COMMENTS:           WITHDRAWN
+------------------------------------------------------------------------------
+   *ARREST *9
+
+   ARREST DATE:        07/19/2001
+   ARREST ORI/NAME:    KY0560200
+                       LOUISVILLE PD
+   ARREST NAME:        BURNETT,DAVID D
+
+   CHARGE:             1
+   OFFENSE:            42103 / TRAF CONT SUB 1ST DEG 1ST OFF (COCAINE) (OBS) 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                218A.1412
+   ASCF:               NONE
+   CITATION NUMBER:    1C4830772
+
+   CHARGE:             2
+   OFFENSE:            13221 / WANTON ENDANGERMENT-1ST DEGREE-POLICE OFFICER 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                508.060             
+   ASCF:               NONE
+   CITATION NUMBER:    1C4830772
+
+   CHARGE:             3
+   OFFENSE:            02702 / LOITER FOR PURPOSE OF UNLAWFUL CONTROLLED 
+                       SUBSTANC (OBS)
+   SEVERITY:           VIOLATION
+   COUNTS:             1
+   KRS:                525.090(1B)
+   ASCF:               NONE
+   CITATION NUMBER:    1C4830772
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   11/05/2001
+   COURT LOCATION:     JEFFERSON
+   COURT NAME:         DISTRICT COURT
+   COURT CASE NUMBER:  01-F-232177
+
+   CHARGE:             1
+   DISPOSITION:        DISMISSED
+   FINAL OFFENSE:      42103 / TRAF CONT SUB 1ST DEG 1ST OFF (COCAINE) (OBS) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    1C4830772
+
+   CHARGE:             2
+   DISPOSITION:        AMEND
+   FINAL OFFENSE:      13221 / WANTON ENDANGERMENT-1ST DEGREE-POLICE OFFICER 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    1C4830772
+
+   CHARGE:             2
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      00115 / RECKLESS DRIVING 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           VIOLATION
+   CITATION NUMBER:    1C4830772
+   FINE:               100.00
+
+   CHARGE:             3
+   DISPOSITION:        DISMISSED
+   FINAL OFFENSE:      02702 / LOITER FOR PURPOSE OF UNLAWFUL CONTROLLED 
+                       SUBSTANC (OBS)
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           VIOLATION
+   CITATION NUMBER:    1C4830772
+------------------------------------------------------------------------------
+   *ARREST *8
+
+   ARREST DATE:        04/04/2000
+   ARREST ORI/NAME:    KY0560000
+                       JEFFERSON CO SO LOUISVILLE
+   ARREST NAME:        BURNETT,DAVID D
+
+   CHARGE:             1
+   OFFENSE:            42015 / TRAF IN CONT SUB 1ST OFFENSE 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                218A.1404(1)
+   ASCF:               NONE
+   CITATION NUMBER:    0A9721722
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   04/04/2000
+   COURT LOCATION:     JEFFERSON
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      42015 / TRAF IN CONT SUB 1ST OFFENSE 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    0A9721722
+   COMMENTS:           WARRANT SERVED FOR   JEFFERSON CIRCUIT COURT / CASE 
+                       NUMBER: 99-CR-002811
+------------------------------------------------------------------------------
+   *ARREST *7
+
+   ARREST DATE:        08/19/1999
+   ARREST ORI/NAME:    KY056023C
+                       METRO CORRECTIONAL SERVICES DEPT LOUISVILLE
+   ARREST NAME:        BURNETT,DAVID DARRELL
+
+   CHARGE:             1
+   OFFENSE:            42103 / TRAF CONT SUB 1ST DEG 1ST OFF (COCAINE) (OBS) 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                218A.1412
+   ASCF:               NONE
+   CITATION NUMBER:    965067852
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   04/27/2005
+   COURT LOCATION:     JEFFERSON
+   COURT NAME:         CIRCUIT COURT
+   COURT CASE NUMBER:  99-CR-002811
+
+   CHARGE:             1
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      42103 / TRAF CONT SUB 1ST DEG 1ST OFF (COCAINE) (OBS) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    965067852
+   SENTENCE:           5 YEARS PRISON   5 YEARS SUSPENSION
+   PROBATION:          5 YEARS SUPERVISED STATE
+
+   CHARGE:             2
+   DISPOSITION:        DENIED
+   FINAL OFFENSE:      02668 / PROBATION VIOLATION (FOR FELONY OFFENSE) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   CITATION NUMBER:    965067852
+
+   CHARGE:             3
+   DISPOSITION:        GRANTED
+   FINAL OFFENSE:      02668 / PROBATION VIOLATION (FOR FELONY OFFENSE) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   CITATION NUMBER:    965067852
+   SENTENCE:           5 YEARS PRISON
+
+   CHARGE:             4
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      02609 / SHOCK PROBATION IN FELONY CONVICTIONS 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   CITATION NUMBER:    965067852
+
+   CHARGE:             5
+   DISPOSITION:        GRANTED
+   FINAL OFFENSE:      02668 / PROBATION VIOLATION (FOR FELONY OFFENSE) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   CITATION NUMBER:    965067852
+   SENTENCE:           5 YEARS PRISON
+------------------------------------------------------------------------------
+   *ARREST *6
+
+   ARREST DATE:        04/07/1999
+   ARREST ORI/NAME:    KY056023C
+                       METRO CORRECTIONAL SERVICES DEPT LOUISVILLE
+   ARREST NAME:        BURNETT,DAVID D
+
+   CHARGE:             1
+   OFFENSE:            01502 / DEFACING A FIREARM 
+   SEVERITY:           MISDEMEANOR
+   COUNTS:             1
+   KRS:                527.030             
+   ASCF:               NONE
+   CITATION NUMBER:    965491422
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   04/07/1999
+   COURT LOCATION:     UNKNOWN
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      01502 / DEFACING A FIREARM 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    965491422
+   COMMENTS:           CASE NOT FOUND  02/22/18
+------------------------------------------------------------------------------
+   *ARREST *5
+
+   ARREST DATE:        12/08/1997
+   ARREST ORI/NAME:    KY0560200
+                       LOUISVILLE PD
+   ARREST NAME:        BURNETT,DAVID DARNELL
+
+   CHARGE:             1
+   OFFENSE:            13201 / WANTON ENDANGERMENT-1ST DEGREE 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                508.060             
+   ASCF:               NONE
+   CITATION NUMBER:    775824312
+
+   CHARGE:             2
+   OFFENSE:            13201 / WANTON ENDANGERMENT-1ST DEGREE 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                508.060             
+   ASCF:               NONE
+   CITATION NUMBER:    775824312
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   12/08/1997
+   COURT LOCATION:     UNKNOWN
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      13201 / WANTON ENDANGERMENT-1ST DEGREE 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    775824312
+   COMMENTS:           NO DISPOSITION FOUND 02/26/2018
+
+   CHARGE:             2
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      13201 / WANTON ENDANGERMENT-1ST DEGREE 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    775824312
+   COMMENTS:           NO DISPOSITION FOUND 02/26/2018
+------------------------------------------------------------------------------
+   *ARREST *4
+
+   ARREST DATE:        02/24/1994
+   ARREST ORI/NAME:    KY0560200
+                       LOUISVILLE PD
+   ARREST NAME:        BURNETT,DAVID DARNELL
+
+   CHARGE:             1
+   OFFENSE:            29201 / CRIMINAL MISCHIEF 1ST DEGREE-OTHER (OBS) 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                512.020             
+   ASCF:               NONE
+   CITATION NUMBER:    439959732
+
+   CHARGE:             2
+   OFFENSE:            29201 / CRIMINAL MISCHIEF 1ST DEGREE-OTHER (OBS) 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                512.020             
+   ASCF:               NONE
+   CITATION NUMBER:    439959732
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   02/24/1994
+   COURT LOCATION:     UNKNOWN
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      29201 / CRIMINAL MISCHIEF 1ST DEGREE-OTHER (OBS) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    439959732
+   COMMENTS:           CASE NOT FOUND  02/22/18
+
+   CHARGE:             2
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      29201 / CRIMINAL MISCHIEF 1ST DEGREE-OTHER (OBS) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    439959732
+   COMMENTS:           CASE NOT FOUND  02/22/18
+------------------------------------------------------------------------------
+   *ARREST *3
+
+   ARREST DATE:        02/12/1994
+   ARREST ORI/NAME:    KY0560200
+                       LOUISVILLE PD
+   ARREST NAME:        BURNETT,DAVID DARNELL
+
+   CHARGE:             1
+   OFFENSE:            42103 / TRAF CONT SUB 1ST DEG 1ST OFF (COCAINE) (OBS) 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                218A.1412
+   ASCF:               NONE
+   CITATION NUMBER:    444695232
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   02/12/1994
+   COURT LOCATION:     UNKNOWN
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      42103 / TRAF CONT SUB 1ST DEG 1ST OFF (COCAINE) (OBS) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    444695232
+   COMMENTS:           NO DISPOSITION FOUND 02/26/2018
+------------------------------------------------------------------------------
+   *ARREST *2
+
+   ARREST DATE:        11/01/1993
+   ARREST ORI/NAME:    KY0560200
+                       LOUISVILLE PD
+   ARREST NAME:        BURNETT,DAVID DARNELL
+
+   CHARGE:             1
+   OFFENSE:            23290 / TBUT OR DISP - ALL OTHERS (OBS) 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                514.030             
+   ASCF:               NONE
+   CITATION NUMBER:    344696272
+
+   CHARGE:             2
+   OFFENSE:            23290 / TBUT OR DISP - ALL OTHERS (OBS) 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                514.030             
+   ASCF:               NONE
+   CITATION NUMBER:    344696272
+
+   CHARGE:             3
+   OFFENSE:            29021 / CRIMINAL MISCHIEF 1ST DEGREE-PRIVATE PROPERTY (
+                       OBS)
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                512.020             
+   ASCF:               NONE
+   CITATION NUMBER:    344696272
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   11/01/1993
+   COURT LOCATION:     UNKNOWN
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      23290 / TBUT OR DISP - ALL OTHERS (OBS) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    344696272
+   COMMENTS:           NO DISPOSITION FOUND 02/26/2018
+
+   CHARGE:             2
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      23290 / TBUT OR DISP - ALL OTHERS (OBS) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    344696272
+   COMMENTS:           NO DISPOSITION FOUND 02/26/2018
+
+   CHARGE:             3
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      29021 / CRIMINAL MISCHIEF 1ST DEGREE-PRIVATE PROPERTY (
+                       OBS)
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    344696272
+   COMMENTS:           NO DISPOSITION FOUND 02/26/2018
+------------------------------------------------------------------------------
+   *ARREST *1
+
+   ARREST DATE:        11/01/1993
+   ARREST ORI/NAME:    KY0560200
+                       LOUISVILLE PD
+   ARREST NAME:        BURNETT,DAVID DARNELL
+
+   CHARGE:             1
+   OFFENSE:            28200 / THEFT OF MOTOR VEHICLE REGISTRATION PLATE 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                186.990(6)
+   ASCF:               NONE
+   CITATION NUMBER:    344696292
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   11/01/1991
+   COURT LOCATION:     UNKNOWN
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      28200 / THEFT OF MOTOR VEHICLE REGISTRATION PLATE 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    344696292
+   COMMENTS:           NO DISPOSITION FOUND 02/26/2018
+------------------------------------------------------------------------------
+
+   *DISPOSITION*
+   *UNASSOCIATED*
+
+   *COMMITMENT/SENTENCING INFORMATION*
+
+   COMMITMENT ORI/NAME:KY093035C ROEDERER FARM CENTER LA GRANGE
+   INMATE NUMBER       0004324
+   DATE RECEIVED:      06/04/2002
+   CONFINEMENT TYPE:   PRISON/JAIL
+   CONFINEMENT TERM:   C1 PRI/JAIL 060
+
+   CHARGE:             1
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      00000 / SEE COMMENT FIELD 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   CITATION NUMBER:    A53777201
+   COMMENTS:           Orig Viol Code: AAAAA Orig Offense Description: 
+                       TRAFFICKING IN CONTROLLED SUBSTANCE 1
+------------------------------------------------------------------------------
+
+   *DISPOSITION*
+   *UNASSOCIATED*
+
+   *COMMITMENT/SENTENCING INFORMATION*
+
+   COMMITMENT ORI/NAME:KY093035C ROEDERER FARM CENTER LA GRANGE
+   INMATE NUMBER       0004324
+   DATE RECEIVED:      05/19/2005
+   CONFINEMENT TYPE:   PRISON/JAIL
+   CONFINEMENT TERM:   5 YEARS
+
+   CHARGE:             1
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      00000 / SEE COMMENT FIELD 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   COMMENTS:           TRAFFICKING IN MARIJUANA &amp;gt; 8OZ AND &amp;lt; 5LBS
+
+   CHARGE:             2
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      00000 / SEE COMMENT FIELD 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   COMMENTS:           FORGERY 2ND DEGREE
+
+   CHARGE:             3
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      00000 / SEE COMMENT FIELD 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   COMMENTS:           PERSISTANT FELONY OFFENDER 2ND DEGREE
+------------------------------------------------------------------------------
+
+==============================================================================
+                     INDEX OF AGENCIES
+
+   AGENCY ORI/NAME:    KY0240100
+                       HOPKINSVILLE PD
+   PHONE NUMBER:       270-890-1300
+   STREET ADDRESS:     112 WEST FIRST STREET
+   CITY, STATE, ZIP:   HOPKINSVILLE KY 42240
+   COUNTY:             CHRISTIAN
+   -----
+   AGENCY ORI/NAME:    KY0560000
+                       JEFFERSON CO SO LOUISVILLE
+   PHONE NUMBER:       502-574-5400
+   STREET ADDRESS:     531 COURT PLACE SUITE 604
+   CITY, STATE, ZIP:   LOUISVILLE KY 40202
+   COUNTY:             JEFFERSON
+   -----
+   AGENCY ORI/NAME:    KY0560200
+                       LOUISVILLE PD
+   PHONE NUMBER:       502-574-2436
+   STREET ADDRESS:     633 WEST JEFFERSON STREET
+   CITY, STATE, ZIP:   LOUISVILLE KY 40202
+   COUNTY:             JEFFERSON
+   -----
+   AGENCY ORI/NAME:    KY056023C
+                       METRO CORRECTIONAL SERVICES DEPT LOUISVILLE
+   PHONE NUMBER:       502-574-2095
+   STREET ADDRESS:     400 SOUTH 6TH STREET
+   CITY, STATE, ZIP:   LOUISVILLE KY 40202
+   COUNTY:             JEFFERSON
+   -----
+   AGENCY ORI/NAME:    KY0568000
+                       LOUISVILLE METRO POLICE DEPARTMENT
+   PHONE NUMBER:       502-574-7660
+   STREET ADDRESS:     633 WEST JEFFERSON STREET
+   CITY, STATE, ZIP:   LOUISVILLE KY 40202
+   COUNTY:             JEFFERSON
+   -----
+   AGENCY ORI/NAME:    KY093035C
+                       ROEDERER FARM CENTER LA GRANGE
+   PHONE NUMBER:       502-222-0173
+   CITY, STATE, ZIP:   LA GRANGE KY 40031
+   COUNTY:             OLDHAM
+   -----
+   AGENCY ORI/NAME:    KYKSP0000
+                       KSP HDQ FRANKFORT
+   PHONE NUMBER:       502-695-6380
+   STREET ADDRESS:     919 VERSAILLES ROAD
+   CITY, STATE, ZIP:   FRANKFORT KY 40601
+   COUNTY:             FRANKLIN
+   -----
+
+END OF RECORD
+     </rapSheet>
+  </descriptor-data>
+</case-information>
+2018:10:09:11:40:38
+		unable to log to event viewer The parameter is incorrect
+2018:10:09:11:40:38
+		APPDS Response Sent:<case-information version="1.0">
+  <header success="true">
+    <type-of-trans>APPDS</type-of-trans>
+    <date>20181001</date>
+    <dest-agency>KYKSP0000</dest-agency>
+    <orig-agency>KYKSP0000</orig-agency>
+    <tcn>22234521-99999</tcn>
+    <tcr>22234521</tcr>
+    <case-id>111111111111</case-id>
+    <priority>4</priority>
+    <user>CCH</user>
+    <host>KSPCCHP4PROD</host>
+    <application>KARES</application>
+  </header>
+  <descriptor-data>
+    <sidNo>00537772</sidNo>
+    <hitResult>HIT</hitResult>
+    <rapSheet>
+
+QRT.KYSCHS000..*1000373626..SCHS.
+IDX/1000373626
+               * * KENTUCKY CRIMINAL HISTORY * *
+ 
+QR.KYKSP0000.SID/KY00537772.PUR/I.
+
+ATN/KY,AFIS
+KENTUCKY STATE CRIMINAL HISTORY RECORD FOR SID/00537772
+
+THIS RAP SHEET WAS PRODUCED IN RESPONSE TO THE FOLLOWING REQUEST:
+
+    SUBJECT NAME:       BURNETT, DARNELL
+    SID NUMBER:         KY00537772
+
+    REQUESTING AGENCY:  KYKSP0000
+
+    ATTENTION:          KY,AFIS
+
+    RESTRICTION, WARNING, OR NOTICE
+
+      THIS RAP SHEET HAS BEEN PRODUCED IN RESPONSE TO:
+        QR INQUIRY WITH PUR/I
+
+      THIS RAP SHEET CONTAINS THE FOLLOWING TYPES OF INFORMATION:
+        ALL CENTRAL REPOSITORY CONVICTION AND NON-CONVICTION DATA.
+        NON-CONVICTION DATA INCLUDES ARRESTS WAITING DISPOSITION AS WELL AS
+        ARRESTS FOR WHICH THE OFFENDER WAS NOT GUILTY OF THE CHARGE.
+
+      NOTE 1: WHERE DISPOSITION DATA IS NOT SHOWN OR FURTHER EXPLANATION OF
+        CHARGE OR DISPOSITION IS DESIRED, CONTACT THE CONTRIBUTING
+        AGENCY.
+
+      NOTE 2: THIS RECORD DOES NOT NECESSARILY CONTAIN ALL ARREST DATA, BUT
+        ONLY THAT WHICH HAS BEEN REPORTED TO THE KENTUCKY STATE POLICE
+        AND WHICH IS AVAILABLE FOR DISSEMINATION UNDER STATE AND
+        FEDERAL LAW.
+
+==============================================================================
+                                IDENTIFICATION
+
+   SID NUMBER:        FBI NUMBER:             III STATUS:             
+   KY00537772         94195VA1                SINGLE STATE OFFENDER   
+
+   NAME(S) USED:      
+                      BURNETT, DARNELL
+                      BURNETT, DAVID DARNELL
+                      BURNETT, DAVID D
+                      BURNETT, DAVID DARRELL
+                      BURNETT, DAVID
+                      WOODS, RONALD NMN 
+   DATE OF BIRTH(S):  
+                      10/25/1972
+   SSN#(S):           
+                      406961745
+   OPERATOR LICENSE:  
+                      406961745 KY
+                      B95280287  
+
+   SEX: M   RACE: B   HEIGHT: 600   WEIGHT: 220   EYE: BRO   HAIR: BLK
+------------------------------------------------------------------------------
+                            SCARS, MARKS, TATTOOS
+
+   SMT CODE:         KSPLEGACY
+   SMT TRANSLATION:   
+   DESCRIPTION:       
+   COMMENT:          SC R SHLD/ CHEST
+   SMT CODE:         TAT LF ARM
+   SMT TRANSLATION:  FOREARM, LEFT
+   DESCRIPTION:       
+   COMMENT:          2 TATTOOS
+   SMT CODE:         TAT R ARM
+   SMT TRANSLATION:  ARM, RIGHT
+   DESCRIPTION:       
+   COMMENT:          
+   SMT CODE:         TAT R CALF
+   SMT TRANSLATION:  CALF, RIGHT
+   DESCRIPTION:       
+   COMMENT:          2 TATTOOS
+   SMT CODE:         TAT RF ARM
+   SMT TRANSLATION:  FOREARM, RIGHT
+   DESCRIPTION:       
+   COMMENT:          
+   SMT CODE:         TAT UL ARM
+   SMT TRANSLATION:  ARM, LEFT UPPER
+   DESCRIPTION:       
+   COMMENT:          3 TATTOOS
+------------------------------------------------------------------------------
+   PLACE OF BIRTH:   US
+   CITIZENSHIP:      UNITED STATES OF AMERICA (USA)
+   RESIDENCES:       514 COLORADO AVE
+                     HOPKINSVILLE, KY 40208 (01/14/2012)
+                     ----
+                     4146 W KENTUCKY
+                     UNKNOWN, KY US (11/01/1993)
+                     ----
+                     514 COLORADO
+                     UNKNOWN, KY US (11/01/1993)
+                     ----
+------------------------------------------------------------------------------
+   ON PROBATION:    COMMENT:          FELONY: YES                        
+------------------------------------------------------------------------------
+   FINGERPRINTS AVAILABLE: YES        PHOTO AVAILABLE: YES          
+   PALM PRINTS AVAILABLE: NO          DNA COLLECTED: NO             
+==============================================================================
+                               CRIMINAL HISTORY
+
+   *ARREST *16
+
+   ARREST DATE:        01/01/2016
+   ARREST ORI/NAME:    KY0568000
+                       LOUISVILLE METRO POLICE DEPARTMENT
+   FINGERPRINTING ORI: KY056023C
+   ARREST NAME:        BURNETT, DAVID
+
+   CHARGE:             1
+   OFFENSE:            00798 / ASSAULT, 4TH DEGREE (DOMESTIC VIOLENCE) MINOR 
+                       INJURY
+   OFFENSE DATE:       01/01/2016
+   SEVERITY:           MISDEMEANOR
+   COUNTS:             1
+   KRS:                508.030             
+   ASCF:               NONE
+   CITATION NUMBER:    6BT464942
+   POLICE CASE:        8016000870
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   11/30/2017
+   COURT LOCATION:     JEFFERSON
+   COURT NAME:         DISTRICT COURT
+   COURT CASE NUMBER:  16-M-000023
+
+   CHARGE:             1
+   DISPOSITION:        DISMISSED
+   FINAL OFFENSE:      00798 / ASSAULT, 4TH DEGREE (DOMESTIC VIOLENCE) MINOR 
+                       INJURY
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    6BT464942
+------------------------------------------------------------------------------
+   *ARREST *15
+
+   ARREST DATE:        12/27/2015
+   ARREST ORI/NAME:    KYKSP0000
+                       KSP HDQ FRANKFORT
+   FINGERPRINTING ORI: KY056023C
+   ARREST NAME:        BURNETT, DAVID
+
+   CHARGE:             1
+   OFFENSE:            00113 / DISREGARDING TRAFFIC CONT DEV-TRAFFIC LIGHT 
+   OFFENSE DATE:       12/27/2015
+   SEVERITY:           VIOLATION
+   COUNTS:             1
+   KRS:                189.231(2)
+   ASCF:               NONE
+   CITATION NUMBER:    5CC045962
+   POLICE CASE:        
+
+   CHARGE:             2
+   OFFENSE:            00136 / CARELESS DRIVING 
+   SEVERITY:           VIOLATION
+   COUNTS:             1
+   KRS:                189.290
+   ASCF:               NONE
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             3
+   OFFENSE:            00240 / NO BRAKE LIGHTS (PASSENGER VEHICLES) 
+   SEVERITY:           VIOLATION
+   COUNTS:             1
+   KRS:                189.055
+   ASCF:               NONE
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             4
+   OFFENSE:            02111 / OPER MTR VEH U/INFLU ALC/DRUGS/ETC. .08 (AGG 
+                       CIRCUM), 2ND (O
+   SEVERITY:           MISDEMEANOR
+   COUNTS:             1
+   KRS:                189A.010(5B)
+   ASCF:               NONE
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             5
+   OFFENSE:            00470 / POSS OF OPEN ALC BEVERAGE CONT IN MOTOR VEH 
+                       PROHIBITED
+   SEVERITY:           VIOLATION
+   COUNTS:             1
+   KRS:                189.530(2)
+   ASCF:               NONE
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             6
+   OFFENSE:            00480 / FAILURE OF OWNER TO MAINTAIN REQUIRED INS/SEC, 
+                       1ST OFF
+   SEVERITY:           MISDEMEANOR
+   COUNTS:             1
+   KRS:                304.39-080
+   ASCF:               NONE
+   CITATION NUMBER:    5CC045962
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   10/23/2017
+   COURT LOCATION:     JEFFERSON
+   COURT NAME:         DISTRICT COURT
+   COURT CASE NUMBER:  15-T-061394
+
+   CHARGE:             1
+   DISPOSITION:        DISMISSED
+   FINAL OFFENSE:      00113 / DISREGARDING TRAFFIC CONT DEV-TRAFFIC LIGHT 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           VIOLATION
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             2
+   DISPOSITION:        DISMISSED
+   FINAL OFFENSE:      00136 / CARELESS DRIVING 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           VIOLATION
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             3
+   DISPOSITION:        DISMISSED
+   FINAL OFFENSE:      00240 / NO BRAKE LIGHTS (PASSENGER VEHICLES) 
+   COUNTS:             1
+   SEVERITY:           VIOLATION
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             4
+   DISPOSITION:        AMENDED DOWN
+   FINAL OFFENSE:      02111 / OPER MTR VEH U/INFLU ALC/DRUGS/ETC. .08 (AGG 
+                       CIRCUM), 2ND (O
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             4
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      02108 / OPER MTR VEHICLE U/INFLUENCE ALC/DRUGS/ETC. .08 -
+                        1ST OFF
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    5CC045962
+   FINE:               200.00
+
+   CHARGE:             5
+   DISPOSITION:        DISMISSED
+   FINAL OFFENSE:      00470 / POSS OF OPEN ALC BEVERAGE CONT IN MOTOR VEH 
+                       PROHIBITED
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           VIOLATION
+   CITATION NUMBER:    5CC045962
+
+   CHARGE:             6
+   DISPOSITION:        DISMISSED
+   FINAL OFFENSE:      00480 / FAILURE OF OWNER TO MAINTAIN REQUIRED INS/SEC, 
+                       1ST OFF
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    5CC045962
+------------------------------------------------------------------------------
+   *ARREST *14
+
+   ARREST DATE:        05/29/2014
+   ARREST ORI/NAME:    KY056023C
+                       METRO CORRECTIONAL SERVICES DEPT LOUISVILLE
+   FINGERPRINTING ORI: KY056023C
+   ARREST NAME:        BURNETT, DAVID
+
+   CHARGE:             1
+   OFFENSE:            02109 / OPER MTR VEHICLE U/INFLU ALC/DRUGS/ETC. .08 (AGG 
+                       CIRCUM) 1ST
+   OFFENSE DATE:       05/29/2014
+   SEVERITY:           MISDEMEANOR
+   COUNTS:             1
+   KRS:                189A.010(5A)
+   ASCF:               NONE
+   CITATION NUMBER:    4M8534022
+   POLICE CASE:        
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   05/29/2014
+   COURT LOCATION:     UNKNOWN
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      02109 / OPER MTR VEHICLE U/INFLU ALC/DRUGS/ETC. .08 (AGG 
+                       CIRCUM) 1ST
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    4M8534022
+   COMMENTS:           CASE NOT FOUND  02/22/18
+------------------------------------------------------------------------------
+   *ARREST *13
+
+   ARREST DATE:        01/14/2012
+   ARREST ORI/NAME:    KY0568000
+                       LOUISVILLE METRO POLICE DEPARTMENT
+   FINGERPRINTING ORI: KY056023C
+   ARREST NAME:        BURNETT, DAVID DARNELL
+
+   CHARGE:             1
+   OFFENSE:            02109 / OPER MTR VEHICLE U/INFLU ALC/DRUGS/ETC. .08 (AGG 
+                       CIRCUM) 1ST
+   OFFENSE DATE:       01/14/2012
+   SEVERITY:           MISDEMEANOR
+   COUNTS:             1
+   KRS:                189A.010(5A)
+   ASCF:               NONE
+   CITATION NUMBER:    2M2075382
+   POLICE CASE:        
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   05/29/2014
+   COURT LOCATION:     JEFFERSON
+   COURT NAME:         DISTRICT COURT
+   COURT CASE NUMBER:  12-T-003615
+
+   CHARGE:             1
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      02109 / OPER MTR VEHICLE U/INFLU ALC/DRUGS/ETC. .08 (AGG 
+                       CIRCUM) 1ST
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    2M2075382
+   SENTENCE:           21 DAYS JAIL
+   FINE:               500.00
+------------------------------------------------------------------------------
+   *ARREST *12
+
+   ARREST DATE:        07/18/2003
+   ARREST ORI/NAME:    KY0240100
+                       HOPKINSVILLE PD
+   FINGERPRINTING ORI: KY0240100
+   ARREST NAME:        BURNETT,DAVID DARRELL
+
+   CHARGE:             1
+   OFFENSE:            42321 / TRAF IN MARIJUANA ( &amp;gt; 5 LBS.) 1ST OFF 
+   OFFENSE DATE:       07/18/2003
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                218A.1421(4)
+   ASCF:               NONE
+   CITATION NUMBER:    3C4530522
+   POLICE CASE:        0307463
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   06/03/2005
+   COURT LOCATION:     CHRISTIAN
+   COURT NAME:         CIRCUIT COURT
+   COURT CASE NUMBER:  03-CR-00470
+
+   CHARGE:             1
+   DISPOSITION:        AMENDED DOWN BY CIRCUIT COURT
+   FINAL OFFENSE:      42321 / TRAF IN MARIJUANA ( &amp;gt; 5 LBS.) 1ST OFF 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    3C4530522
+
+   CHARGE:             1
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      42311 / TRAF IN MARIJUANA ( 8 OZ TO &amp;lt; 5 LBS.) 1ST OFF 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    3C4530522
+   SENTENCE:           5 YEARS PRISON
+
+   CHARGE:             2
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      25212 / FORGERY 2ND DEGREE-OTHER (OBS) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    3C4530522
+   SENTENCE:           5 YEARS PRISON   CONCURRENT
+
+   CHARGE:             3
+   DISPOSITION:        DENIED
+   FINAL OFFENSE:      02609 / SHOCK PROBATION IN FELONY CONVICTIONS 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   CITATION NUMBER:    3C4530522
+------------------------------------------------------------------------------
+   *ARREST *11
+
+   ARREST DATE:        05/29/2002
+   ARREST ORI/NAME:    KY0560000
+                       JEFFERSON CO SO LOUISVILLE
+   ARREST NAME:        BURNETT,DAVID DARNELL
+
+   CHARGE:             1
+   OFFENSE:            42015 / TRAF IN CONT SUB 1ST OFFENSE 
+   OFFENSE DATE:       05/29/2002
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                218A.1404(1)
+   ASCF:               NONE
+   CITATION NUMBER:    2D2343072
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   05/29/2002
+   COURT LOCATION:     UNKNOWN
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      42015 / TRAF IN CONT SUB 1ST OFFENSE 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    2D2343072
+   COMMENTS:           CASE NOT FOUND  02/22/18
+------------------------------------------------------------------------------
+   *ARREST *10
+
+   ARREST DATE:        02/19/2002
+   ARREST ORI/NAME:    KY0560200
+                       LOUISVILLE PD
+   ARREST NAME:        BURNETT,DAVID DARNELL
+
+   CHARGE:             1
+   OFFENSE:            02108 / OPER MTR VEHICLE U/INFLUENCE ALC/DRUGS/ETC. .08 -
+                        1ST OFF
+   OFFENSE DATE:       02/19/2002
+   SEVERITY:           MISDEMEANOR
+   COUNTS:             1
+   KRS:                189A.010(5A)
+   ASCF:               NONE
+   CITATION NUMBER:    2D7024961
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   07/21/2004
+   COURT LOCATION:     JEFFERSON
+   COURT NAME:         DISTRICT COURT
+   COURT CASE NUMBER:  02-T-011398
+
+   CHARGE:             1
+   DISPOSITION:        AMEND
+   FINAL OFFENSE:      02108 / OPER MTR VEHICLE U/INFLUENCE ALC/DRUGS/ETC. .08 -
+                        1ST OFF
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    2D7024961
+
+   CHARGE:             1
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      02110 / OPER MTR VEHICLE U/INFLUENCE ALC/DRUGS/ETC. .08 -
+                        2ND OFF (O
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    2D7024961
+
+   CHARGE:             2
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      02680 / PROBATION VIOLATION (FOR MISDEMEANOR OFFENSE) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   CITATION NUMBER:    2D7024961
+   COMMENTS:           WITHDRAWN
+------------------------------------------------------------------------------
+   *ARREST *9
+
+   ARREST DATE:        07/19/2001
+   ARREST ORI/NAME:    KY0560200
+                       LOUISVILLE PD
+   ARREST NAME:        BURNETT,DAVID D
+
+   CHARGE:             1
+   OFFENSE:            42103 / TRAF CONT SUB 1ST DEG 1ST OFF (COCAINE) (OBS) 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                218A.1412
+   ASCF:               NONE
+   CITATION NUMBER:    1C4830772
+
+   CHARGE:             2
+   OFFENSE:            13221 / WANTON ENDANGERMENT-1ST DEGREE-POLICE OFFICER 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                508.060             
+   ASCF:               NONE
+   CITATION NUMBER:    1C4830772
+
+   CHARGE:             3
+   OFFENSE:            02702 / LOITER FOR PURPOSE OF UNLAWFUL CONTROLLED 
+                       SUBSTANC (OBS)
+   SEVERITY:           VIOLATION
+   COUNTS:             1
+   KRS:                525.090(1B)
+   ASCF:               NONE
+   CITATION NUMBER:    1C4830772
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   11/05/2001
+   COURT LOCATION:     JEFFERSON
+   COURT NAME:         DISTRICT COURT
+   COURT CASE NUMBER:  01-F-232177
+
+   CHARGE:             1
+   DISPOSITION:        DISMISSED
+   FINAL OFFENSE:      42103 / TRAF CONT SUB 1ST DEG 1ST OFF (COCAINE) (OBS) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    1C4830772
+
+   CHARGE:             2
+   DISPOSITION:        AMEND
+   FINAL OFFENSE:      13221 / WANTON ENDANGERMENT-1ST DEGREE-POLICE OFFICER 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    1C4830772
+
+   CHARGE:             2
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      00115 / RECKLESS DRIVING 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           VIOLATION
+   CITATION NUMBER:    1C4830772
+   FINE:               100.00
+
+   CHARGE:             3
+   DISPOSITION:        DISMISSED
+   FINAL OFFENSE:      02702 / LOITER FOR PURPOSE OF UNLAWFUL CONTROLLED 
+                       SUBSTANC (OBS)
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           VIOLATION
+   CITATION NUMBER:    1C4830772
+------------------------------------------------------------------------------
+   *ARREST *8
+
+   ARREST DATE:        04/04/2000
+   ARREST ORI/NAME:    KY0560000
+                       JEFFERSON CO SO LOUISVILLE
+   ARREST NAME:        BURNETT,DAVID D
+
+   CHARGE:             1
+   OFFENSE:            42015 / TRAF IN CONT SUB 1ST OFFENSE 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                218A.1404(1)
+   ASCF:               NONE
+   CITATION NUMBER:    0A9721722
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   04/04/2000
+   COURT LOCATION:     JEFFERSON
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      42015 / TRAF IN CONT SUB 1ST OFFENSE 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    0A9721722
+   COMMENTS:           WARRANT SERVED FOR   JEFFERSON CIRCUIT COURT / CASE 
+                       NUMBER: 99-CR-002811
+------------------------------------------------------------------------------
+   *ARREST *7
+
+   ARREST DATE:        08/19/1999
+   ARREST ORI/NAME:    KY056023C
+                       METRO CORRECTIONAL SERVICES DEPT LOUISVILLE
+   ARREST NAME:        BURNETT,DAVID DARRELL
+
+   CHARGE:             1
+   OFFENSE:            42103 / TRAF CONT SUB 1ST DEG 1ST OFF (COCAINE) (OBS) 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                218A.1412
+   ASCF:               NONE
+   CITATION NUMBER:    965067852
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   04/27/2005
+   COURT LOCATION:     JEFFERSON
+   COURT NAME:         CIRCUIT COURT
+   COURT CASE NUMBER:  99-CR-002811
+
+   CHARGE:             1
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      42103 / TRAF CONT SUB 1ST DEG 1ST OFF (COCAINE) (OBS) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    965067852
+   SENTENCE:           5 YEARS PRISON   5 YEARS SUSPENSION
+   PROBATION:          5 YEARS SUPERVISED STATE
+
+   CHARGE:             2
+   DISPOSITION:        DENIED
+   FINAL OFFENSE:      02668 / PROBATION VIOLATION (FOR FELONY OFFENSE) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   CITATION NUMBER:    965067852
+
+   CHARGE:             3
+   DISPOSITION:        GRANTED
+   FINAL OFFENSE:      02668 / PROBATION VIOLATION (FOR FELONY OFFENSE) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   CITATION NUMBER:    965067852
+   SENTENCE:           5 YEARS PRISON
+
+   CHARGE:             4
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      02609 / SHOCK PROBATION IN FELONY CONVICTIONS 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   CITATION NUMBER:    965067852
+
+   CHARGE:             5
+   DISPOSITION:        GRANTED
+   FINAL OFFENSE:      02668 / PROBATION VIOLATION (FOR FELONY OFFENSE) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   CITATION NUMBER:    965067852
+   SENTENCE:           5 YEARS PRISON
+------------------------------------------------------------------------------
+   *ARREST *6
+
+   ARREST DATE:        04/07/1999
+   ARREST ORI/NAME:    KY056023C
+                       METRO CORRECTIONAL SERVICES DEPT LOUISVILLE
+   ARREST NAME:        BURNETT,DAVID D
+
+   CHARGE:             1
+   OFFENSE:            01502 / DEFACING A FIREARM 
+   SEVERITY:           MISDEMEANOR
+   COUNTS:             1
+   KRS:                527.030             
+   ASCF:               NONE
+   CITATION NUMBER:    965491422
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   04/07/1999
+   COURT LOCATION:     UNKNOWN
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      01502 / DEFACING A FIREARM 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           MISDEMEANOR
+   CITATION NUMBER:    965491422
+   COMMENTS:           CASE NOT FOUND  02/22/18
+------------------------------------------------------------------------------
+   *ARREST *5
+
+   ARREST DATE:        12/08/1997
+   ARREST ORI/NAME:    KY0560200
+                       LOUISVILLE PD
+   ARREST NAME:        BURNETT,DAVID DARNELL
+
+   CHARGE:             1
+   OFFENSE:            13201 / WANTON ENDANGERMENT-1ST DEGREE 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                508.060             
+   ASCF:               NONE
+   CITATION NUMBER:    775824312
+
+   CHARGE:             2
+   OFFENSE:            13201 / WANTON ENDANGERMENT-1ST DEGREE 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                508.060             
+   ASCF:               NONE
+   CITATION NUMBER:    775824312
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   12/08/1997
+   COURT LOCATION:     UNKNOWN
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      13201 / WANTON ENDANGERMENT-1ST DEGREE 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    775824312
+   COMMENTS:           NO DISPOSITION FOUND 02/26/2018
+
+   CHARGE:             2
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      13201 / WANTON ENDANGERMENT-1ST DEGREE 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    775824312
+   COMMENTS:           NO DISPOSITION FOUND 02/26/2018
+------------------------------------------------------------------------------
+   *ARREST *4
+
+   ARREST DATE:        02/24/1994
+   ARREST ORI/NAME:    KY0560200
+                       LOUISVILLE PD
+   ARREST NAME:        BURNETT,DAVID DARNELL
+
+   CHARGE:             1
+   OFFENSE:            29201 / CRIMINAL MISCHIEF 1ST DEGREE-OTHER (OBS) 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                512.020             
+   ASCF:               NONE
+   CITATION NUMBER:    439959732
+
+   CHARGE:             2
+   OFFENSE:            29201 / CRIMINAL MISCHIEF 1ST DEGREE-OTHER (OBS) 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                512.020             
+   ASCF:               NONE
+   CITATION NUMBER:    439959732
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   02/24/1994
+   COURT LOCATION:     UNKNOWN
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      29201 / CRIMINAL MISCHIEF 1ST DEGREE-OTHER (OBS) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    439959732
+   COMMENTS:           CASE NOT FOUND  02/22/18
+
+   CHARGE:             2
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      29201 / CRIMINAL MISCHIEF 1ST DEGREE-OTHER (OBS) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    439959732
+   COMMENTS:           CASE NOT FOUND  02/22/18
+------------------------------------------------------------------------------
+   *ARREST *3
+
+   ARREST DATE:        02/12/1994
+   ARREST ORI/NAME:    KY0560200
+                       LOUISVILLE PD
+   ARREST NAME:        BURNETT,DAVID DARNELL
+
+   CHARGE:             1
+   OFFENSE:            42103 / TRAF CONT SUB 1ST DEG 1ST OFF (COCAINE) (OBS) 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                218A.1412
+   ASCF:               NONE
+   CITATION NUMBER:    444695232
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   02/12/1994
+   COURT LOCATION:     UNKNOWN
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      42103 / TRAF CONT SUB 1ST DEG 1ST OFF (COCAINE) (OBS) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    444695232
+   COMMENTS:           NO DISPOSITION FOUND 02/26/2018
+------------------------------------------------------------------------------
+   *ARREST *2
+
+   ARREST DATE:        11/01/1993
+   ARREST ORI/NAME:    KY0560200
+                       LOUISVILLE PD
+   ARREST NAME:        BURNETT,DAVID DARNELL
+
+   CHARGE:             1
+   OFFENSE:            23290 / TBUT OR DISP - ALL OTHERS (OBS) 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                514.030             
+   ASCF:               NONE
+   CITATION NUMBER:    344696272
+
+   CHARGE:             2
+   OFFENSE:            23290 / TBUT OR DISP - ALL OTHERS (OBS) 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                514.030             
+   ASCF:               NONE
+   CITATION NUMBER:    344696272
+
+   CHARGE:             3
+   OFFENSE:            29021 / CRIMINAL MISCHIEF 1ST DEGREE-PRIVATE PROPERTY (
+                       OBS)
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                512.020             
+   ASCF:               NONE
+   CITATION NUMBER:    344696272
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   11/01/1993
+   COURT LOCATION:     UNKNOWN
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      23290 / TBUT OR DISP - ALL OTHERS (OBS) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    344696272
+   COMMENTS:           NO DISPOSITION FOUND 02/26/2018
+
+   CHARGE:             2
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      23290 / TBUT OR DISP - ALL OTHERS (OBS) 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    344696272
+   COMMENTS:           NO DISPOSITION FOUND 02/26/2018
+
+   CHARGE:             3
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      29021 / CRIMINAL MISCHIEF 1ST DEGREE-PRIVATE PROPERTY (
+                       OBS)
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    344696272
+   COMMENTS:           NO DISPOSITION FOUND 02/26/2018
+------------------------------------------------------------------------------
+   *ARREST *1
+
+   ARREST DATE:        11/01/1993
+   ARREST ORI/NAME:    KY0560200
+                       LOUISVILLE PD
+   ARREST NAME:        BURNETT,DAVID DARNELL
+
+   CHARGE:             1
+   OFFENSE:            28200 / THEFT OF MOTOR VEHICLE REGISTRATION PLATE 
+   SEVERITY:           FELONY
+   COUNTS:             1
+   KRS:                186.990(6)
+   ASCF:               NONE
+   CITATION NUMBER:    344696292
+
+   *DISPOSITION *
+
+   DISPOSITION DATE:   11/01/1991
+   COURT LOCATION:     UNKNOWN
+
+   CHARGE:             1
+   DISPOSITION:        OTHER
+   FINAL OFFENSE:      28200 / THEFT OF MOTOR VEHICLE REGISTRATION PLATE 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           FELONY
+   CITATION NUMBER:    344696292
+   COMMENTS:           NO DISPOSITION FOUND 02/26/2018
+------------------------------------------------------------------------------
+
+   *DISPOSITION*
+   *UNASSOCIATED*
+
+   *COMMITMENT/SENTENCING INFORMATION*
+
+   COMMITMENT ORI/NAME:KY093035C ROEDERER FARM CENTER LA GRANGE
+   INMATE NUMBER       0004324
+   DATE RECEIVED:      06/04/2002
+   CONFINEMENT TYPE:   PRISON/JAIL
+   CONFINEMENT TERM:   C1 PRI/JAIL 060
+
+   CHARGE:             1
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      00000 / SEE COMMENT FIELD 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   CITATION NUMBER:    A53777201
+   COMMENTS:           Orig Viol Code: AAAAA Orig Offense Description: 
+                       TRAFFICKING IN CONTROLLED SUBSTANCE 1
+------------------------------------------------------------------------------
+
+   *DISPOSITION*
+   *UNASSOCIATED*
+
+   *COMMITMENT/SENTENCING INFORMATION*
+
+   COMMITMENT ORI/NAME:KY093035C ROEDERER FARM CENTER LA GRANGE
+   INMATE NUMBER       0004324
+   DATE RECEIVED:      05/19/2005
+   CONFINEMENT TYPE:   PRISON/JAIL
+   CONFINEMENT TERM:   5 YEARS
+
+   CHARGE:             1
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      00000 / SEE COMMENT FIELD 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   COMMENTS:           TRAFFICKING IN MARIJUANA &amp;gt; 8OZ AND &amp;lt; 5LBS
+
+   CHARGE:             2
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      00000 / SEE COMMENT FIELD 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   COMMENTS:           FORGERY 2ND DEGREE
+
+   CHARGE:             3
+   DISPOSITION:        GUILTY
+   FINAL OFFENSE:      00000 / SEE COMMENT FIELD 
+   COUNTS:             1
+   ASCF:               NONE
+   SEVERITY:           OTHER
+   COMMENTS:           PERSISTANT FELONY OFFENDER 2ND DEGREE
+------------------------------------------------------------------------------
+
+==============================================================================
+                     INDEX OF AGENCIES
+
+   AGENCY ORI/NAME:    KY0240100
+                       HOPKINSVILLE PD
+   PHONE NUMBER:       270-890-1300
+   STREET ADDRESS:     112 WEST FIRST STREET
+   CITY, STATE, ZIP:   HOPKINSVILLE KY 42240
+   COUNTY:             CHRISTIAN
+   -----
+   AGENCY ORI/NAME:    KY0560000
+                       JEFFERSON CO SO LOUISVILLE
+   PHONE NUMBER:       502-574-5400
+   STREET ADDRESS:     531 COURT PLACE SUITE 604
+   CITY, STATE, ZIP:   LOUISVILLE KY 40202
+   COUNTY:             JEFFERSON
+   -----
+   AGENCY ORI/NAME:    KY0560200
+                       LOUISVILLE PD
+   PHONE NUMBER:       502-574-2436
+   STREET ADDRESS:     633 WEST JEFFERSON STREET
+   CITY, STATE, ZIP:   LOUISVILLE KY 40202
+   COUNTY:             JEFFERSON
+   -----
+   AGENCY ORI/NAME:    KY056023C
+                       METRO CORRECTIONAL SERVICES DEPT LOUISVILLE
+   PHONE NUMBER:       502-574-2095
+   STREET ADDRESS:     400 SOUTH 6TH STREET
+   CITY, STATE, ZIP:   LOUISVILLE KY 40202
+   COUNTY:             JEFFERSON
+   -----
+   AGENCY ORI/NAME:    KY0568000
+                       LOUISVILLE METRO POLICE DEPARTMENT
+   PHONE NUMBER:       502-574-7660
+   STREET ADDRESS:     633 WEST JEFFERSON STREET
+   CITY, STATE, ZIP:   LOUISVILLE KY 40202
+   COUNTY:             JEFFERSON
+   -----
+   AGENCY ORI/NAME:    KY093035C
+                       ROEDERER FARM CENTER LA GRANGE
+   PHONE NUMBER:       502-222-0173
+   CITY, STATE, ZIP:   LA GRANGE KY 40031
+   COUNTY:             OLDHAM
+   -----
+   AGENCY ORI/NAME:    KYKSP0000
+                       KSP HDQ FRANKFORT
+   PHONE NUMBER:       502-695-6380
+   STREET ADDRESS:     919 VERSAILLES ROAD
+   CITY, STATE, ZIP:   FRANKFORT KY 40601
+   COUNTY:             FRANKLIN
+   -----
+
+END OF RECORD
+     </rapSheet>
+  </descriptor-data>
+</case-information>

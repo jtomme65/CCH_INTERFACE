@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<case-information>
+  <header>
+    <type-of-trans>ADDR</type-of-trans>
+    <date>20051118</date>
+    <dest-agency>CCHSYSTEM</dest-agency>
+    <orig-agency>OMNITRAK</orig-agency>
+    <tcn>2543-32532</tcn>
+  </header>
+  <descriptor-data>
+    <fbiNo>98765432A</fbiNo>
+    <sidNo>KY[SID]</sidNo>
+    <ssn>[SSN]</ssn>
+    <pob>DC</pob>
+    <dob>[DOB]</dob>
+    <sex>M</sex>
+    <race>W</race>
+    <height>506</height>
+    <weight>111</weight>
+    <eyeColor>BLU</eyeColor>
+    <hairColor>BLU</hairColor>
+    <palmPrintsAvailable>N</palmPrintsAvailable>
+    <photoAvailable>Y</photoAvailable>
+    <dateArrested>20050202</dateArrested>
+    <basisForCaution>EXCAPE RISK</basisForCaution>
+    <ori_fingerprinting_agency>KYAF00100</ori_fingerprinting_agency>
+    <ori>KYAF00100</ori>
+    <lastName>BADGUY</lastName>
+    <firstName>BUBBA</firstName>
+    <middleName>A</middleName>
+    <suffixName xml:space="preserve"> </suffixName>
+    <yourNo>8888</yourNo>
+    <skinTone>MED</skinTone>
+    <employer>WALMART</employer>
+    <poa>FRANKLIN</poa>
+    <license>R23456789</license>
+    <officer>TPR BROWN</officer>
+    <dnaAvailable>N</dnaAvailable>
+    <officer_badge>NONE</officer_badge>
+    <miscnoRecord>
+      <miscNoRec>
+        <mnu_Type>CG</mnu_Type>
+        <miscNo>F23455</miscNo>
+      </miscNoRec	>
+      <miscNoRec>
+        <mnu_Type>MC</mnu_Type>
+        <miscNo>F12344</miscNo>
+      </miscNoRec>
+    </miscnoRecord>
+    <addressRecord>
+      <address>
+        <resStreetnum>123</resStreetnum>
+        <resStreetname>MAIN</resStreetname>
+        <resAptNo>67</resAptNo>
+        <resPOBox>6789</resPOBox>
+        <resCity>FRANKFORT</resCity>
+        <resState>KY</resState>
+        <resZip>40601</resZip>
+      </address>
+    </addressRecord>
+    <aliasRecord>
+      <alias>
+        <aliasLast>MAIDENL</aliasLast>
+        <aliasFirst>MAIDENF</aliasFirst>
+        <aliasMiddle>MDNM</aliasMiddle>
+        <aliasSuffix>III</aliasSuffix>
+        <aliasSSN>555555555</aliasSSN>
+        <aliasdob>19220202</aliasdob>
+      </alias>
+      <alias>
+        <aliasLast>ALIASL</aliasLast>
+        <aliasFirst>ALIASF</aliasFirst>
+        <aliasMiddle>ALSM</aliasMiddle>
+        <aliasSuffix>SR</aliasSuffix>
+        <aliasSSN>222222222</aliasSSN>
+        <aliasdob>19550202</aliasdob>
+      </alias>
+    </aliasRecord>
+    <smtRecord>
+      <smt>
+        <smtCode>SC ABDOM</smtCode>
+        <smtType />
+        <smtDescription>2" HORIZ SCAR BELOW LF NIPPLE</smtDescription>
+        <smtPhoto>N</smtPhoto>
+      </smt>
+      <smt>
+        <smtCode>DISC FHD</smtCode>
+        <smtType />
+        <smtDescription>GORBACHOV PORT-WINE BIRTHMARK</smtDescription>
+        <smtPhoto>N</smtPhoto>
+      </smt>
+      <smt>
+        <smtCode>TAT L ARM</smtCode>
+        <smtType>DEVIL DEMON VAMPIRE</smtType>
+        <smtDescription>TAZMANIAN DEVIL</smtDescription>
+        <smtPhoto>N</smtPhoto>
+      </smt>
+      <smt>
+        <smtCode>PRCD ULIP</smtCode>
+        <smtType />
+        <smtDescription>PIERCED LEFT SIDE</smtDescription>
+        <smtPhoto>N</smtPhoto>
+      </smt>
+    </smtRecord>
+    <chargeRecord>
+      <charge>
+        <violationNo>00002</violationNo>
+        <statuteNo>SPEEDING 2 MPH OVER LIMIT</statuteNo>
+        <arrestOLiteral>189.390</arrestOLiteral>
+        <num_counts>1</num_counts>
+        <citationNo>A000000</citationNo>
+        <doo>20050202</doo>
+        <codeASCF>00</codeASCF>
+        <caseNo>12345</caseNo>
+        <disposition>PENDING</disposition>
+      </charge>
+      <charge>
+        <violationNo>00101</violationNo>
+        <statuteNo>DEFECTIVE BRAKES</statuteNo>
+        <arrestOLiteral>189.090</arrestOLiteral>
+        <num_counts>1</num_counts>
+        <citationNo>A000000</citationNo>
+        <doo>20050202</doo>
+        <codeASCF>00</codeASCF>
+        <caseNo>54321</caseNo>
+        <disposition>PENDING</disposition>
+      </charge>
+      <charge>
+        <violationNo>00001</violationNo>
+        <statuteNo>SPEEDING 1 MPH OVER LIMIT</statuteNo>
+        <arrestOLiteral>189.390</arrestOLiteral>
+        <num_counts>1</num_counts>
+        <citationNo>A000000</citationNo>
+        <doo>20050202</doo>
+        <codeASCF>03</codeASCF>
+        <caseNo>0987</caseNo>
+        <disposition>PENDING</disposition>
+      </charge>
+      <charge>
+        <violationNo>00108</violationNo>
+        <statuteNo>FAILURE TO OR IMPROPER SIGNAL</statuteNo>
+        <arrestOLiteral>189.380</arrestOLiteral>
+        <num_counts>1</num_counts>
+        <citationNo>A000000</citationNo>
+        <doo>20050202</doo>
+        <codeASCF>06</codeASCF>
+        <caseNo>8888</caseNo>
+        <disposition>AB123</disposition>
+      </charge>
+      <charge>
+        <violationNo>00107</violationNo>
+        <statuteNo>IMPROPER PASSING</statuteNo>
+        <arrestOLiteral>189.340</arrestOLiteral>
+        <num_counts>1</num_counts>
+        <citationNo>A000000</citationNo>
+        <doo>20050202</doo>
+        <codeASCF>00</codeASCF>
+        <caseNo>4444</caseNo>
+        <disposition>UNKNOWN</disposition>
+      </charge>
+    </chargeRecord>
+  </descriptor-data>
+</case-information>

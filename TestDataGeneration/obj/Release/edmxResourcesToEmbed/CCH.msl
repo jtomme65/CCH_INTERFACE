@@ -1,0 +1,715 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="CCH_SWITCHModelStoreContainer" CdmEntityContainer="CCH_SWITCHEntities">
+    <EntitySetMapping Name="AFIS_TRANSACTIONS">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.AFIS_TRANSACTIONS">
+        <MappingFragment StoreEntitySet="AFIS_TRANSACTIONS">
+          <ScalarProperty Name="TRANS_ID" ColumnName="TRANS_ID" />
+          <ScalarProperty Name="TRANS_DATE" ColumnName="TRANS_DATE" />
+          <ScalarProperty Name="TRANS_TYPE" ColumnName="TRANS_TYPE" />
+          <ScalarProperty Name="TRANS_SOURCE" ColumnName="TRANS_SOURCE" />
+          <ScalarProperty Name="TRANS_TEXT" ColumnName="TRANS_TEXT" />
+          <ScalarProperty Name="TRANS_COMPLETE" ColumnName="TRANS_COMPLETE" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Agencies">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.Agency">
+        <MappingFragment StoreEntitySet="Agency">
+          <ScalarProperty Name="ORI" ColumnName="ORI" />
+          <ScalarProperty Name="MNE" ColumnName="MNE" />
+          <ScalarProperty Name="AGYL" ColumnName="AGYL" />
+          <ScalarProperty Name="AGYS" ColumnName="AGYS" />
+          <ScalarProperty Name="SNU" ColumnName="SNU" />
+          <ScalarProperty Name="SNA" ColumnName="SNA" />
+          <ScalarProperty Name="PO" ColumnName="PO" />
+          <ScalarProperty Name="CITY" ColumnName="CITY" />
+          <ScalarProperty Name="CTY" ColumnName="CTY" />
+          <ScalarProperty Name="STA" ColumnName="STA" />
+          <ScalarProperty Name="ZIP" ColumnName="ZIP" />
+          <ScalarProperty Name="TNO" ColumnName="TNO" />
+          <ScalarProperty Name="HitConfTNO" ColumnName="HitConfTNO" />
+          <ScalarProperty Name="FAX" ColumnName="FAX" />
+          <ScalarProperty Name="TAC" ColumnName="TAC" />
+          <ScalarProperty Name="AdminNAM" ColumnName="AdminNAM" />
+          <ScalarProperty Name="SecurityPOC" ColumnName="SecurityPOC" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="EnterDateTime" ColumnName="EnterDateTime" />
+          <ScalarProperty Name="EnterTerminalMNE" ColumnName="EnterTerminalMNE" />
+          <ScalarProperty Name="UpdateDateTime" ColumnName="UpdateDateTime" />
+          <ScalarProperty Name="UpdateTerminalMNE" ColumnName="UpdateTerminalMNE" />
+          <ScalarProperty Name="RETFLAG" ColumnName="RETFLAG" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="AOC_TRIGGERS">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.AOC_TRIGGERS">
+        <MappingFragment StoreEntitySet="AOC_TRIGGERS">
+          <ScalarProperty Name="CourtTriggerAssigmentID" ColumnName="CourtTriggerAssigmentID" />
+          <ScalarProperty Name="SID" ColumnName="SID" />
+          <ScalarProperty Name="CitationNumber" ColumnName="CitationNumber" />
+          <ScalarProperty Name="FullName" ColumnName="FullName" />
+          <ScalarProperty Name="DOB" ColumnName="DOB" />
+          <ScalarProperty Name="ORI" ColumnName="ORI" />
+          <ScalarProperty Name="ArrestDate" ColumnName="ArrestDate" />
+          <ScalarProperty Name="ArrestData" ColumnName="ArrestData" />
+          <ScalarProperty Name="ForceTrap" ColumnName="ForceTrap" />
+          <ScalarProperty Name="DateTriggerSent" ColumnName="DateTriggerSent" />
+          <ScalarProperty Name="TriggerSent" ColumnName="TriggerSent" />
+          <ScalarProperty Name="CaseKey" ColumnName="CaseKey" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CTASCFs">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.CTASCF">
+        <MappingFragment StoreEntitySet="CTASCF">
+          <ScalarProperty Name="ASCF" ColumnName="ASCF" />
+          <ScalarProperty Name="Literal" ColumnName="Literal" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CTClassifyORIs">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.CTClassifyORI">
+        <MappingFragment StoreEntitySet="CTClassifyORI">
+          <ScalarProperty Name="GroupCode" ColumnName="GroupCode" />
+          <ScalarProperty Name="Value" ColumnName="Value" />
+          <ScalarProperty Name="Description" ColumnName="Description" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CTClassifyTerminalMNEs">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.CTClassifyTerminalMNE">
+        <MappingFragment StoreEntitySet="CTClassifyTerminalMNE">
+          <ScalarProperty Name="GroupCode" ColumnName="GroupCode" />
+          <ScalarProperty Name="Value" ColumnName="Value" />
+          <ScalarProperty Name="Description" ColumnName="Description" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CTConfinementTypes">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.CTConfinementType">
+        <MappingFragment StoreEntitySet="CTConfinementType">
+          <ScalarProperty Name="ConfinementType" ColumnName="ConfinementType" />
+          <ScalarProperty Name="Literal" ColumnName="Literal" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CTCountries">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.CTCountry">
+        <MappingFragment StoreEntitySet="CTCountry">
+          <ScalarProperty Name="CountryCode" ColumnName="CountryCode" />
+          <ScalarProperty Name="Description" ColumnName="Description" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CTCounties">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.CTCounty">
+        <MappingFragment StoreEntitySet="CTCounty">
+          <ScalarProperty Name="CTYCode" ColumnName="CTYCode" />
+          <ScalarProperty Name="CTYName" ColumnName="CTYName" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CTCourtDispositions">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.CTCourtDisposition">
+        <MappingFragment StoreEntitySet="CTCourtDisposition">
+          <ScalarProperty Name="CourtDisposition" ColumnName="CourtDisposition" />
+          <ScalarProperty Name="CourtDispoShort" ColumnName="CourtDispoShort" />
+          <ScalarProperty Name="ConvictionFlag" ColumnName="ConvictionFlag" />
+          <ScalarProperty Name="Literal" ColumnName="Literal" />
+          <ScalarProperty Name="FinalDispo" ColumnName="FinalDispo" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CTCrimeLevels">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.CTCrimeLevel">
+        <MappingFragment StoreEntitySet="CTCrimeLevel">
+          <ScalarProperty Name="CrimeLevel" ColumnName="CrimeLevel" />
+          <ScalarProperty Name="Literal" ColumnName="Literal" />
+          <ScalarProperty Name="XML_RAP_LITERAL" ColumnName="XML_RAP_LITERAL" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CTEyeColors">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.CTEyeColor">
+        <MappingFragment StoreEntitySet="CTEyeColor">
+          <ScalarProperty Name="EYE" ColumnName="EYE" />
+          <ScalarProperty Name="Literal" ColumnName="Literal" />
+          <ScalarProperty Name="XML_RAP_LITERAL" ColumnName="XML_RAP_LITERAL" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CTHairColors">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.CTHairColor">
+        <MappingFragment StoreEntitySet="CTHairColor">
+          <ScalarProperty Name="HAI" ColumnName="HAI" />
+          <ScalarProperty Name="Literal" ColumnName="Literal" />
+          <ScalarProperty Name="XML_RAP_LITERAL" ColumnName="XML_RAP_LITERAL" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CTMNUTypes">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.CTMNUType">
+        <MappingFragment StoreEntitySet="CTMNUType">
+          <ScalarProperty Name="MNUType" ColumnName="MNUType" />
+          <ScalarProperty Name="Literal" ColumnName="Literal" />
+          <ScalarProperty Name="XML_RAP_LITERAL" ColumnName="XML_RAP_LITERAL" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CTPurposeCodes">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.CTPurposeCode">
+        <MappingFragment StoreEntitySet="CTPurposeCode">
+          <ScalarProperty Name="PUR" ColumnName="PUR" />
+          <ScalarProperty Name="QueryDissemCode" ColumnName="QueryDissemCode" />
+          <ScalarProperty Name="ORIGroup" ColumnName="ORIGroup" />
+          <ScalarProperty Name="Literal" ColumnName="Literal" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CTQueryDissemTypes">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.CTQueryDissemType">
+        <MappingFragment StoreEntitySet="CTQueryDissemType">
+          <ScalarProperty Name="QueryDissemCode" ColumnName="QueryDissemCode" />
+          <ScalarProperty Name="QueryDissemType" ColumnName="QueryDissemType" />
+          <ScalarProperty Name="QueryDissemTypeLiteral" ColumnName="QueryDissemTypeLiteral" />
+          <ScalarProperty Name="ElectronicResponseFlag" ColumnName="ElectronicResponseFlag" />
+          <ScalarProperty Name="BackgroundCheckFlag" ColumnName="BackgroundCheckFlag" />
+          <ScalarProperty Name="ManualFlag" ColumnName="ManualFlag" />
+          <ScalarProperty Name="RapsheetDissemNumber" ColumnName="RapsheetDissemNumber" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CTRaces">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.CTRace">
+        <MappingFragment StoreEntitySet="CTRace">
+          <ScalarProperty Name="RAC" ColumnName="RAC" />
+          <ScalarProperty Name="Literal" ColumnName="Literal" />
+          <ScalarProperty Name="XML_RAP_LITERAL" ColumnName="XML_RAP_LITERAL" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CTSexes">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.CTSex">
+        <MappingFragment StoreEntitySet="CTSex">
+          <ScalarProperty Name="SEX" ColumnName="SEX" />
+          <ScalarProperty Name="Literal" ColumnName="Literal" />
+          <ScalarProperty Name="XML_RAP_LITERAL" ColumnName="XML_RAP_LITERAL" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CTSkinColors">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.CTSkinColor">
+        <MappingFragment StoreEntitySet="CTSkinColor">
+          <ScalarProperty Name="SKN" ColumnName="SKN" />
+          <ScalarProperty Name="Literal" ColumnName="Literal" />
+          <ScalarProperty Name="XML_RAP_LITERAL" ColumnName="XML_RAP_LITERAL" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CTSMTs">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.CTSMT">
+        <MappingFragment StoreEntitySet="CTSMT">
+          <ScalarProperty Name="SMT" ColumnName="SMT" />
+          <ScalarProperty Name="Description" ColumnName="Description" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CTSMTDescriptions">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.CTSMTDescription">
+        <MappingFragment StoreEntitySet="CTSMTDescription">
+          <ScalarProperty Name="SMTDescCode" ColumnName="SMTDescCode" />
+          <ScalarProperty Name="SMTDescr" ColumnName="SMTDescr" />
+          <ScalarProperty Name="SMTDescrType" ColumnName="SMTDescrType" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CTStates">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.CTState">
+        <MappingFragment StoreEntitySet="CTState">
+          <ScalarProperty Name="StateCode" ColumnName="StateCode" />
+          <ScalarProperty Name="Literal" ColumnName="Literal" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CTViolationCodes">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.CTViolationCode">
+        <MappingFragment StoreEntitySet="CTViolationCode">
+          <ScalarProperty Name="ViolCode" ColumnName="ViolCode" />
+          <ScalarProperty Name="ViolDescr" ColumnName="ViolDescr" />
+          <ScalarProperty Name="KRS" ColumnName="KRS" />
+          <ScalarProperty Name="DEG" ColumnName="DEG" />
+          <ScalarProperty Name="Class" ColumnName="Class" />
+          <ScalarProperty Name="CrimeLevel" ColumnName="CrimeLevel" />
+          <ScalarProperty Name="SexOffenseFlag" ColumnName="SexOffenseFlag" />
+          <ScalarProperty Name="Status" ColumnName="Status" />
+          <ScalarProperty Name="EffectiveDate" ColumnName="EffectiveDate" />
+          <ScalarProperty Name="ExpirationDate" ColumnName="ExpirationDate" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="KaresRapsheets">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.KaresRapsheet">
+        <MappingFragment StoreEntitySet="KaresRapsheets">
+          <ScalarProperty Name="RapsheetID" ColumnName="RapsheetID" />
+          <ScalarProperty Name="TCN" ColumnName="TCN" />
+          <ScalarProperty Name="SID" ColumnName="SID" />
+          <ScalarProperty Name="KaresID" ColumnName="KaresID" />
+          <ScalarProperty Name="StateRapsheet" ColumnName="StateRapsheet" />
+          <ScalarProperty Name="FBIRapsheet" ColumnName="FBIRapsheet" />
+          <ScalarProperty Name="RapSheetExists" ColumnName="RapSheetExists" />
+          <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+          <ScalarProperty Name="ArchiveDate" ColumnName="ArchiveDate" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="KaresTransactions">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.KaresTransaction">
+        <MappingFragment StoreEntitySet="KaresTransaction">
+          <ScalarProperty Name="KaresTransactionID" ColumnName="KaresTransactionID" />
+          <ScalarProperty Name="TransactionType" ColumnName="TransactionType" />
+          <ScalarProperty Name="TransactionText" ColumnName="TransactionText" />
+          <ScalarProperty Name="TransSuccess" ColumnName="TransSuccess" />
+          <ScalarProperty Name="TransMessage" ColumnName="TransMessage" />
+          <ScalarProperty Name="TransDate" ColumnName="TransDate" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SID_UPDATES">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.SID_UPDATES">
+        <MappingFragment StoreEntitySet="SID_UPDATES">
+          <ScalarProperty Name="SidUpdateID" ColumnName="SidUpdateID" />
+          <ScalarProperty Name="OLD_SID" ColumnName="OLD_SID" />
+          <ScalarProperty Name="NEW_SID" ColumnName="NEW_SID" />
+          <ScalarProperty Name="CHANGE_SENT" ColumnName="CHANGE_SENT" />
+          <ScalarProperty Name="DATE_SENT" ColumnName="DATE_SENT" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="tbAfisRefusedArrests">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.tbAfisRefusedArrest">
+        <MappingFragment StoreEntitySet="tbAfisRefusedArrests">
+          <ScalarProperty Name="fdRefusedNewArrestID" ColumnName="fdRefusedNewArrestID" />
+          <ScalarProperty Name="fdRefusedNewArrestDate" ColumnName="fdRefusedNewArrestDate" />
+          <ScalarProperty Name="fdRefusedNewArrestXML" ColumnName="fdRefusedNewArrestXML" />
+          <ScalarProperty Name="fdRefusedNewArrestFieldReason" ColumnName="fdRefusedNewArrestFieldReason" />
+          <ScalarProperty Name="fdFlaggedBy" ColumnName="fdFlaggedBy" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="tbAOCRefusedDispositions">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.tbAOCRefusedDisposition">
+        <MappingFragment StoreEntitySet="tbAOCRefusedDispositions">
+          <ScalarProperty Name="fdRefusedDispositionID" ColumnName="fdRefusedDispositionID" />
+          <ScalarProperty Name="fdRefusedDispositionDate" ColumnName="fdRefusedDispositionDate" />
+          <ScalarProperty Name="fdCitationNumber" ColumnName="fdCitationNumber" />
+          <ScalarProperty Name="fdRefusedDispositionXML" ColumnName="fdRefusedDispositionXML" />
+          <ScalarProperty Name="fdRefusedDispositionFieldReason" ColumnName="fdRefusedDispositionFieldReason" />
+          <ScalarProperty Name="fdFlaggedBy" ColumnName="fdFlaggedBy" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="tbAOCRefusedDispositionsTemps">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.tbAOCRefusedDispositionsTemp">
+        <MappingFragment StoreEntitySet="tbAOCRefusedDispositionsTemp">
+          <ScalarProperty Name="fdRefusedDispositionID" ColumnName="fdRefusedDispositionID" />
+          <ScalarProperty Name="fdRefusedDispositionDate" ColumnName="fdRefusedDispositionDate" />
+          <ScalarProperty Name="fdCitationNumber" ColumnName="fdCitationNumber" />
+          <ScalarProperty Name="fdRefusedDispositionXML" ColumnName="fdRefusedDispositionXML" />
+          <ScalarProperty Name="fdRefusedDispositionFieldReason" ColumnName="fdRefusedDispositionFieldReason" />
+          <ScalarProperty Name="fdFlaggedBy" ColumnName="fdFlaggedBy" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="tbAuditTrails">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.tbAuditTrail">
+        <MappingFragment StoreEntitySet="tbAuditTrail">
+          <ScalarProperty Name="fdAuditTrailID" ColumnName="fdAuditTrailID" />
+          <ScalarProperty Name="fdAuditTrailDate" ColumnName="fdAuditTrailDate" />
+          <ScalarProperty Name="fdAuditTrailUser" ColumnName="fdAuditTrailUser" />
+          <ScalarProperty Name="fdAuditTrailMessage" ColumnName="fdAuditTrailMessage" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="tbAuditTrailBackups">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.tbAuditTrailBackup">
+        <MappingFragment StoreEntitySet="tbAuditTrailBackup">
+          <ScalarProperty Name="fdAuditTrailID" ColumnName="fdAuditTrailID" />
+          <ScalarProperty Name="fdAuditTrailDate" ColumnName="fdAuditTrailDate" />
+          <ScalarProperty Name="fdAuditTrailUser" ColumnName="fdAuditTrailUser" />
+          <ScalarProperty Name="fdAuditTrailMessage" ColumnName="fdAuditTrailMessage" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="tbMessageCaches">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.tbMessageCache">
+        <MappingFragment StoreEntitySet="tbMessageCache">
+          <ScalarProperty Name="TCN" ColumnName="TCN" />
+          <ScalarProperty Name="XMLData" ColumnName="XMLData" />
+          <ScalarProperty Name="CacheDateTime" ColumnName="CacheDateTime" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="tbORIEvals">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.tbORIEval">
+        <MappingFragment StoreEntitySet="tbORIEvals">
+          <ScalarProperty Name="fdORICode" ColumnName="fdORICode" />
+          <ScalarProperty Name="fdORIDescription" ColumnName="fdORIDescription" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="tbStatistics">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.tbStatistic">
+        <MappingFragment StoreEntitySet="tbStatistics">
+          <ScalarProperty Name="fdStatID" ColumnName="fdStatID" />
+          <ScalarProperty Name="fdStatType" ColumnName="fdStatType" />
+          <ScalarProperty Name="fdStatDate" ColumnName="fdStatDate" />
+          <ScalarProperty Name="fdStatAccepted" ColumnName="fdStatAccepted" />
+          <ScalarProperty Name="fdStatDOB" ColumnName="fdStatDOB" />
+          <ScalarProperty Name="fdStatGender" ColumnName="fdStatGender" />
+          <ScalarProperty Name="fdStatRace" ColumnName="fdStatRace" />
+          <ScalarProperty Name="fdStatCounty" ColumnName="fdStatCounty" />
+          <ScalarProperty Name="fdStatDetail" ColumnName="fdStatDetail" />
+          <ScalarProperty Name="fdStatORI" ColumnName="fdStatORI" />
+          <ScalarProperty Name="fdStatDateArrested" ColumnName="fdStatDateArrested" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="tbUserAudits">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.tbUserAudit">
+        <MappingFragment StoreEntitySet="tbUserAudits">
+          <ScalarProperty Name="fdUserAuditID" ColumnName="fdUserAuditID" />
+          <ScalarProperty Name="fdUserAuditType" ColumnName="fdUserAuditType" />
+          <ScalarProperty Name="fdUserName" ColumnName="fdUserName" />
+          <ScalarProperty Name="fdUserAuditDateTime" ColumnName="fdUserAuditDateTime" />
+          <ScalarProperty Name="fdMachineUserName" ColumnName="fdMachineUserName" />
+          <ScalarProperty Name="fdComments" ColumnName="fdComments" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="tbUsers">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.tbUser">
+        <MappingFragment StoreEntitySet="tbUsers">
+          <ScalarProperty Name="fdUserID" ColumnName="fdUserID" />
+          <ScalarProperty Name="fdUserLongName" ColumnName="fdUserLongName" />
+          <ScalarProperty Name="fdPassword" ColumnName="fdPassword" />
+          <ScalarProperty Name="fdIsAdmin" ColumnName="fdIsAdmin" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="tbViolationEvals">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.tbViolationEval">
+        <MappingFragment StoreEntitySet="tbViolationEvals">
+          <ScalarProperty Name="fdViolationCode" ColumnName="fdViolationCode" />
+          <ScalarProperty Name="fdViolationDescription" ColumnName="fdViolationDescription" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="tbViolationNoFBIs">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.tbViolationNoFBI">
+        <MappingFragment StoreEntitySet="tbViolationNoFBI">
+          <ScalarProperty Name="fdViolationCode" ColumnName="fdViolationCode" />
+          <ScalarProperty Name="fdViolationDescription" ColumnName="fdViolationDescription" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TRANSACTION_MASTER">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.TRANSACTION_MASTER">
+        <MappingFragment StoreEntitySet="TRANSACTION_MASTER">
+          <ScalarProperty Name="TRANSACTION_ID" ColumnName="TRANSACTION_ID" />
+          <ScalarProperty Name="validTime" ColumnName="validTime" />
+          <ScalarProperty Name="xmlInput" ColumnName="xmlInput" />
+          <ScalarProperty Name="xmlOutput" ColumnName="xmlOutput" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DispositionStatistics">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.DispositionStatistic">
+        <MappingFragment StoreEntitySet="DispositionStatistics">
+          <ScalarProperty Name="County" ColumnName="County" />
+          <ScalarProperty Name="CTYCode" ColumnName="CTYCode" />
+          <ScalarProperty Name="CTYName" ColumnName="CTYName" />
+          <ScalarProperty Name="countyNumber" ColumnName="countyNumber" />
+          <ScalarProperty Name="SID" ColumnName="SID" />
+          <ScalarProperty Name="FULLNAME" ColumnName="FULLNAME" />
+          <ScalarProperty Name="CITATION" ColumnName="CITATION" />
+          <ScalarProperty Name="CHARGE_DATE" ColumnName="CHARGE_DATE" />
+          <ScalarProperty Name="UOR_CODE" ColumnName="UOR_CODE" />
+          <ScalarProperty Name="DISP" ColumnName="DISP" />
+          <ScalarProperty Name="ASCF" ColumnName="ASCF" />
+          <ScalarProperty Name="DISPDATE" ColumnName="DISPDATE" />
+          <ScalarProperty Name="AMENDED" ColumnName="AMENDED" />
+          <ScalarProperty Name="SENTENCE" ColumnName="SENTENCE" />
+          <ScalarProperty Name="FINE" ColumnName="FINE" />
+          <ScalarProperty Name="PROBATION" ColumnName="PROBATION" />
+          <ScalarProperty Name="CITATION2" ColumnName="CITATION2" />
+          <ScalarProperty Name="CHARGE_DATE2" ColumnName="CHARGE_DATE2" />
+          <ScalarProperty Name="UOR_CODE2" ColumnName="UOR_CODE2" />
+          <ScalarProperty Name="DISP2" ColumnName="DISP2" />
+          <ScalarProperty Name="ASCF2" ColumnName="ASCF2" />
+          <ScalarProperty Name="DISPDATE2" ColumnName="DISPDATE2" />
+          <ScalarProperty Name="AMENDED2" ColumnName="AMENDED2" />
+          <ScalarProperty Name="SENTENCE2" ColumnName="SENTENCE2" />
+          <ScalarProperty Name="FINE2" ColumnName="FINE2" />
+          <ScalarProperty Name="PROBATION2" ColumnName="PROBATION2" />
+          <ScalarProperty Name="X" ColumnName="X" />
+          <ScalarProperty Name="fdStatID" ColumnName="fdStatID" />
+          <ScalarProperty Name="fdStatType" ColumnName="fdStatType" />
+          <ScalarProperty Name="fdStatDate" ColumnName="fdStatDate" />
+          <ScalarProperty Name="fdStatAccepted" ColumnName="fdStatAccepted" />
+          <ScalarProperty Name="fdStatDOB" ColumnName="fdStatDOB" />
+          <ScalarProperty Name="fdStatGender" ColumnName="fdStatGender" />
+          <ScalarProperty Name="fdStatRace" ColumnName="fdStatRace" />
+          <ScalarProperty Name="fdStatCounty" ColumnName="fdStatCounty" />
+          <ScalarProperty Name="fdStatDetail" ColumnName="fdStatDetail" />
+          <ScalarProperty Name="fdStatORI" ColumnName="fdStatORI" />
+          <ScalarProperty Name="fdStatDateArrested" ColumnName="fdStatDateArrested" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="RejectedDispositions">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.RejectedDisposition">
+        <MappingFragment StoreEntitySet="RejectedDispositions">
+          <ScalarProperty Name="County" ColumnName="County" />
+          <ScalarProperty Name="countyNumber" ColumnName="countyNumber" />
+          <ScalarProperty Name="SID" ColumnName="SID" />
+          <ScalarProperty Name="FULLNAME" ColumnName="FULLNAME" />
+          <ScalarProperty Name="CITATION" ColumnName="CITATION" />
+          <ScalarProperty Name="CHARGE_DATE" ColumnName="CHARGE_DATE" />
+          <ScalarProperty Name="UOR_CODE" ColumnName="UOR_CODE" />
+          <ScalarProperty Name="DISP" ColumnName="DISP" />
+          <ScalarProperty Name="ASCF" ColumnName="ASCF" />
+          <ScalarProperty Name="DISPDATE" ColumnName="DISPDATE" />
+          <ScalarProperty Name="AMENDED" ColumnName="AMENDED" />
+          <ScalarProperty Name="SENTENCE" ColumnName="SENTENCE" />
+          <ScalarProperty Name="FINE" ColumnName="FINE" />
+          <ScalarProperty Name="PROBATION" ColumnName="PROBATION" />
+          <ScalarProperty Name="CITATION2" ColumnName="CITATION2" />
+          <ScalarProperty Name="CHARGE_DATE2" ColumnName="CHARGE_DATE2" />
+          <ScalarProperty Name="UOR_CODE2" ColumnName="UOR_CODE2" />
+          <ScalarProperty Name="DISP2" ColumnName="DISP2" />
+          <ScalarProperty Name="ASCF2" ColumnName="ASCF2" />
+          <ScalarProperty Name="DISPDATE2" ColumnName="DISPDATE2" />
+          <ScalarProperty Name="AMENDED2" ColumnName="AMENDED2" />
+          <ScalarProperty Name="SENTENCE2" ColumnName="SENTENCE2" />
+          <ScalarProperty Name="FINE2" ColumnName="FINE2" />
+          <ScalarProperty Name="PROBATION2" ColumnName="PROBATION2" />
+          <ScalarProperty Name="X" ColumnName="X" />
+          <ScalarProperty Name="fdRefusedDispositionID" ColumnName="fdRefusedDispositionID" />
+          <ScalarProperty Name="fdRefusedDispositionDate" ColumnName="fdRefusedDispositionDate" />
+          <ScalarProperty Name="fdCitationNumber" ColumnName="fdCitationNumber" />
+          <ScalarProperty Name="fdRefusedDispositionXML" ColumnName="fdRefusedDispositionXML" />
+          <ScalarProperty Name="fdRefusedDispositionFieldReason" ColumnName="fdRefusedDispositionFieldReason" />
+          <ScalarProperty Name="fdFlaggedBy" ColumnName="fdFlaggedBy" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="VW_AFIS">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.VW_AFIS">
+        <MappingFragment StoreEntitySet="VW_AFIS">
+          <ScalarProperty Name="XDATA" ColumnName="XDATA" />
+          <ScalarProperty Name="TRANS_ID" ColumnName="TRANS_ID" />
+          <ScalarProperty Name="TRANS_DATE" ColumnName="TRANS_DATE" />
+          <ScalarProperty Name="TRANS_TYPE" ColumnName="TRANS_TYPE" />
+          <ScalarProperty Name="TRANS_SOURCE" ColumnName="TRANS_SOURCE" />
+          <ScalarProperty Name="TRANS_TEXT" ColumnName="TRANS_TEXT" />
+          <ScalarProperty Name="TRANS_COMPLETE" ColumnName="TRANS_COMPLETE" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="vwAllAnalysis">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.vwAllAnalysi">
+        <MappingFragment StoreEntitySet="vwAllAnalysis">
+          <ScalarProperty Name="LogType" ColumnName="LogType" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="xmlData" ColumnName="xmlData" />
+          <ScalarProperty Name="Trans_Date" ColumnName="Trans_Date" />
+          <ScalarProperty Name="TRANS_TYPE" ColumnName="TRANS_TYPE" />
+          <ScalarProperty Name="TRANS_SOURCE" ColumnName="TRANS_SOURCE" />
+          <ScalarProperty Name="TRANS_COMPLETE" ColumnName="TRANS_COMPLETE" />
+          <ScalarProperty Name="TRANS_MESSAGE" ColumnName="TRANS_MESSAGE" />
+          <ScalarProperty Name="StateRapsheet" ColumnName="StateRapsheet" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="vwAnalysis">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.vwAnalysi">
+        <MappingFragment StoreEntitySet="vwAnalysis">
+          <ScalarProperty Name="xmlData" ColumnName="xmlData" />
+          <ScalarProperty Name="TRANS_ID" ColumnName="TRANS_ID" />
+          <ScalarProperty Name="TRANS_DATE" ColumnName="TRANS_DATE" />
+          <ScalarProperty Name="TRANS_TYPE" ColumnName="TRANS_TYPE" />
+          <ScalarProperty Name="TRANS_SOURCE" ColumnName="TRANS_SOURCE" />
+          <ScalarProperty Name="TRANS_TEXT" ColumnName="TRANS_TEXT" />
+          <ScalarProperty Name="TRANS_COMPLETE" ColumnName="TRANS_COMPLETE" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="vwFBIRedactedRapsheets">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.vwFBIRedactedRapsheet">
+        <MappingFragment StoreEntitySet="vwFBIRedactedRapsheets">
+          <ScalarProperty Name="is_redacted" ColumnName="is_redacted" />
+          <ScalarProperty Name="redacted_rapsheet" ColumnName="redacted_rapsheet" />
+          <ScalarProperty Name="RapsheetID" ColumnName="RapsheetID" />
+          <ScalarProperty Name="TCN" ColumnName="TCN" />
+          <ScalarProperty Name="SID" ColumnName="SID" />
+          <ScalarProperty Name="KaresID" ColumnName="KaresID" />
+          <ScalarProperty Name="StateRapsheet" ColumnName="StateRapsheet" />
+          <ScalarProperty Name="FBIRapsheet" ColumnName="FBIRapsheet" />
+          <ScalarProperty Name="RapSheetExists" ColumnName="RapSheetExists" />
+          <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+          <ScalarProperty Name="ArchiveDate" ColumnName="ArchiveDate" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="vwKaresAnalysis">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.vwKaresAnalysi">
+        <MappingFragment StoreEntitySet="vwKaresAnalysis">
+          <ScalarProperty Name="xmlData" ColumnName="xmlData" />
+          <ScalarProperty Name="KaresTransactionID" ColumnName="KaresTransactionID" />
+          <ScalarProperty Name="TransactionType" ColumnName="TransactionType" />
+          <ScalarProperty Name="TransactionText" ColumnName="TransactionText" />
+          <ScalarProperty Name="TransSuccess" ColumnName="TransSuccess" />
+          <ScalarProperty Name="TransMessage" ColumnName="TransMessage" />
+          <ScalarProperty Name="TransDate" ColumnName="TransDate" />
+          <ScalarProperty Name="Trans_Date" ColumnName="Trans_Date" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="vwTriggersSets">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.vwTriggersSet">
+        <MappingFragment StoreEntitySet="vwTriggersSet">
+          <ScalarProperty Name="arrestOLiteral" ColumnName="arrestOLiteral" />
+          <ScalarProperty Name="violationNo" ColumnName="violationNo" />
+          <ScalarProperty Name="statuteNo" ColumnName="statuteNo" />
+          <ScalarProperty Name="num_counts" ColumnName="num_counts" />
+          <ScalarProperty Name="citationNo" ColumnName="citationNo" />
+          <ScalarProperty Name="dateofOffense" ColumnName="dateofOffense" />
+          <ScalarProperty Name="ASCF" ColumnName="ASCF" />
+          <ScalarProperty Name="caseNo" ColumnName="caseNo" />
+          <ScalarProperty Name="disposition" ColumnName="disposition" />
+          <ScalarProperty Name="X" ColumnName="X" />
+          <ScalarProperty Name="CourtTriggerAssigmentID" ColumnName="CourtTriggerAssigmentID" />
+          <ScalarProperty Name="SID" ColumnName="SID" />
+          <ScalarProperty Name="CitationNumber" ColumnName="CitationNumber" />
+          <ScalarProperty Name="FullName" ColumnName="FullName" />
+          <ScalarProperty Name="DOB" ColumnName="DOB" />
+          <ScalarProperty Name="ORI" ColumnName="ORI" />
+          <ScalarProperty Name="ArrestDate" ColumnName="ArrestDate" />
+          <ScalarProperty Name="ArrestData" ColumnName="ArrestData" />
+          <ScalarProperty Name="ForceTrap" ColumnName="ForceTrap" />
+          <ScalarProperty Name="DateTriggerSent" ColumnName="DateTriggerSent" />
+          <ScalarProperty Name="TriggerSent" ColumnName="TriggerSent" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="XMLParsedAfisTransactionsXMLs">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.XMLParsedAfisTransactionsXML">
+        <MappingFragment StoreEntitySet="XMLParsedAfisTransactionsXML">
+          <ScalarProperty Name="X" ColumnName="X" />
+          <ScalarProperty Name="TRANS_ID" ColumnName="TRANS_ID" />
+          <ScalarProperty Name="TRANS_DATE" ColumnName="TRANS_DATE" />
+          <ScalarProperty Name="TRANS_TYPE" ColumnName="TRANS_TYPE" />
+          <ScalarProperty Name="TRANS_SOURCE" ColumnName="TRANS_SOURCE" />
+          <ScalarProperty Name="TRANS_TEXT" ColumnName="TRANS_TEXT" />
+          <ScalarProperty Name="TRANS_COMPLETE" ColumnName="TRANS_COMPLETE" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="XMLParsedAOCTriggersXMLs">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.XMLParsedAOCTriggersXML">
+        <MappingFragment StoreEntitySet="XMLParsedAOCTriggersXML">
+          <ScalarProperty Name="X" ColumnName="X" />
+          <ScalarProperty Name="CourtTriggerAssigmentID" ColumnName="CourtTriggerAssigmentID" />
+          <ScalarProperty Name="SID" ColumnName="SID" />
+          <ScalarProperty Name="CitationNumber" ColumnName="CitationNumber" />
+          <ScalarProperty Name="FullName" ColumnName="FullName" />
+          <ScalarProperty Name="DOB" ColumnName="DOB" />
+          <ScalarProperty Name="ORI" ColumnName="ORI" />
+          <ScalarProperty Name="ArrestDate" ColumnName="ArrestDate" />
+          <ScalarProperty Name="ArrestData" ColumnName="ArrestData" />
+          <ScalarProperty Name="ForceTrap" ColumnName="ForceTrap" />
+          <ScalarProperty Name="DateTriggerSent" ColumnName="DateTriggerSent" />
+          <ScalarProperty Name="TriggerSent" ColumnName="TriggerSent" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="XMLParsedRejectedDispositionsXMLs">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.XMLParsedRejectedDispositionsXML">
+        <MappingFragment StoreEntitySet="XMLParsedRejectedDispositionsXML">
+          <ScalarProperty Name="X" ColumnName="X" />
+          <ScalarProperty Name="fdRefusedDispositionID" ColumnName="fdRefusedDispositionID" />
+          <ScalarProperty Name="fdRefusedDispositionDate" ColumnName="fdRefusedDispositionDate" />
+          <ScalarProperty Name="fdCitationNumber" ColumnName="fdCitationNumber" />
+          <ScalarProperty Name="fdRefusedDispositionXML" ColumnName="fdRefusedDispositionXML" />
+          <ScalarProperty Name="fdRefusedDispositionFieldReason" ColumnName="fdRefusedDispositionFieldReason" />
+          <ScalarProperty Name="fdFlaggedBy" ColumnName="fdFlaggedBy" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="XMLParsedStatisticsXMLs">
+      <EntityTypeMapping TypeName="CCH_SWITCHModel.XMLParsedStatisticsXML">
+        <MappingFragment StoreEntitySet="XMLParsedStatisticsXML">
+          <ScalarProperty Name="X" ColumnName="X" />
+          <ScalarProperty Name="fdStatID" ColumnName="fdStatID" />
+          <ScalarProperty Name="fdStatType" ColumnName="fdStatType" />
+          <ScalarProperty Name="fdStatDate" ColumnName="fdStatDate" />
+          <ScalarProperty Name="fdStatAccepted" ColumnName="fdStatAccepted" />
+          <ScalarProperty Name="fdStatDOB" ColumnName="fdStatDOB" />
+          <ScalarProperty Name="fdStatGender" ColumnName="fdStatGender" />
+          <ScalarProperty Name="fdStatRace" ColumnName="fdStatRace" />
+          <ScalarProperty Name="fdStatCounty" ColumnName="fdStatCounty" />
+          <ScalarProperty Name="fdStatDetail" ColumnName="fdStatDetail" />
+          <ScalarProperty Name="fdStatORI" ColumnName="fdStatORI" />
+          <ScalarProperty Name="fdStatDateArrested" ColumnName="fdStatDateArrested" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <FunctionImportMapping FunctionImportName="GetDispositionHistory" FunctionName="CCH_SWITCHModel.Store.GetDispositionHistory">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="CCH_SWITCHModel.GetDispositionHistory_Result">
+          <ScalarProperty Name="County" ColumnName="County" />
+          <ScalarProperty Name="countyNumber" ColumnName="countyNumber" />
+          <ScalarProperty Name="SID" ColumnName="SID" />
+          <ScalarProperty Name="FULLNAME" ColumnName="FULLNAME" />
+          <ScalarProperty Name="CITATION" ColumnName="CITATION" />
+          <ScalarProperty Name="CHARGE_DATE" ColumnName="CHARGE_DATE" />
+          <ScalarProperty Name="UOR_CODE" ColumnName="UOR_CODE" />
+          <ScalarProperty Name="DISP" ColumnName="DISP" />
+          <ScalarProperty Name="ASCF" ColumnName="ASCF" />
+          <ScalarProperty Name="DISPDATE" ColumnName="DISPDATE" />
+          <ScalarProperty Name="AMENDED" ColumnName="AMENDED" />
+          <ScalarProperty Name="SENTENCE" ColumnName="SENTENCE" />
+          <ScalarProperty Name="FINE" ColumnName="FINE" />
+          <ScalarProperty Name="PROBATION" ColumnName="PROBATION" />
+          <ScalarProperty Name="CITATION2" ColumnName="CITATION2" />
+          <ScalarProperty Name="CHARGE_DATE2" ColumnName="CHARGE_DATE2" />
+          <ScalarProperty Name="UOR_CODE2" ColumnName="UOR_CODE2" />
+          <ScalarProperty Name="DISP2" ColumnName="DISP2" />
+          <ScalarProperty Name="ASCF2" ColumnName="ASCF2" />
+          <ScalarProperty Name="DISPDATE2" ColumnName="DISPDATE2" />
+          <ScalarProperty Name="AMENDED2" ColumnName="AMENDED2" />
+          <ScalarProperty Name="SENTENCE2" ColumnName="SENTENCE2" />
+          <ScalarProperty Name="FINE2" ColumnName="FINE2" />
+          <ScalarProperty Name="PROBATION2" ColumnName="PROBATION2" />
+          <ScalarProperty Name="X" ColumnName="X" />
+          <ScalarProperty Name="fdStatID" ColumnName="fdStatID" />
+          <ScalarProperty Name="fdStatType" ColumnName="fdStatType" />
+          <ScalarProperty Name="fdStatDate" ColumnName="fdStatDate" />
+          <ScalarProperty Name="fdStatAccepted" ColumnName="fdStatAccepted" />
+          <ScalarProperty Name="fdStatDOB" ColumnName="fdStatDOB" />
+          <ScalarProperty Name="fdStatGender" ColumnName="fdStatGender" />
+          <ScalarProperty Name="fdStatRace" ColumnName="fdStatRace" />
+          <ScalarProperty Name="fdStatCounty" ColumnName="fdStatCounty" />
+          <ScalarProperty Name="fdStatDetail" ColumnName="fdStatDetail" />
+          <ScalarProperty Name="fdStatORI" ColumnName="fdStatORI" />
+          <ScalarProperty Name="fdStatDateArrested" ColumnName="fdStatDateArrested" />
+          <ScalarProperty Name="CTYCode" ColumnName="CTYCode" />
+          <ScalarProperty Name="CTYName" ColumnName="CTYName" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="spInsertAOCTrigger" FunctionName="CCH_SWITCHModel.Store.spInsertAOCTrigger" />
+    <FunctionImportMapping FunctionImportName="spWriteStringToFile" FunctionName="CCH_SWITCHModel.Store.spWriteStringToFile" />
+  </EntityContainerMapping>
+</Mapping>

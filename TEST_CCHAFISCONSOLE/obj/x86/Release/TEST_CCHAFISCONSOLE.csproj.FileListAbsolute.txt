@@ -1,0 +1,9 @@
+C:\Users\AfisAdmin\Documents\DEV2013\TEST_CCHAFISCONSOLE\bin\Release\TEST_CCHAFISCONSOLE.exe.config
+C:\Users\AfisAdmin\Documents\DEV2013\TEST_CCHAFISCONSOLE\obj\x86\Release\TEST_CCHAFISCONSOLE.exe
+C:\Users\AfisAdmin\Documents\DEV2013\TEST_CCHAFISCONSOLE\obj\x86\Release\TEST_CCHAFISCONSOLE.pdb
+C:\Users\AfisAdmin\Documents\DEV2013\TEST_CCHAFISCONSOLE\bin\Release\TEST_CCHAFISCONSOLE.exe
+C:\Users\AfisAdmin\Documents\DEV2013\TEST_CCHAFISCONSOLE\bin\Release\TEST_CCHAFISCONSOLE.pdb
+C:\Users\AfisAdmin\Documents\DEV2013\TEST_CCHAFISCONSOLE\bin\Release\CCH_AFIS.dll
+C:\Users\AfisAdmin\Documents\DEV2013\TEST_CCHAFISCONSOLE\bin\Release\CCH_AFIS.pdb
+C:\Users\AfisAdmin\Documents\DEV2013\TEST_CCHAFISCONSOLE\bin\Release\CCH_AFIS.XmlSerializers.dll
+C:\Users\AfisAdmin\Documents\DEV2013\TEST_CCHAFISCONSOLE\obj\x86\Release\TEST_CCHAFISCONSOLE.csprojResolveAssemblyReference.cache

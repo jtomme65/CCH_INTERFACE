@@ -1,0 +1,81 @@
+2018:10:02:07:02:57
+		unable to log to event viewer The source was not found, but some or all event logs could not be searched.  Inaccessible logs: Security.
+2018:10:02:07:02:57
+		Thread was being aborted.
+2018:10:02:07:03:00
+		unable to log to event viewer The source was not found, but some or all event logs could not be searched.  Inaccessible logs: Security.
+2018:10:02:07:03:00
+		The underlying provider failed on Open.
+   at System.Data.EntityClient.EntityConnection.OpenStoreConnectionIf(Boolean openCondition, DbConnection storeConnectionToOpen, DbConnection originalConnection, String exceptionCode, String attemptedOperation, Boolean& closeStoreConnectionOnFailure)
+   at System.Data.EntityClient.EntityConnection.Open()
+   at System.Data.Objects.ObjectContext.EnsureConnection()
+   at System.Data.Objects.ObjectQuery`1.GetResults(Nullable`1 forMergeOption)
+   at System.Data.Objects.ObjectQuery`1.System.Collections.Generic.IEnumerable<T>.GetEnumerator()
+   at CCH_AFIS.Utilities.AddKaresRapsheet(KaresRapsheet trans) in c:\Users\AfisAdmin\Documents\DEV2013\CCH_AFIS\Utilities.cs:line 756
+Cannot open database "CCH_SWITCH" requested by the login. The login failed.
+Login failed for user 'afisuser'.
+   at System.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, DbConnectionPool pool, String accessToken, Boolean applyTransientFaultHandling)
+   at System.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.SqlClient.SqlConnection.TryOpenInner(TaskCompletionSource`1 retry)
+   at System.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry)
+   at System.Data.SqlClient.SqlConnection.Open()
+   at System.Data.EntityClient.EntityConnection.OpenStoreConnectionIf(Boolean openCondition, DbConnection storeConnectionToOpen, DbConnection originalConnection, String exceptionCode, String attemptedOperation, Boolean& closeStoreConnectionOnFailure)
+
+2018:10:02:07:04:29
+		unable to log to event viewer The source was not found, but some or all event logs could not be searched.  Inaccessible logs: Security.
+2018:10:02:07:04:30
+		unable to log to event viewer The source was not found, but some or all event logs could not be searched.  Inaccessible logs: Security.
+2018:10:02:07:04:30
+		   at System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   at System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   at CCH_AFIS.CPIMessageQueue.runProcess() in c:\Users\AfisAdmin\Documents\DEV2013\CCH_AFIS\CPIMessageQueue.cs:line 107
+2018:10:02:07:04:56
+		The process cannot access the file 'C:\Users\AfisAdmin\Documents\DEV2013\TEST_CCHAFISCONSOLE\bin\Release\CCH_AFISLog20181002.log' because it is being used by another process.
+2018:10:02:07:04:56
+		   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at CCH_AFIS.ErrorLog.write(String text) in c:\Users\AfisAdmin\Documents\DEV2013\CCH_AFIS\ErrorLog.cs:line 29
+   at CCH_AFIS.Utilities.LogError(String evt) in c:\Users\AfisAdmin\Documents\DEV2013\CCH_AFIS\Utilities.cs:line 372
+   at CCH_AFIS.Utilities.LogError(Exception ex) in c:\Users\AfisAdmin\Documents\DEV2013\CCH_AFIS\Utilities.cs:line 395
+   at CCH_AFIS.parseThreadWrapper.CopyToKaresOutboundFolder(String filePath) in c:\Users\AfisAdmin\Documents\DEV2013\CCH_AFIS\parseThreadWrapper.cs:line 778
+2018:10:02:07:04:57
+		unable to log to event viewer The source was not found, but some or all event logs could not be searched.  Inaccessible logs: Security.
+2018:10:02:07:04:57
+		Thread was being aborted.
+2018:10:02:07:04:58
+		unable to log to event viewer The source was not found, but some or all event logs could not be searched.  Inaccessible logs: Security.
+2018:10:02:07:04:58
+		   at CCH_AFIS.parseThreadWrapper.CopyToKaresOutboundFolder(String filePath) in c:\Users\AfisAdmin\Documents\DEV2013\CCH_AFIS\parseThreadWrapper.cs:line 785
+   at CCH_AFIS.parseThreadWrapper.processKaresFingerprintsTaken(String file_path, String xmlKares, Boolean dummyProcess) in c:\Users\AfisAdmin\Documents\DEV2013\CCH_AFIS\parseThreadWrapper.cs:line 912
+2018:10:02:07:04:59
+		unable to log to event viewer The source was not found, but some or all event logs could not be searched.  Inaccessible logs: Security.
+2018:10:02:07:04:59
+		Thread was being aborted.
+2018:10:02:07:05:00
+		unable to log to event viewer The source was not found, but some or all event logs could not be searched.  Inaccessible logs: Security.
+2018:10:02:07:05:00
+		Thread was being aborted.
+2018:10:02:07:05:01
+		unable to log to event viewer The source was not found, but some or all event logs could not be searched.  Inaccessible logs: Security.
+2018:10:02:07:05:01
+		   at CCH_AFIS.parseThreadWrapper.runProcess() in c:\Users\AfisAdmin\Documents\DEV2013\CCH_AFIS\parseThreadWrapper.cs:line 364
+2018:10:02:07:05:02
+		unable to log to event viewer The source was not found, but some or all event logs could not be searched.  Inaccessible logs: Security.
+2018:10:02:07:05:02
+		Thread was being aborted.
+2018:10:02:07:07:22
+		Thread was being aborted.
+2018:10:02:07:07:22
+		   at CCH_AFIS.parseThreadWrapper.CopyToKaresOutboundFolder(String filePath) in c:\Users\AfisAdmin\Documents\DEV2013\CCH_AFIS\parseThreadWrapper.cs:line 778

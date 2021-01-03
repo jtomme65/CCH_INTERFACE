@@ -1,0 +1,10 @@
+2017:10:30:11:07:43
+		unable to log to event viewer The source was not found, but some or all event logs could not be searched.  Inaccessible logs: Security.
+2017:10:30:11:07:43
+		Length cannot be less than zero.
+Parameter name: length
+2017:10:30:11:07:43
+		unable to log to event viewer The source was not found, but some or all event logs could not be searched.  Inaccessible logs: Security.
+2017:10:30:11:07:43
+		   at System.String.Substring(Int32 startIndex, Int32 length)
+   at CCH_AFIS.Utilities.stripDuplicateNodeChild(String input, String nodeString) in c:\Users\AfisAdmin\Documents\DEV2013\CCH_AFIS\Utilities.cs:line 2644

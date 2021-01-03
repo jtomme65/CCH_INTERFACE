@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<case-information version="1.0">
+
+        <header>
+
+                <type-of-trans>ADDS</type-of-trans>
+
+                <date>[DATE]</date>
+
+                <dest-agency>OMNITRAK</dest-agency>
+
+                <orig-agency>CCH-SYSTEM</orig-agency>
+
+                <tcn>[TCR]</tcn>
+
+                <tcr>[TCR]</tcr>
+
+                <case-id>[ID]</case-id>
+
+                <priority>4</priority>
+
+                <user>CCH_AFIS_INTERFACE</user>
+
+                <host>[HOST]</host>
+
+                <application>CCH</application>
+
+        </header>
+
+        <descriptor-data>
+
+                <cchSendToFbi>N</cchSendToFbi>
+
+        </descriptor-data>
+
+</case-information>
+

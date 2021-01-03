@@ -1,0 +1,257 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{346C95C2-DB79-41F5-B27C-CF69368B6A6E}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>TestDataGeneration</RootNamespace>
+    <AssemblyName>TestDataGeneration</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework">
+      <HintPath>..\CCH_AFIS\packages\EntityFramework.5.0.0\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AFIS_TRANSACTIONS.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Agency.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="AOC_TRIGGERS.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CCH.Context.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CCH.Context.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CCH.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CCH.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CCH.edmx</DependentUpon>
+    </Compile>
+    <Compile Include="CTASCF.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CTClassifyORI.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CTClassifyTerminalMNE.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CTConfinementType.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CTCountry.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CTCounty.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CTCourtDisposition.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CTCrimeLevel.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CTEyeColor.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CTHairColor.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CTMNUType.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CTPurposeCode.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CTQueryDissemType.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CTRace.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CTSex.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CTSkinColor.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CTSMT.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CTSMTDescription.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CTState.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CTViolationCode.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DispositionStatistic.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="GetDispositionHistory_Result.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="KaresRapsheet.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="KaresTransaction.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RejectedDisposition.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="SID_UPDATES.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="tbAfisRefusedArrest.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="tbAOCRefusedDisposition.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="tbAOCRefusedDispositionsTemp.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="tbAuditTrail.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="tbAuditTrailBackup.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="tbMessageCache.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="tbORIEval.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="tbStatistic.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="tbUser.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="tbUserAudit.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="tbViolationEval.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="tbViolationNoFBI.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TRANSACTION_MASTER.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="vwAllAnalysi.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="vwAnalysi.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="vwFBIRedactedRapsheet.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="vwKaresAnalysi.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="vwTriggersSet.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="VW_AFIS.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="XMLParsedAfisTransactionsXML.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="XMLParsedAOCTriggersXML.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="XMLParsedRejectedDispositionsXML.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+    <Compile Include="XMLParsedStatisticsXML.cs">
+      <DependentUpon>CCH.tt</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <EntityDeploy Include="CCH.edmx">
+      <Generator>EntityModelCodeGenerator</Generator>
+      <LastGenOutput>CCH.Designer.cs</LastGenOutput>
+    </EntityDeploy>
+    <None Include="CCH.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>CCH.edmx</DependentUpon>
+      <LastGenOutput>CCH.Context.cs</LastGenOutput>
+    </None>
+    <None Include="CCH.edmx.diagram">
+      <DependentUpon>CCH.edmx</DependentUpon>
+    </None>
+    <None Include="CCH.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>CCH.edmx</DependentUpon>
+      <LastGenOutput>CCH.cs</LastGenOutput>
+    </None>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

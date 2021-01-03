@@ -1,0 +1,8 @@
+C:\Users\AfisAdmin\Documents\DEV2013\TestDataGeneration\bin\Release\TestDataGeneration.exe.config
+C:\Users\AfisAdmin\Documents\DEV2013\TestDataGeneration\bin\Release\TestDataGeneration.exe
+C:\Users\AfisAdmin\Documents\DEV2013\TestDataGeneration\bin\Release\TestDataGeneration.pdb
+C:\Users\AfisAdmin\Documents\DEV2013\TestDataGeneration\bin\Release\EntityFramework.dll
+C:\Users\AfisAdmin\Documents\DEV2013\TestDataGeneration\bin\Release\EntityFramework.xml
+C:\Users\AfisAdmin\Documents\DEV2013\TestDataGeneration\obj\Release\TestDataGeneration.exe
+C:\Users\AfisAdmin\Documents\DEV2013\TestDataGeneration\obj\Release\TestDataGeneration.pdb
+C:\Users\AfisAdmin\Documents\DEV2013\TestDataGeneration\obj\Release\TestDataGeneration.csprojResolveAssemblyReference.cache

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<case-information version="1.0">
+  <header>
+    <type-of-trans>SRCS</type-of-trans>
+    <date>[DATE]</date>
+    <dest-agency>KYKSP0000</dest-agency>
+    <orig-agency>KYKSP0000</orig-agency>
+    <tcn>[TCN]</tcn>
+    <tcr>[TCN]</tcr>
+    <case-id>111111111111</case-id>
+    <priority>4</priority>
+    <user>CCH</user>
+    <host>KSPCCHP4PROD</host>
+    <application>CCH</application>
+  </header>
+  <descriptor-data>
+    <cchSearchResult>I</cchSearchResult>
+    <cchNameSearchSidList>I</cchNameSearchSidList>
+    <cchNameSearchSidListRecord>
+      <cchNameSearchSidList>
+        [SIDS]
+      </cchNameSearchSidList>
+    </cchNameSearchSidListRecord>
+  </descriptor-data>
+</case-information>

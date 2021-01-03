@@ -1,0 +1,60 @@
+2017:04:09:07:24:20
+		unable to log to event viewer The source was not found, but some or all event logs could not be searched.  Inaccessible logs: Security.
+2017:04:09:07:24:20
+		Could not find default endpoint element that references contract 'IBcsHostKy' in the ServiceModel client configuration section. This might be because no configuration file was found for your application, or because no endpoint element matching this contract could be found in the client element.
+2017:04:09:07:24:20
+		unable to log to event viewer The source was not found, but some or all event logs could not be searched.  Inaccessible logs: Security.
+2017:04:09:07:24:20
+		   at System.ServiceModel.Description.ConfigLoader.LoadChannelBehaviors(ServiceEndpoint serviceEndpoint, String configurationName)
+   at System.ServiceModel.ChannelFactory.ApplyConfiguration(String configurationName, Configuration configuration)
+   at System.ServiceModel.ChannelFactory.ApplyConfiguration(String configurationName)
+   at System.ServiceModel.ChannelFactory.InitializeEndpoint(String configurationName, EndpointAddress address)
+   at System.ServiceModel.ChannelFactory`1..ctor(String endpointConfigurationName, EndpointAddress remoteAddress)
+   at System.ServiceModel.ChannelFactory`1..ctor(String endpointConfigurationName)
+   at System.ServiceModel.ConfigurationEndpointTrait`1.CreateSimplexFactory()
+   at System.ServiceModel.ConfigurationEndpointTrait`1.CreateChannelFactory()
+   at System.ServiceModel.ClientBase`1.CreateChannelFactoryRef(EndpointTrait`1 endpointTrait)
+   at System.ServiceModel.ClientBase`1.InitializeChannelFactoryRef()
+   at System.ServiceModel.ClientBase`1..ctor()
+   at BcsHostKyClient..ctor() in c:\Users\AfisAdmin\Documents\DEV2013\CCH_AFIS\KaresService\BcsHostKy.cs:line 256
+   at CCH_AFIS.CPIMessageQueue.runProcess() in c:\Users\AfisAdmin\Documents\DEV2013\CCH_AFIS\CPIMessageQueue.cs:line 70
+2017:04:09:07:29:23
+		unable to log to event viewer The source was not found, but some or all event logs could not be searched.  Inaccessible logs: Security.
+2017:04:09:07:29:23
+		Could not find default endpoint element that references contract 'IBcsHostKy' in the ServiceModel client configuration section. This might be because no configuration file was found for your application, or because no endpoint element matching this contract could be found in the client element.
+2017:04:09:07:29:23
+		unable to log to event viewer The source was not found, but some or all event logs could not be searched.  Inaccessible logs: Security.
+2017:04:09:07:29:23
+		   at System.ServiceModel.Description.ConfigLoader.LoadChannelBehaviors(ServiceEndpoint serviceEndpoint, String configurationName)
+   at System.ServiceModel.ChannelFactory.ApplyConfiguration(String configurationName, Configuration configuration)
+   at System.ServiceModel.ChannelFactory.ApplyConfiguration(String configurationName)
+   at System.ServiceModel.ChannelFactory.InitializeEndpoint(String configurationName, EndpointAddress address)
+   at System.ServiceModel.ChannelFactory`1..ctor(String endpointConfigurationName, EndpointAddress remoteAddress)
+   at System.ServiceModel.ChannelFactory`1..ctor(String endpointConfigurationName)
+   at System.ServiceModel.ConfigurationEndpointTrait`1.CreateSimplexFactory()
+   at System.ServiceModel.ConfigurationEndpointTrait`1.CreateChannelFactory()
+   at System.ServiceModel.ClientBase`1.CreateChannelFactoryRef(EndpointTrait`1 endpointTrait)
+   at System.ServiceModel.ClientBase`1.InitializeChannelFactoryRef()
+   at System.ServiceModel.ClientBase`1..ctor()
+   at BcsHostKyClient..ctor() in c:\Users\AfisAdmin\Documents\DEV2013\CCH_AFIS\KaresService\BcsHostKy.cs:line 256
+   at CCH_AFIS.CPIMessageQueue.runProcess() in c:\Users\AfisAdmin\Documents\DEV2013\CCH_AFIS\CPIMessageQueue.cs:line 70
+2017:04:09:07:30:03
+		unable to log to event viewer The source was not found, but some or all event logs could not be searched.  Inaccessible logs: Security.
+2017:04:09:07:30:03
+		Could not find default endpoint element that references contract 'IBcsHostKy' in the ServiceModel client configuration section. This might be because no configuration file was found for your application, or because no endpoint element matching this contract could be found in the client element.
+2017:04:09:07:30:03
+		unable to log to event viewer The source was not found, but some or all event logs could not be searched.  Inaccessible logs: Security.
+2017:04:09:07:30:03
+		   at System.ServiceModel.Description.ConfigLoader.LoadChannelBehaviors(ServiceEndpoint serviceEndpoint, String configurationName)
+   at System.ServiceModel.ChannelFactory.ApplyConfiguration(String configurationName, Configuration configuration)
+   at System.ServiceModel.ChannelFactory.ApplyConfiguration(String configurationName)
+   at System.ServiceModel.ChannelFactory.InitializeEndpoint(String configurationName, EndpointAddress address)
+   at System.ServiceModel.ChannelFactory`1..ctor(String endpointConfigurationName, EndpointAddress remoteAddress)
+   at System.ServiceModel.ChannelFactory`1..ctor(String endpointConfigurationName)
+   at System.ServiceModel.ConfigurationEndpointTrait`1.CreateSimplexFactory()
+   at System.ServiceModel.ConfigurationEndpointTrait`1.CreateChannelFactory()
+   at System.ServiceModel.ClientBase`1.CreateChannelFactoryRef(EndpointTrait`1 endpointTrait)
+   at System.ServiceModel.ClientBase`1.InitializeChannelFactoryRef()
+   at System.ServiceModel.ClientBase`1..ctor()
+   at BcsHostKyClient..ctor() in c:\Users\AfisAdmin\Documents\DEV2013\CCH_AFIS\KaresService\BcsHostKy.cs:line 256
+   at CCH_AFIS.CPIMessageQueue.runProcess() in c:\Users\AfisAdmin\Documents\DEV2013\CCH_AFIS\CPIMessageQueue.cs:line 70
