@@ -37,6 +37,14 @@ with data as (SELECT [TRANS_ID]
         --ori_fingerprinting_agency
         XDATA.value('(case-information/descriptor-data/ori_fingerprinting_agency/text())[1]', 'varchar(50)') AS ORI,
         XDATA.value('(case-information/descriptor-data/chargeRecord/charge/citationNo/text())[1]', 'varchar(50)') AS chargeCitationNo,
+        XDATA.value('(case-information/descriptor-data/chargeRecord/charge/statuteNo/text())[1]', 'varchar(50)') AS statuteNo1,
+        XDATA.value('(case-information/descriptor-data/chargeRecord/charge/statuteNo/text())[2]', 'varchar(50)') AS statuteNo2,
+        --statuteNo3
+        XDATA.value('(case-information/descriptor-data/chargeRecord/charge/statuteNo/text())[3]', 'varchar(50)') AS statuteNo3,
+        --statuteNo4
+        XDATA.value('(case-information/descriptor-data/chargeRecord/charge/statuteNo/text())[4]', 'varchar(50)') AS statuteNo4,
+        --statuteNo5
+        XDATA.value('(case-information/descriptor-data/chargeRecord/charge/statuteNo/text())[5]', 'varchar(50)') AS statuteNo5,
         XDATA.value('(case-information/header/type-of-trans/text())[1]', 'varchar(50)') AS TYPE_OF_TRANS,
         XDATA.value('(case-information/header/date/text())[1]', 'varchar(20)') AS ARREST_DATE,
         XDATA.value('(case-information/header/dest-agency/text())[1]', 'varchar(50)') AS DEST_AGENCY,
@@ -49,10 +57,12 @@ with data as (SELECT [TRANS_ID]
         IIF(XDATA.value('(case-information/descriptor-data/chargeRecord/charge/citationNo/text())[1]', 'varchar(50)') IS NULL, 0, 1) AS HAS_chargeCitationNo
         
     FROM data
-    where trans_date between '2023-06-01' and '2023-12-31'
-  )
+    where trans_date between '2023-01-01' and '2023-12-31'
 
-  Select top 10 TRANS_ID as [CourtTriggerAssigmentID],
+  )
+insert into AOC_TRIGGERS (CourtTriggerAssigmentID, SID, CitationNumber, FullName, DOB, ORI, ArrestDate, ArrestData, ForceTrap)
+  Select top 100
+  TRANS_ID as [CourtTriggerAssigmentID],
   SID,
   chargeCitationNo as CitationNumber,
   FullName,
@@ -60,13 +70,13 @@ with data as (SELECT [TRANS_ID]
    ORI,
   TRY_CONVERT(datetime, STUFF(STUFF(FIELDS.[ARREST_DATE], 5, 0, '-'), 8, 0, '-')) AS [ArrestDate],
   TRANS_TEXT as ArrestData,
-  0 AS ForceTrap,
-  NULL AS DateTriggerSent,
-  NULL AS TriggerSent,
-  NULL AS CaseKey
+  0 AS ForceTraphpKBj4P9nDcZp9vsJKmC
   from FIELDS
-  where ISNULL(descriptorCitationNo,'') <> chargeCitationNo
+  where chargeCitationNo not in (Select CitationNumber from AOC_TRIGGERS)
+  --ISNULL(descriptorCitationNo,'') <> chargeCitationNo
   and TRANS_ID not in (Select CourtTriggerAssigmentID from AOC_TRIGGERS)
+  and TRANS_TEXT not like '%SERVING WARRANT%'
+  and TRANS_TEXT not like '%FAILURE TO APPEAR%'
 
 
   /*

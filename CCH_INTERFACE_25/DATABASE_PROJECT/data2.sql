@@ -48,7 +48,7 @@ with data as (SELECT [TRANS_ID]
     FROM data
     where trans_date between '2022-06-01' and '2023-12-31'
   )
-  Select  ORI, DATEPART(month,TRANS_DATE) as mth,SUM(HAS_descriptorCitationNo) AS HAS_descriptorCitationNo,
+  Select  DATEPART(month,TRANS_DATE) as mth,SUM(HAS_descriptorCitationNo) AS HAS_descriptorCitationNo,
   SUM(HAS_chargeCitationNo) AS HAS_chargeCitationNo
   from fields 
   GROUP BY DATEPART(month,TRANS_DATE)

@@ -1,23 +1,49 @@
-namespace CCH_INTERFACE_25;
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.Hosting;
+using Microsoft.Extensions.Logging;
+using System.IO;
+using System.Threading;
+using System.Threading.Tasks;
 
-public class Worker : BackgroundService
+namespace CCH_INTERFACE_25
 {
-    private readonly ILogger<Worker> _logger;
-
-    public Worker(ILogger<Worker> logger)
+    public class Worker : BackgroundService
     {
-        _logger = logger;
-    }
+        private readonly ILogger<Worker> _logger;
+        private readonly IConfiguration _configuration;
+        private readonly string _xmlInputPath;
+        private readonly string _xmlOutputPath;
 
-    protected override async Task ExecuteAsync(CancellationToken stoppingToken)
-    {
-        while (!stoppingToken.IsCancellationRequested)
+        public Worker(ILogger<Worker> logger, IConfiguration configuration)
         {
-            if (_logger.IsEnabled(LogLevel.Information))
+            _logger = logger;
+            _configuration = configuration;
+            _xmlInputPath = _configuration["XmlInputPath"];
+            _xmlOutputPath = _configuration["XmlOutputPath"];
+        }
+
+        protected override async Task ExecuteAsync(CancellationToken stoppingToken)
+        {
+            Directory.CreateDirectory(_xmlInputPath);
+            Directory.CreateDirectory(_xmlOutputPath);
+
+            while (!stoppingToken.IsCancellationRequested)
             {
-                _logger.LogInformation("Worker running at: {time}", DateTimeOffset.Now);
+                var files = Directory.GetFiles(_xmlInputPath, "*.xml");
+                foreach (var file in files)
+                {
+                    string content = await File.ReadAllTextAsync(file, stoppingToken);
+                    _logger.LogInformation("Processing file: {file}\nContent:\n{content}", file, content);
+
+                    var fileName = Path.GetFileName(file);
+                    var destPath = Path.Combine(_xmlOutputPath, fileName);
+                    await File.WriteAllTextAsync(destPath, content, stoppingToken);
+
+                    File.Delete(file);
+                }
+
+                await Task.Delay(1000, stoppingToken);
             }
-            await Task.Delay(1000, stoppingToken);
         }
     }
 }
